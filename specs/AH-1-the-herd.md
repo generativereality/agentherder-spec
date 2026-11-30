@@ -30,6 +30,19 @@ round. A herder looks at the whole herd and decides; the moving along is done by
 6. A stream whose session stopped without finishing, or will not start, MUST show as *stopped* with
    the reason, never as *working*. The app SHOULD start it again from its history (rule 5). It MUST NOT
    leave starting it to the herder by hand: a stream that cannot be started is a fault the app reports.
+7. A stream's state MUST be read from what the stream itself recorded (its history: what it said, what
+   it ran, when), never from how its screen looks. A screen shows the last thing drawn, which can be
+   stale, half-typed, or text addressed to someone else.
+8. A stream started again, after a restart of the host or a move to a new session, MUST start in the
+   same place its history was made: the same copy of the files, the same account. When the app's
+   record of where a stream ran disagrees with its history, the app MUST say so and MUST NOT start it
+   in either place until the herder or the history settles it.
+9. When the herder closes streams, the app SHOULD keep a list of them, with each one's goal, place and
+   history, from which any one can be opened again.
+10. The coordinator is a stream like the others and MUST be watched the same way. A coordinator whose
+    checks have stopped running (AH-10) MUST show as *stopped*, not as *working*. A coordinator the
+    herder talks to directly is waiting on the herder when it is quiet, and that quiet MUST NOT be
+    treated as a fault.
 
 ## Adopting AH-1
 
@@ -46,6 +59,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.5: state is read from a stream's history, never its screen (rule 7); a restarted stream starts
+  where its history was made, or not at all (rule 8); closed streams can be reopened (rule 9); the
+  coordinator is watched like any stream (rule 10).
 - v0.2: a stopped or failed stream shows as stopped, with the reason, and is restarted by the app (rule
   6); open questions.
 - v0.1: first draft.

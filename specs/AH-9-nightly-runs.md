@@ -26,6 +26,11 @@ A session started at a set time with a written instruction and a scope, without 
 7. Besides the nightly runs, a session MAY set a run for itself at a set time: a check the day after a
    deploy, a follow-up on a date it promised. Such a run keeps rules 1 to 5 and MUST appear among the
    herder's scheduled runs (rule 6).
+8. A schedule MUST outlive the session that set it, or the app MUST show it as gone the moment that
+   session stops, restarts or is moved. A run that silently stopped firing looks exactly like a quiet
+   night.
+9. The instruction a scheduled run follows SHOULD be kept apart from its time, so the herder or a
+   session can change what the run does without setting the schedule again.
 
 ## Adopting AH-9
 
@@ -41,5 +46,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.5: a schedule outlives its session or shows as gone (rule 8); a run's instruction is kept apart
+  from its time (rule 9).
 - v0.2: runs a session sets for itself at a set time (rule 7); open questions.
 - v0.1: first draft.
