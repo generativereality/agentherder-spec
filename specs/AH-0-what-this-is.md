@@ -15,6 +15,10 @@ app that follows it, adopt part of it in an app they already have, or propose a 
 - **Coordinator:** the one session the herder talks to, which drives the others (AH-1).
 - **Card:** one question from a session to the herder (AH-3).
 - **Review page:** what a session writes when a card's note is not enough (AH-4).
+- **Check:** one pass by the coordinator over the herd and its goals, run on a clock (AH-10).
+- **Commitment:** a goal the herder promised others, as part of a plan their team agreed (AH-2).
+- **Source:** a place outside the herd where work for the herder arrives, such as meetings or the team
+  chat (AH-11).
 - **Host:** the machine the herd runs on, the herder's own desktop or one in the cloud. The herder's
   phone and other screens reach the herd through it.
 
@@ -35,6 +39,8 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-7 | [Standing approvals](AH-7-standing-approvals.md) | draft |
 | AH-8 | [Away from the desk](AH-8-away-from-the-desk.md) | draft |
 | AH-9 | [Nightly runs](AH-9-nightly-runs.md) | draft |
+| AH-10 | [The check](AH-10-the-check.md) | draft |
+| AH-11 | [What comes in](AH-11-what-comes-in.md) | draft |
 
 ## Versions
 
@@ -73,6 +79,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.5: adds AH-10 *The check* and AH-11 *What comes in*, and the words *check*, *commitment* and
+  *source*.
 - v0.3: the goals view is in AH-2, so the first view is named.
 - v0.2: open questions.
 - v0.2: adds the word *host*.

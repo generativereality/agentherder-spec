@@ -43,6 +43,11 @@ A card is one question from one session to the herder. It has:
 8. Numbers SHOULD stay short. An app MAY start each period at 1, above any card still open from the
    last one, or keep one counter that never resets: both keep a number unique among the open cards and
    never reused in a period.
+9. A session that asks the herder something in its own output instead of on a card ("OK to send?")
+   has still asked. The coordinator MUST find such questions at its next check (AH-10) and raise each
+   one as a card, with the session as the asker, so no question waits where the herder is not looking.
+10. When the answer is a message or another outward step, the note MUST hold the draft word for word,
+    where it goes and who it reaches, so a yes is a yes to exactly that text.
 
 ## Adopting AH-3
 
@@ -59,6 +64,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.5: a question asked outside a card is raised as one at the next check (rule 9); a card for an
+  outward step holds the draft word for word (rule 10).
 - v0.4: a card names its goal or says none (rule 7); numbers stay short, by either of two ways (rule 8).
 - v0.3: every card offers an answer in the herder's own words, typed and spoken, with the offered
   answers as shortcuts beside it (rule 3).

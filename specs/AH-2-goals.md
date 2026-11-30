@@ -76,6 +76,34 @@ against it.
     three groups: a goal from another period, a card that says it serves no goal, and a card that does
     not say.
 
+### Commitments
+
+A herder who works in a team does not set all of their goals alone. At the start of a period the team
+agrees a plan, and the herder's part of it is a set of **commitments**: goals they promised to others.
+A commitment is still a goal, and every rule above applies to it.
+
+20. A commitment MAY come from a plan the team keeps outside the app. The app MUST show where each one
+    came from, and MUST read it again from there when the team changes it, rather than keep its own
+    copy. Rule 3 holds for the goals the herder sets alone; a commitment changes where the team
+    changes it.
+21. Each commitment MUST say what will be shown at the period's demo, and it is fulfilled only when
+    that can be shown in production by then (rule 4). The demo is how the period ends: the app SHOULD
+    let the herder run it from the goals view, with each goal's place in production and what to show.
+22. A commitment not fulfilled at the end of the period MUST be carried into the next one or dropped
+    with its reason, never left out of the next plan silently.
+
+### Gaps that look like progress
+
+23. A next step that only offers ("say if you want me to…"), names an answer the herder has already
+    given, or says that nobody is on it, MUST count as a gap (rules 13 and 17), the same as *nobody*.
+24. A goal that is not *demoable* MUST have, at the end of every check, either a stream working its
+    next step that day or a card waiting on the herder. One with neither is a gap, even when no card
+    is open and nothing appears to be waiting on the herder.
+25. Work handed to the herder during the period (rule 14) SHOULD be resolved within a working day and
+    MUST be resolved within the period: done, dropped or rescoped. The one exception is a postponement
+    with its reason, written where the work itself lives so that whoever handed it over can read it.
+    An item older than a working day with none of these is a gap.
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
@@ -90,9 +118,16 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   down?
 - When several herders share a team, should each see the others' goals, and who may move a goal from
   one herder to another?
+- Above the period sits the herder's scope of work: a contract, an employment, a project, made of
+  several periods and themes with their own owners. Should the app's first run ask for it, and is it a
+  spec of its own?
+- Is a working day the right clock for handed-over work (rule 25) everywhere, or should the herder set
+  it per source?
 
 ## Changes
 
+- v0.5: commitments, goals that come from a team's plan (rules 20 to 22); gaps that look like progress
+  (rules 23 to 25).
 - v0.4: decided by the first build: periods and their keys (rule 15), who takes a step (16), what a
   gap is (17), how the shown state is worked out (18), and where cards for no current goal go (19).
 - v0.3: the goals view, the app's first view, with each goal's state measured in production, its

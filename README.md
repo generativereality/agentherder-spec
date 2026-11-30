@@ -14,5 +14,7 @@ The specs behind the Agent Herder app, an app for running a herd of AI coding ag
 | AH-7 | [Standing approvals](specs/AH-7-standing-approvals.md) |
 | AH-8 | [Away from the desk](specs/AH-8-away-from-the-desk.md) |
 | AH-9 | [Nightly runs](specs/AH-9-nightly-runs.md) |
+| AH-10 | [The check](specs/AH-10-the-check.md) |
+| AH-11 | [What comes in](specs/AH-11-what-comes-in.md) |
 
-Version v0.4, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
+Version v0.5, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).

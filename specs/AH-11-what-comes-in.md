@@ -1,0 +1,76 @@
+# AH-11 What comes in
+
+**Status:** draft · **Since:** v0.5
+
+**Why.** Much of what moves a herder's goals does not start in the herd: a decision in a meeting, a
+colleague's question in the team chat, a reply on a ticket, a bug someone reported. If the coordinator
+reads only the streams, the herder learns of these late or never, and a goal waits on an answer that
+arrived days ago.
+
+## Sources
+
+A **source** is a place outside the herd where work for the herder arrives: meeting transcripts, the
+team chat, the issue tracker, other teams' tickets, a feedback form, an error log. The herder names
+the sources the coordinator reads.
+
+## Rules
+
+### Every source
+
+1. The herder MUST be able to list the sources the coordinator reads, add or remove one, and see when
+   each was last read.
+2. The coordinator MUST read each source at its checks (AH-10 rule 5), from where it last read up to,
+   and keep that mark so nothing is read twice or skipped.
+3. Anything that asks the herder something MUST become a card (AH-3) whose note quotes it word for
+   word, with who asked, where (a full link) and when, and, where a reply is expected, a drafted reply
+   and where it would go. Nothing is sent without the herder's yes.
+4. Anything that changes a goal's state MUST be applied to that goal, and to every other goal that
+   depends on the same thing (AH-2 rule 11).
+5. Anything that belongs to a stream MUST go to the stream that owns that work, as a fact with its
+   source, never as the coordinator's reading of it.
+6. A source that could not be read MUST show as not read, with the reason. An empty read is not
+   proof that nothing arrived.
+
+### Meetings
+
+7. A transcript SHOULD be read by the stream working on what the meeting discussed, as input to that
+   work, not as a separate documentation task.
+8. Only a question put and answered, or an owner saying they will do something, counts as a decision.
+   An offer, an agreement in passing or a condition is a proposal, and MUST be recorded as one, with
+   who offered what.
+9. A name the transcript does not match to a known person MUST be treated as someone not yet known,
+   not snapped to the nearest known name. Speech-to-text mishears names, and a confident wrong name is
+   worse than a role.
+
+### The team chat
+
+10. The coordinator MUST find what is addressed to the herder, not only what notifies them: direct
+    messages, mentions, and replies under the herder's own messages even when they do not name the
+    herder.
+11. A report of a fault or a request from someone without access to the issue tracker SHOULD become an
+    issue, once it is checked not to be one already, and the reporter SHOULD be told where it went.
+
+### Tickets and issues
+
+12. Replies on tickets the herder raised with other teams MUST be read like messages, since a
+    ticket's own notifications often say only that something changed.
+13. Issues handed to the herder are work handed over in the period (AH-2 rules 14 and 25).
+
+## Adopting AH-11
+
+means your coordinator reads the sources the herder names, turns every question for the herder into a
+card with its exact words, applies what changes a goal to every goal that depends on it, and says when
+a source could not be read.
+
+## Open questions
+
+Not decided yet. Proposals welcome, as an issue or a pull request.
+
+- Should a source be able to wake the coordinator (a message arriving starts a check), or is a check on
+  a clock enough?
+- When a meeting's transcript arrives late, which of the goals checked since then must be checked
+  again?
+
+## Changes
+
+- v0.5: first draft.
