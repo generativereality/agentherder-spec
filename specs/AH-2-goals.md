@@ -104,6 +104,81 @@ A commitment is still a goal, and every rule above applies to it.
     with its reason, written where the work itself lives so that whoever handed it over can read it.
     An item older than a working day with none of these is a gap.
 
+### Assignments
+
+Most herders work for more than one party: an employer and a side client, or several clients. Each is
+an **assignment**, with its own people expecting things, its own rhythm and its own goals. The herder
+is one person across all of them.
+
+26. An assignment MUST have a name and say who expects what of the herder in it. It MUST have its own
+    period length (rule 15): a week by default, two weeks or a month where the work runs slower.
+27. Every goal MUST belong to one assignment, named on the goal itself or by a heading over a group of
+    goals. With one assignment, every goal belongs to it.
+28. Each assignment MUST have its own coordinator (AH-1), which acts only on that assignment's goals.
+    With one assignment, the one coordinator serves it.
+29. An assignment's light MUST be taken from its goals: the reddest light among them, and no light
+    while it has no goals. It is never set by hand.
+30. The app MUST let the herder narrow its views to one assignment, and show all of them together
+    (*All*). A switch at the top SHOULD show each assignment's light, its period length and how many
+    cards wait on the herder for it.
+31. What the herder says to the app with *All* picked MUST go to the personal session (rule 32). With
+    one assignment picked, it MUST go to that assignment's coordinator.
+
+### The personal session
+
+32. Above the assignments the app SHOULD run one **personal session**. It keeps the herder's personal
+    context: who they are, each assignment and what it expects of them, and what they have said
+    across them. It splits what the herder says about several assignments at once, briefs each
+    assignment's coordinator with its part, and hands work over between assignments. It MUST show the
+    herder where each part went, and MUST let them undo a part.
+33. The personal session MUST NOT plan or schedule the herder's own time. The app keeps no calendar of
+    the herder's days: the agents are always working, and the herder answers when they can.
+
+### First run
+
+34. The app's first run MUST ask about the herder and their work: where they work or who their clients
+    are, and what each expects of them. It MUST NOT ask what the agents work on; the app finds the
+    sessions already running itself (AH-1). The answer MAY be spoken or typed.
+35. The answer MUST go to the personal session, which writes the personal context, one record per
+    assignment, the current chapter's ending lines (rule 37) and the period's goals.
+36. The app MUST play back what was understood, one assignment at a time, and mark what it is unsure
+    of or was not told. The herder confirms it, or corrects it by saying what is wrong. Then the app
+    MUST show the sessions it found, each under the goal it works on, and those on no goal apart.
+    Nothing is moved or restarted to do this.
+
+### Chapters
+
+37. An assignment MAY have **chapters**: stretches of several periods, each with **ending lines**, what
+    will be true at its end. An assignment that plans in no chapters has none, and nothing is missing.
+38. An ending line MUST show as *in pencil* until it is true in production (rule 4), and then as
+    *inked*. Only a check that measured it inks a line.
+39. A chapter's end date holds; when the work will not fit, scope is cut, and each cut line is kept with
+    its reason. Near a chapter's end the coordinator SHOULD draft the next chapter's ending lines in
+    pencil, for the herder or their team to agree.
+
+### Standing goals
+
+40. Beside the period's goals an assignment MAY hold **standing goals**: levels kept all the time, such
+    as quality, how fast issues are answered, or cost. Each MUST name the loop or check that holds it.
+41. Standing goals MUST show in the goals view like a theme of the period, measured like any goal
+    (rule 10). A standing goal that is broken MUST light red.
+
+### The plan for the next period
+
+42. Near a period's end the coordinator SHOULD draft the next period's goals in pencil: what will not
+    be done this period, the chapter's open lines, and new asks. Each drafted goal MUST say where it
+    came from: *carried*, *chapter line* or *new ask*.
+43. The draft MUST come to the herder as one card: use this plan for the next period? A change is said
+    on that card, not edited in a form. A commitment still changes where the team changes it (rule
+    20).
+
+### People
+
+44. The app SHOULD offer a view of the period by person: each person's goals across themes, with their
+    lights, so an owner who carries too much stands out.
+45. A goal held up by another team or an outside sign-off MUST say so on its row (*outside*), with who
+    chases it and since when.
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
@@ -118,14 +193,16 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   down?
 - When several herders share a team, should each see the others' goals, and who may move a goal from
   one herder to another?
-- Above the period sits the herder's scope of work: a contract, an employment, a project, made of
-  several periods and themes with their own owners. Should the app's first run ask for it, and is it a
-  spec of its own?
+- Should an assignment's chapters follow the team's own phases when the team has them, and how is a
+  phase that starts with a vote shown before the vote is in?
 - Is a working day the right clock for handed-over work (rule 25) everywhere, or should the herder set
   it per source?
 
 ## Changes
 
+- v0.6: assignments (rules 26 to 31), the personal session (32, 33), first run (34 to 36),
+  chapters (37 to 39), standing goals (40, 41), the plan for the next period (42, 43) and people (44,
+  45).
 - v0.5: commitments, goals that come from a team's plan (rules 20 to 22); gaps that look like progress
   (rules 23 to 25).
 - v0.4: decided by the first build: periods and their keys (rule 15), who takes a step (16), what a
