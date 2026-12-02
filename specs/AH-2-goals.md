@@ -180,7 +180,9 @@ is one person across all of them.
 44. The app SHOULD offer a view of the period by person: each person's goals across themes, with their
     lights, so an owner who carries too much stands out.
 45. A goal held up by another team or an outside sign-off MUST say so on its row (*outside*), with who
-    chases it and since when.
+    chases it and since when. While someone chases it, waiting outside is not a gap and its light SHOULD
+    say *outside* rather than red; a card waiting on the herder still lights it orange. With nobody
+    chasing it, it is a gap (rule 13).
 
 ## Adopting AH-2
 
