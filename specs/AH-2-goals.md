@@ -170,7 +170,10 @@ is one person across all of them.
     came from: *carried*, *chapter line* or *new ask*.
 43. The draft MUST come to the herder as one card: use this plan for the next period? A change is said
     on that card, not edited in a form. A commitment still changes where the team changes it (rule
-    20).
+    20). Until the herder uses it, a drafted goal is not a goal of the period: it has no light, raises
+    no gap and no card names it. Using it MUST NOT replace or change a goal the herder already set for
+    that period. A new draft replaces the open card; there is never more than one per assignment and
+    period.
 
 ### People
 
