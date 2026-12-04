@@ -17,4 +17,4 @@ The specs behind the Agent Herder app, an app for running a herd of AI coding ag
 | AH-10 | [The check](specs/AH-10-the-check.md) |
 | AH-11 | [What comes in](specs/AH-11-what-comes-in.md) |
 
-Version v0.5, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
+Version v0.6, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).

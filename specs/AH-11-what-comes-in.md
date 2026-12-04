@@ -56,6 +56,15 @@ the sources the coordinator reads.
     ticket's own notifications often say only that something changed.
 13. Issues handed to the herder are work handed over in the period (AH-2 rules 14 and 25).
 
+### Sources the app watches
+
+14. A source MAY be a folder the herder names, where meeting transcripts or chat exports land. The app
+    MAY notice new or changed files there and hand their paths to the coordinator of the assignment the
+    source belongs to, or to the herder's personal session when it belongs to none. It MUST NOT read them
+    into the app, and MUST NOT write to the chat or the meeting tool.
+15. A card raised from a source MUST name the source and the file it came from, so the herder sees where
+    it came from without opening it.
+
 ## Adopting AH-11
 
 means your coordinator reads the sources the herder names, turns every question for the herder into a
@@ -73,4 +82,5 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.6: sources the app watches (rules 14, 15).
 - v0.5: first draft.

@@ -12,7 +12,12 @@ app that follows it, adopt part of it in an app they already have, or propose a 
 - **Herder:** the person running the herd. Every spec is written from their side.
 - **Session:** one AI coding agent at work, with its own copy of the files.
 - **Work stream:** one line of work towards a goal, carried by one session at a time.
-- **Coordinator:** the one session the herder talks to, which drives the others (AH-1).
+- **Coordinator:** the session that drives the others in one assignment (AH-1, AH-2).
+- **Assignment:** a job or a client the herder works for, with its own goals and coordinator (AH-2).
+- **Personal session:** the one session above every assignment, which holds the herder's personal
+  context and splits what they say across assignments (AH-2).
+- **Chapter:** several periods of one assignment, with ending lines in pencil until they are true
+  (AH-2).
 - **Card:** one question from a session to the herder (AH-3).
 - **Review page:** what a session writes when a card's note is not enough (AH-4).
 - **Check:** one pass by the coordinator over the herd and its goals, run on a clock (AH-10).
@@ -79,6 +84,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.6: the words *assignment*, *personal session* and *chapter*; a coordinator is per
+  assignment.
 - v0.5: adds AH-10 *The check* and AH-11 *What comes in*, and the words *check*, *commitment* and
   *source*.
 - v0.3: the goals view is in AH-2, so the first view is named.

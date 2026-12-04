@@ -66,6 +66,19 @@ again and every gap closed or turned into a card.
     this"), the ruling MUST be written into the check's instruction, with the herder's words and the
     date, so the next check keeps it after any restart or loss of context.
 
+### Several assignments
+
+17. Each assignment's coordinator (AH-2 rule 28) MUST be checked. The clock is one: at each check it
+    goes to every coordinator that is idle. A coordinator at work MUST NOT be interrupted (rule 10); it
+    gets the next check.
+18. A coordinator's check MUST act only on its own assignment's goals, cards and streams. Work it finds
+    for another assignment goes to the personal session (AH-2 rule 32), not to that assignment's
+    streams.
+19. The personal session is not on the clock. It acts when the herder talks to it, or when a
+    coordinator hands it something.
+20. The last check that falls near a period's end MUST produce the plan for the next period (AH-2
+    rules 42 and 43), as one card, once per period.
+
 ## Adopting AH-10
 
 means your coordinator checks on a clock, and each check reads the herder's answers, the streams and
@@ -77,10 +90,13 @@ decides what only the herder may.
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - When the herd is large, should one check cover every stream, or should streams be split between two
-  coordinators that watch each other's liveness rather than each other's work?
+  coordinators that watch each other's liveness rather than each other's work? With one coordinator
+  per assignment (rule 17), should they also watch each other's liveness?
 - How does a check tell a stream that stopped to report (and only needs "carry on") from one that
   stopped because it is really done?
 
 ## Changes
 
+- v0.6: one coordinator per assignment, on one clock (rules 17 to 19); the plan for the next period
+  comes from the check (rule 20).
 - v0.5: first draft.
