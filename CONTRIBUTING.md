@@ -9,7 +9,8 @@
   agreed before it is written. New specs get the next free id.
 
 Specs describe what an app does for the herder, never how it is built: no code, no particular
-libraries, services or file layouts. Use MUST, SHOULD and MAY as in RFC 2119, and only where you mean
+libraries, services or file layouts. An open tool may be named only as an example, in a spec's
+*Tools that fit*, never in its rules. Use MUST, SHOULD and MAY as in RFC 2119, and only where you mean
 them.
 
 By contributing you agree that your contribution is published under [CC BY 4.0](LICENSE).

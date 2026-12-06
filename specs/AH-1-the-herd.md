@@ -44,6 +44,18 @@ round. A herder looks at the whole herd and decides; the moving along is done by
     herder talks to directly is waiting on the herder when it is quiet, and that quiet MUST NOT be
     treated as a fault.
 
+## Tools that fit
+
+Not part of the spec, and nothing here is required: open tools a herder can run streams with today,
+each an example of one part of AH-1.
+
+- **Sessions side by side:** [cctabs](https://github.com/generativereality/cctabs) runs many Claude
+  Code sessions in named tabs from one command line, so the coordinator can start a stream, send it a
+  step and read what it did.
+- **Browser runs:** [browser-automation](https://github.com/generativereality/browser-automation) lets
+  many sessions use the herder's own signed-in Chrome at once, each in its own tab, without taking over
+  the screen: the browser run a herder watches as a hands-on stream, or one a stream does on its own.
+
 ## Adopting AH-1
 
 means your app shows the herd as streams with these states, keeps hands-on streams out of the
@@ -59,6 +71,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.6: tools that fit, as examples outside the rules: cctabs for sessions, browser-automation for
+  browser runs.
 - v0.5: state is read from a stream's history, never its screen (rule 7); a restarted stream starts
   where its history was made, or not at all (rule 8); closed streams can be reopened (rule 9); the
   coordinator is watched like any stream (rule 10).
