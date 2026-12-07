@@ -75,9 +75,12 @@ A card is one question from one session to the herder. It has:
     (AH-12 rule 5), a favour (rule 15). They are ordinary cards, with the same parts and answers, in the
     same Your turn, and they serve no goal unless they say one.
 15. The app MAY ask the herder a favour, such as feedback, a problem report or telling someone who
-    runs agents too. It MUST ask at most once a month, only after a month in which the period's goals
-    were checked, never while the first run's card is open, and never for the same month twice. The
-    favour card serves no goal, blocks nothing, and sits after every card of the work. The app MUST keep
+    runs agents too. It MUST ask at most once a month, only about a month that has ended and in which
+    the period's goals were checked, never before the herder has used the app for 30 days, never while
+    the first run's card is open, and never for the same month twice. The card MUST say first that it
+    comes from the app's makers and is not about the herder's goals: among the herd's own cards, a
+    favour that reads like one of them is taken for a question about the work. The favour card serves
+    no goal, blocks nothing, and sits after every card of the work. The app MUST keep
     what it asked, so the same favour is not asked again, and MUST let the herder switch the asking off;
     once off, it is never asked again until the herder switches it back on.
 
