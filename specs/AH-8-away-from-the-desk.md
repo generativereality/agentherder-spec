@@ -14,7 +14,9 @@ if the herder can review and steer from wherever they are, which is usually a ph
 3. Notifications MUST be for cards only: something that needs a decision. Progress, finished work and
    routine reports MUST NOT notify; they are there when the herder looks.
 4. The herd keeps running on the host (AH-0) while the herder is away. When the host cannot be
-   reached, the app MUST say so plainly, and MUST NOT show stale states as current.
+   reached, the app MUST say so plainly, and MUST NOT show stale states as current. When the phone and
+   the host are on different networks or accounts, a relay carries what passes between them
+   ([AH-13](AH-13-the-relay.md)).
 5. An answer given away from the desk MUST be acted on exactly as an answer given at the desk (AH-5).
 6. The app SHOULD let the herder see the goals view (AH-2) and the whole herd (AH-1) from the phone,
    not only the open cards.
@@ -91,11 +93,11 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   app know?
 - Should the herder be able to answer while both the phone and the host are offline, and how is that
   answer carried later?
-- How does a phone reach a host that is not on the same network as it? That may want a spec of its own,
-  on what carries cards, answers and recordings between them.
 
 ## Changes
 
+- v0.7: how a phone reaches a host on another network is now [AH-13 The relay](AH-13-the-relay.md);
+  the open question is closed.
 - v0.6: talking from any screen: one talk control on every screen, stop keeps the recording, every
   screen seen goes with it, the coordinator of the assignment in view or else the personal session,
   never split by the app (rules 12 to 17); the same views on the phone and the desktop (rule 18); the
