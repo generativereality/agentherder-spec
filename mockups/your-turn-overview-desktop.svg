@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Your turn as an overview, desktop</title>
+  <rect width="1200" height="800" fill="#fff"/>
+  <rect x="0" y="0" width="1200" height="800" rx="10" fill="#fff" stroke="#444" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="36" rx="10" fill="#f2f2f2" stroke="#444" stroke-width="2"/>
+  <rect x="1" y="20" width="1198" height="16" fill="#f2f2f2"/>
+  <circle cx="20" cy="18" r="6" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <circle cx="38" cy="18" r="6" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <circle cx="56" cy="18" r="6" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <rect x="24" y="50" width="120" height="32" rx="16" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="84.0" y="71" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Your turn  5</text>
+  <rect x="154" y="50" width="120" height="32" rx="16" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="214.0" y="71" font-size="14" font-weight="600" fill="#222" text-anchor="middle">This week</text>
+  <rect x="284" y="50" width="120" height="32" rx="16" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="344.0" y="71" font-size="14" font-weight="600" fill="#222" text-anchor="middle">Roadmap</text>
+  <rect x="1000" y="50" width="176" height="32" rx="16" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="1088" y="71" font-size="13" font-weight="normal" fill="#222" text-anchor="middle">All assignments  v</text>
+  <line x1="1" y1="736" x2="1199" y2="736" stroke="#bbb" stroke-width="1"/>
+  <rect x="24" y="748" width="1152" height="40" rx="20" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <circle cx="50" cy="768" r="16" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="46" y="758" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M42 767 Q42 776 50 776 Q58 776 58 767 M50 776 L50 780" stroke="#444" stroke-width="1.6" fill="none"/>
+  <text x="76" y="773" font-size="14" font-weight="normal" fill="#777" text-anchor="start">Hold to talk, or tap to start. What you see goes with it.</text>
+  <path d="M1142 772 L1142 762 Q1142 758 1146 758 Q1150 758 1150 762 L1150 773 Q1150 777 1146 777 Q1142 777 1142 773" stroke="#444" stroke-width="1.5" fill="none"/>
+  <text x="24" y="122" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Your turn</text>
+  <text x="24" y="146" font-size="13" font-weight="normal" fill="#777" text-anchor="start">5 waiting on you · most urgent first</text>
+  <text x="300" y="146" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Show every card</text>
+  <rect x="410" y="130" width="40" height="22" rx="11" fill="#e4e4e4" stroke="#bbb" stroke-width="1"/>
+  <circle cx="421" cy="141" r="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <rect x="24" y="168" width="400" height="142" rx="10" fill="#f2f2f2" stroke="#444" stroke-width="1.5"/>
+  <text x="40" y="196" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Website</text>
+  <text x="408" y="196" font-size="13" font-weight="600" fill="#222" text-anchor="end">3 waiting  ›</text>
+  <text x="40" y="220" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Coordinator: the preview of the mail fix is up</text>
+  <line x1="40" y1="234" x2="408" y2="234" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="50" cy="250" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="50" y="254" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
+  <text x="66" y="255" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Sign-up mails reach new users</text>
+  <text x="408" y="255" font-size="13" font-weight="normal" fill="#777" text-anchor="end">2  ›</text>
+  <line x1="40" y1="268" x2="408" y2="268" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="50" cy="284" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="50" y="288" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
+  <text x="66" y="289" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Pricing page shows the new plans</text>
+  <text x="408" y="289" font-size="13" font-weight="normal" fill="#777" text-anchor="end">1  ›</text>
+  <rect x="24" y="322" width="400" height="108" rx="10" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="40" y="350" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Mobile app</text>
+  <text x="408" y="350" font-size="13" font-weight="600" fill="#222" text-anchor="end">1 waiting  ›</text>
+  <text x="40" y="374" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Coordinator: asked the store team about the review</text>
+  <line x1="40" y1="388" x2="408" y2="388" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="50" cy="404" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="50" y="408" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
+  <text x="66" y="409" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Checkout works on mobile</text>
+  <text x="408" y="409" font-size="13" font-weight="normal" fill="#777" text-anchor="end">1  ›</text>
+  <rect x="24" y="442" width="400" height="74" rx="10" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="40" y="470" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Data platform</text>
+  <text x="408" y="470" font-size="13" font-weight="600" fill="#222" text-anchor="end">1 waiting  ›</text>
+  <text x="40" y="494" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Coordinator: next week's plan is drafted</text>
+  <rect x="24" y="528" width="400" height="50" rx="10" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="40" y="559" font-size="15" font-weight="600" fill="#222" text-anchor="start">Other cards</text>
+  <text x="408" y="559" font-size="13" font-weight="normal" fill="#777" text-anchor="end">0</text>
+  <rect x="24" y="590" width="400" height="50" rx="10" fill="#fff" stroke="#bbb" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="40" y="621" font-size="14" font-weight="normal" fill="#777" text-anchor="start">We have something to ask</text>
+  <text x="450" y="186" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Website · 3 waiting</text>
+  <circle cx="458" cy="212" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="458" y="216" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
+  <text x="474" y="217" font-size="14" font-weight="600" fill="#222" text-anchor="start">Sign-up mails reach new users · 2</text>
+  <text x="1166" y="217" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Only this ›</text>
+  <rect x="450" y="230" width="716" height="10" rx="0" fill="#fff" stroke="#fff" stroke-width="1"/>
+  <text x="464" y="250" font-size="13" font-weight="bold" fill="#222" text-anchor="start">#17</text>
+  <circle cx="506" cy="245" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="506" y="249" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
+  <text x="522" y="250" font-size="12" font-weight="normal" fill="#777" text-anchor="start">since Wed · from: team chat</text>
+  <text x="1096" y="250" font-size="12" font-weight="normal" fill="#777" text-anchor="end">1 of 3</text>
+  <text x="1152" y="250" font-size="12" font-weight="600" fill="#222" text-anchor="end">Next ↓</text>
+  <rect x="450" y="262" width="716" height="290" rx="12" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="466" y="292" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Merge the mail fix to main?</text>
+  <text x="466" y="318" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Mails to new users bounced on a bad sender address. Fixed and tested: a sign-up on the preview</text>
+  <text x="466" y="336" font-size="13" font-weight="normal" fill="#222" text-anchor="start">got its mail in 40 s. Merging deploys it; waiting keeps the bounce for today.</text>
+  <rect x="466" y="350" width="684" height="32" rx="8" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="478" y="370" font-size="13" font-weight="600" fill="#222" text-anchor="start">Open review</text>
+  <text x="1138" y="370" font-size="16" font-weight="normal" fill="#777" text-anchor="end">›</text>
+  <rect x="466" y="394" width="684" height="36" rx="8" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="808.0" y="417.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Merge it</text>
+  <text x="1138" y="417" font-size="11" font-weight="normal" fill="#ccc" text-anchor="end">recommended</text>
+  <rect x="466" y="438" width="684" height="36" rx="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="808.0" y="461.0" font-size="14" font-weight="normal" fill="#222" text-anchor="middle">Wait for review</text>
+  <rect x="466" y="482" width="684" height="40" rx="20" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="482" y="507" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Or answer in your own words…</text>
+  <path d="M1088 506 L1088 496 Q1088 492 1092 492 Q1096 492 1096 496 L1096 507 Q1096 511 1092 511 Q1088 511 1088 507" stroke="#444" stroke-width="1.5" fill="none"/>
+  <circle cx="1126" cy="502" r="14" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="1122" y="492" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M1118 501 Q1118 510 1126 510 Q1134 510 1134 501 M1126 510 L1126 514" stroke="#444" stroke-width="1.6" fill="none"/>
+  <text x="466" y="542" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Something's off?</text>
+  <rect x="450" y="560" width="716" height="76" rx="12" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="464" y="580" font-size="10" font-weight="bold" fill="#777" text-anchor="start">ASKED BY</text>
+  <text x="464" y="600" font-size="14" font-weight="600" fill="#222" text-anchor="start">mail-fix</text>
+  <text x="542" y="600" font-size="12" font-weight="normal" fill="#777" text-anchor="start">idle · tests passed 10:41</text>
+  <text x="464" y="622" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Your answer goes to mail-fix.</text>
+  <text x="450" y="728" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">A wide screen may show the opened assignment beside the overview; the grouping and order are the phone's.</text>
+</svg>

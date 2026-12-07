@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>The decision card, its parts</title>
+  <rect width="1000" height="540" fill="#fff"/>
+  <rect x="300" y="60" width="400" height="10" rx="0" fill="#fff" stroke="#fff" stroke-width="1"/>
+  <text x="314" y="80" font-size="13" font-weight="bold" fill="#222" text-anchor="start">#17</text>
+  <circle cx="356" cy="75" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="356" y="79" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
+  <text x="372" y="80" font-size="12" font-weight="normal" fill="#777" text-anchor="start">since Wed · from: team chat</text>
+  <text x="630" y="80" font-size="12" font-weight="normal" fill="#777" text-anchor="end">2 of 5</text>
+  <text x="686" y="80" font-size="12" font-weight="600" fill="#222" text-anchor="end">Next ↓</text>
+  <rect x="300" y="92" width="400" height="326" rx="12" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="316" y="122" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Merge the mail fix to main?</text>
+  <text x="316" y="148" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Mails to new users bounced on a bad sender</text>
+  <text x="316" y="166" font-size="13" font-weight="normal" fill="#222" text-anchor="start">address. Fixed and tested: a sign-up on the</text>
+  <text x="316" y="184" font-size="13" font-weight="normal" fill="#222" text-anchor="start">preview got its mail in 40 s. Merging deploys</text>
+  <text x="316" y="202" font-size="13" font-weight="normal" fill="#222" text-anchor="start">it; waiting keeps the bounce for today.</text>
+  <rect x="316" y="216" width="368" height="32" rx="8" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="328" y="236" font-size="13" font-weight="600" fill="#222" text-anchor="start">Open review</text>
+  <text x="672" y="236" font-size="16" font-weight="normal" fill="#777" text-anchor="end">›</text>
+  <rect x="316" y="260" width="368" height="36" rx="8" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="500.0" y="283.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Merge it</text>
+  <text x="672" y="283" font-size="11" font-weight="normal" fill="#ccc" text-anchor="end">recommended</text>
+  <rect x="316" y="304" width="368" height="36" rx="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="500.0" y="327.0" font-size="14" font-weight="normal" fill="#222" text-anchor="middle">Wait for review</text>
+  <rect x="316" y="348" width="368" height="40" rx="20" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="332" y="373" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Or answer in your own words…</text>
+  <path d="M622 372 L622 362 Q622 358 626 358 Q630 358 630 362 L630 373 Q630 377 626 377 Q622 377 622 373" stroke="#444" stroke-width="1.5" fill="none"/>
+  <circle cx="660" cy="368" r="14" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="656" y="358" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M652 367 Q652 376 660 376 Q668 376 668 367 M660 376 L660 380" stroke="#444" stroke-width="1.6" fill="none"/>
+  <text x="316" y="408" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Something's off?</text>
+  <rect x="300" y="426" width="400" height="76" rx="12" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="314" y="446" font-size="10" font-weight="bold" fill="#777" text-anchor="start">ASKED BY</text>
+  <text x="314" y="466" font-size="14" font-weight="600" fill="#222" text-anchor="start">mail-fix</text>
+  <text x="392" y="466" font-size="12" font-weight="normal" fill="#777" text-anchor="start">idle · tests passed 10:41</text>
+  <text x="314" y="488" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Your answer goes to mail-fix.</text>
+  <text x="500" y="36" font-size="13" font-weight="600" fill="#222" text-anchor="middle">Goal: Sign-up mails reach new users (Website)</text>
+  <text x="270" y="70" font-size="12" font-weight="normal" fill="#777" text-anchor="end">number, never reused in the period</text>
+  <line x1="276" y1="66" x2="300" y2="66" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="270" y="92" font-size="12" font-weight="normal" fill="#777" text-anchor="end">goal's light: what the answer moves</text>
+  <line x1="276" y1="88" x2="300" y2="88" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="270" y="122" font-size="12" font-weight="normal" fill="#777" text-anchor="end">the ask: one line</text>
+  <line x1="276" y1="118" x2="300" y2="118" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="270" y="176" font-size="12" font-weight="normal" fill="#777" text-anchor="end">the note: enough to answer without opening</text>
+  <line x1="276" y1="172" x2="300" y2="172" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="270" y="236" font-size="12" font-weight="normal" fill="#777" text-anchor="end">the review page, when the note is not enough</text>
+  <line x1="276" y1="232" x2="300" y2="232" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="270" y="296" font-size="12" font-weight="normal" fill="#777" text-anchor="end">up to three answers, likeliest first</text>
+  <line x1="276" y1="292" x2="300" y2="292" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="270" y="372" font-size="12" font-weight="normal" fill="#777" text-anchor="end">own words: type, attach, or speak</text>
+  <line x1="276" y1="368" x2="300" y2="368" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="270" y="408" font-size="12" font-weight="normal" fill="#777" text-anchor="end">something's off: send it back</text>
+  <line x1="276" y1="404" x2="300" y2="404" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="700" y1="66" x2="724" y2="66" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="730" y="70" font-size="12" font-weight="normal" fill="#777" text-anchor="start">how long it waited, and where it came from</text>
+  <line x1="700" y1="88" x2="724" y2="88" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="730" y="92" font-size="12" font-weight="normal" fill="#777" text-anchor="start">where it sits, and Next</text>
+  <line x1="700" y1="448" x2="724" y2="448" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="730" y="452" font-size="12" font-weight="normal" fill="#777" text-anchor="start">who asked, and what it is doing now</text>
+  <line x1="700" y1="484" x2="724" y2="484" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="730" y="488" font-size="12" font-weight="normal" fill="#777" text-anchor="start">where the answer goes</text>
+</svg>

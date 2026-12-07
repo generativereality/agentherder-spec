@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="470" viewBox="0 0 1290 470" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>The talk control: idle, recording, stopped with the clip kept</title>
+  <rect width="1290" height="470" fill="#fff"/>
+  <text x="20" y="28" font-size="14" font-weight="600" fill="#222" text-anchor="start">1. Idle: one control in the tab bar, on every screen</text>
+  <rect x="20" y="40" width="390" height="400" rx="24" fill="#fff" stroke="#444" stroke-width="2"/>
+  <rect x="36" y="60" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="50" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Chapter 2</text>
+  <rect x="36" y="132" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <line x1="21" y1="344" x2="409" y2="344" stroke="#bbb" stroke-width="1"/>
+  <rect x="49.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="59.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Your turn</text>
+  <circle cx="73.0" cy="360" r="9" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="73.0" y="364" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+  <rect x="127.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="137.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">This week</text>
+  <circle cx="215.0" cy="376" r="24" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="211.0" y="366" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M207.0 375 Q207.0 384 215.0 384 Q223.0 384 223.0 375 M215.0 384 L215.0 388" stroke="#444" stroke-width="1.6" fill="none"/>
+  <text x="215.0" y="416" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Hold to talk</text>
+  <rect x="283.0" y="360" width="20" height="16" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="293.0" y="396" font-size="11" font-weight="600" fill="#222" text-anchor="middle">Roadmap</text>
+  <rect x="361.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="371.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">More</text>
+  <text x="440" y="28" font-size="14" font-weight="600" fill="#222" text-anchor="start">2. Recording: tapped (or held); the screens stay usable</text>
+  <rect x="440" y="40" width="390" height="400" rx="24" fill="#fff" stroke="#444" stroke-width="2"/>
+  <rect x="456" y="60" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="470" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Chapter 2</text>
+  <rect x="456" y="132" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <rect x="448" y="298" width="374" height="40" rx="20" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <circle cx="468" cy="318" r="5" fill="#444" stroke="#444" stroke-width="1"/>
+  <line x1="484" y1="315.0" x2="484" y2="321.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="491" y1="311.0" x2="491" y2="325.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="498" y1="313.0" x2="498" y2="323.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="505" y1="308.0" x2="505" y2="328.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="512" y1="314.0" x2="512" y2="322.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="519" y1="310.0" x2="519" y2="326.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="526" y1="312.0" x2="526" y2="324.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="533" y1="307.0" x2="533" y2="329.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="540" y1="313.5" x2="540" y2="322.5" stroke="#444" stroke-width="2.5"/>
+  <line x1="547" y1="310.5" x2="547" y2="325.5" stroke="#444" stroke-width="2.5"/>
+  <line x1="554" y1="314.5" x2="554" y2="321.5" stroke="#444" stroke-width="2.5"/>
+  <line x1="561" y1="309.0" x2="561" y2="327.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="568" y1="312.5" x2="568" y2="323.5" stroke="#444" stroke-width="2.5"/>
+  <line x1="575" y1="308.5" x2="575" y2="327.5" stroke="#444" stroke-width="2.5"/>
+  <line x1="582" y1="315.0" x2="582" y2="321.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="589" y1="311.5" x2="589" y2="324.5" stroke="#444" stroke-width="2.5"/>
+  <line x1="596" y1="309.5" x2="596" y2="326.5" stroke="#444" stroke-width="2.5"/>
+  <line x1="603" y1="313.5" x2="603" y2="322.5" stroke="#444" stroke-width="2.5"/>
+  <line x1="610" y1="311.0" x2="610" y2="325.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="617" y1="314.0" x2="617" y2="322.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="624" y1="312.0" x2="624" y2="324.0" stroke="#444" stroke-width="2.5"/>
+  <line x1="631" y1="315.0" x2="631" y2="321.0" stroke="#444" stroke-width="2.5"/>
+  <text x="654" y="323" font-size="11" font-weight="normal" fill="#777" text-anchor="start">This screen</text>
+  <path d="M744 322 L744 312 Q744 308 748 308 Q752 308 752 312 L752 323 Q752 327 748 327 Q744 327 744 323" stroke="#444" stroke-width="1.5" fill="none"/>
+  <text x="792" y="324" font-size="16" font-weight="normal" fill="#777" text-anchor="middle">✕</text>
+  <text x="456" y="286" font-size="10" font-weight="normal" fill="#777" text-anchor="start">Seen: Your turn · Website · #17 → Roadmap · Website · Chapter 2</text>
+  <line x1="441" y1="344" x2="829" y2="344" stroke="#bbb" stroke-width="1"/>
+  <rect x="469.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="479.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Your turn</text>
+  <circle cx="493.0" cy="360" r="9" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="493.0" y="364" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+  <rect x="547.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="557.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">This week</text>
+  <circle cx="635.0" cy="376" r="24" fill="#444" stroke="#444" stroke-width="1.5"/>
+  <rect x="629.0" y="370" width="12" height="12" fill="#fff"/>
+  <text x="635.0" y="416" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">0:07</text>
+  <rect x="703.0" y="360" width="20" height="16" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="713.0" y="396" font-size="11" font-weight="600" fill="#222" text-anchor="middle">Roadmap</text>
+  <rect x="781.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="791.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">More</text>
+  <text x="860" y="28" font-size="14" font-weight="600" fill="#222" text-anchor="start">3. Stopped: the recording is kept, not sent</text>
+  <rect x="860" y="40" width="390" height="400" rx="24" fill="#fff" stroke="#444" stroke-width="2"/>
+  <rect x="876" y="60" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="890" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Chapter 2</text>
+  <rect x="876" y="132" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <rect x="868" y="254" width="140" height="30" rx="15" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="880" y="274" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Attached: This screen</text>
+  <rect x="868" y="294" width="374" height="42" rx="21" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <path d="M884 306 L884 324 L898 315 Z" fill="#444"/>
+  <text x="906" y="320" font-size="13" font-weight="600" fill="#222" text-anchor="start">0:12</text>
+  <text x="952" y="320" font-size="13" font-weight="600" fill="#222" text-anchor="start">Add more</text>
+  <path d="M1040 319 L1040 309 Q1040 305 1044 305 Q1048 305 1048 309 L1048 320 Q1048 324 1044 324 Q1040 324 1040 320" stroke="#444" stroke-width="1.5" fill="none"/>
+  <text x="1068" y="320" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Record again</text>
+  <text x="1212" y="321" font-size="16" font-weight="normal" fill="#777" text-anchor="middle">✕</text>
+  <line x1="861" y1="344" x2="1249" y2="344" stroke="#bbb" stroke-width="1"/>
+  <rect x="889.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="899.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Your turn</text>
+  <circle cx="913.0" cy="360" r="9" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="913.0" y="364" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+  <rect x="967.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="977.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">This week</text>
+  <circle cx="1055.0" cy="376" r="24" fill="#444" stroke="#444" stroke-width="1.5"/>
+  <path d="M1055.0 384 L1055.0 368 M1049.0 374 L1055.0 368 L1061.0 374" stroke="#fff" stroke-width="2.2" fill="none"/>
+  <text x="1055.0" y="416" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Send it</text>
+  <rect x="1123.0" y="360" width="20" height="16" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="1133.0" y="396" font-size="11" font-weight="600" fill="#222" text-anchor="middle">Roadmap</text>
+  <rect x="1201.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="1211.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">More</text>
+</svg>
