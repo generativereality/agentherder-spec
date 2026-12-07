@@ -8,6 +8,8 @@ to handle from a phone in under a minute.
 
 ## What a card is
 
+([mock-up](../mockups/decision-card.svg))
+
 A card is one question from one session to the herder. It has:
 
 - **the ask:** one short line, a question the herder can answer. It MUST fit on one line of a phone
@@ -49,6 +51,47 @@ A card is one question from one session to the herder. It has:
 10. When the answer is a message or another outward step, the note MUST hold the draft word for word,
     where it goes and who it reaches, so a yes is a yes to exactly that text.
 
+### One card per decision, until the next check
+
+11. An answered card stands for its goal's step until the coordinator checks that goal again (AH-10).
+    In the meantime the step it asked MUST NOT come back as a card of its own, nor be asked again on
+    another card, so the herder never makes the same decision twice.
+
+### The card whole
+
+12. Wherever a card is shown it MUST be whole, and the same on every screen. Over it: its number, its
+    goal's light, the assignment and goal it serves (or the headings above it say so), how long it has
+    waited, and where what it asks came from (AH-11 rule 15). Then the ask, the note, the answers, the
+    herder's own words (rule 3) and the review page's link. Under it: the session that asked, with what
+    that session is doing now, and where the answer goes. When the session that asked has stopped, the
+    card MUST say so, and that the answer will start it again (AH-5 rule 1).
+13. The box for the herder's own words MUST be the same on every card: type, attach a file or a picture,
+    or speak, with what was spoken kept as a recording until it is sent (AH-8 rule 13). The card and its
+    review page share one box: what was started in one is there in the other.
+
+### Cards the app asks itself
+
+14. The app MAY ask cards of its own: the first run's (AH-2 rule 36), where an assignment's agents run
+    (AH-12 rule 5), a favour (rule 15). They are ordinary cards, with the same parts and answers, in the
+    same Your turn, and they serve no goal unless they say one.
+15. The app MAY ask the herder a favour, such as feedback, a problem report or telling someone who
+    runs agents too. It MUST ask at most once a month, only after a month in which the period's goals
+    were checked, never while the first run's card is open, and never for the same month twice. The
+    favour card serves no goal, blocks nothing, and sits after every card of the work. The app MUST keep
+    what it asked, so the same favour is not asked again, and MUST let the herder switch the asking off;
+    once off, it is never asked again until the herder switches it back on.
+
+### Something's off, and telling the makers
+
+16. *Something's off* (rule 3) MUST be on every card and every step's card, and send the card back to
+    the session that asked (or, for a step, to the personal session) with the herder's reasons and
+    words. The herder MAY send the same words to the app's makers at the same time.
+17. The herder MUST be able to tell the app's makers about a problem with the app itself from every
+    screen they use, the phone included (*Tell us*), typed or spoken. A spoken report SHOULD be turned
+    into text on the host (AH-8 rule 7) and shown in the box before it goes. The report SHOULD say what
+    goes with it, such as the app's version and its recent log, and the herder SHOULD be able to see the
+    reports they sent.
+
 ## Adopting AH-3
 
 means your app shows cards with these parts and keeps these rules. How you store, sync or notify is
@@ -59,10 +102,14 @@ yours.
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - Should a card be able to expire, or say by when it needs an answer, and what happens when that passes?
-- How are cards ordered when many are open: oldest first, by what waits on them, or by the herder's own
-  priority?
+- Is *most urgent first* (AH-2 rule 48) the right order, or should the herder be able to put their own
+  priority on a card?
 
 ## Changes
+
+- v0.6: an answered card stands for its goal's step until the next check (rule 11); every card whole,
+  and the same box on every card and its review page (12, 13); cards the app asks itself, the favour
+  at most once a month (14, 15); *Something's off* and *Tell us* (16, 17).
 
 - v0.5: a question asked outside a card is raised as one at the next check (rule 9); a card for an
   outward step holds the draft word for word (rule 10).

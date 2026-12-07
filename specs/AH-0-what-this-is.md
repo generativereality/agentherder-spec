@@ -26,6 +26,12 @@ app that follows it, adopt part of it in an app they already have, or propose a 
   chat (AH-11).
 - **Host:** the machine the herd runs on, the herder's own desktop or one in the cloud. The herder's
   phone and other screens reach the herd through it.
+- **Session host:** where on the host a session runs: in the app itself, or a tab or session host the
+  herder already uses (AH-12).
+- **Account:** the account with the AI provider a session runs under (AH-12).
+- **Your turn:** the one place the herder answers: everything that waits on them, by assignment and
+  goal (AH-2).
+- **Talk control:** the one control on every screen for speaking to the herd (AH-8).
 
 The words MUST, MUST NOT, SHOULD and MAY are used as in RFC 2119: a MUST is what adopting a spec
 promises, a SHOULD is strong advice, a MAY is left to you.
@@ -46,6 +52,10 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-9 | [Nightly runs](AH-9-nightly-runs.md) | draft |
 | AH-10 | [The check](AH-10-the-check.md) | draft |
 | AH-11 | [What comes in](AH-11-what-comes-in.md) | draft |
+| AH-12 | [Where the herd runs](AH-12-where-the-herd-runs.md) | draft |
+
+Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
+a screen and where, not how it should look.
 
 ## Versions
 
@@ -84,6 +94,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.6: adds AH-12 *Where the herd runs*, the words *session host*, *account*, *Your turn* and *talk
+  control*, and wireframe mock-ups.
 - v0.6: the words *assignment*, *personal session* and *chapter*; a coordinator is per
   assignment.
 - v0.5: adds AH-10 *The check* and AH-11 *What comes in*, and the words *check*, *commitment* and

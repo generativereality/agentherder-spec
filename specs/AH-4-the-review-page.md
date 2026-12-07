@@ -9,7 +9,7 @@ screen, without opening the code.
 ## What a review page is
 
 A page a session writes for one decision. It opens with the decision and the recommendation, then
-gives the herder just enough to agree or disagree.
+gives the herder just enough to agree or disagree. ([mock-up](../mockups/review-page.svg))
 
 ## Rules
 
@@ -24,6 +24,9 @@ gives the herder just enough to agree or disagree.
 6. The page MUST read well on a phone: narrow screens, images small enough to load on a mobile
    connection, every link full and tappable.
 7. The page MUST NOT need the herder to run anything, sign in to a tool or read code to decide.
+8. The herder MUST be able to answer the card from the page itself, with the card's answers and the
+   card's own box (AH-3 rule 13), and the page MUST stay open while the screen behind it updates (AH-8
+   rule 19).
 
 ## Adopting AH-4
 
@@ -38,6 +41,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   and pictures?
 
 ## Changes
+
+- v0.6: the card is answered from its review page, with the card's own box (rule 8).
 
 - v0.2: open questions.
 - v0.1: first draft.

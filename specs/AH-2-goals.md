@@ -30,9 +30,10 @@ The herder steers by goals, not by sessions. The first thing they see answers on
 period's goals be demoable, and what does each one need now? Every card, stream and report is read
 against it.
 
-8. The app's first view MUST be the current period's goals. Each goal shows its state, the fact today
-   in one line, the one next step that moves it, and who takes that step: a stream, a person, or
-   *nobody*.
+8. The app's first view MUST be the current period's goals. It MAY open on *Your turn* (rule 46),
+   which shows what waits on the herder under its assignments and goals, with the goals view one tap
+   away. In the goals view each goal shows its state, the fact today in one line, the one next step that
+   moves it, and who takes that step: a stream, a person, or *nobody*. ([mock-up](../mockups/goals-view-desktop.svg))
 9. A goal's state MUST be one of *demoable* (it can be shown in production now), *moving*, *waiting on
    you* (a card is open for it, AH-3), *blocked* (with who or what it waits on) or *not checked*. A
    demoable goal stays *demoable* even when it still has next steps: the state says what can be shown
@@ -45,8 +46,8 @@ against it.
     only a check of all of them does. When something happens that several goals depend on (a release, a
     merge, a reply), every goal that depends on it MUST be checked again, not only the one the news
     came in on.
-12. Cards waiting on the herder MUST sit at the top of the view, each with the goal it serves, so the
-    herder answers first what holds the period up.
+12. Cards waiting on the herder MUST sit at the top of the view, or in *Your turn* beside it (rule 46),
+    each with the goal it serves, so the herder answers first what holds the period up.
 13. A next step taken by *nobody* is a gap. The coordinator MUST close it before its next check ends,
     by sending the step to a stream or by asking the herder on a card.
 14. Work handed to the herder during the period, such as an issue a colleague assigns, SHOULD appear in
@@ -121,16 +122,19 @@ is one person across all of them.
 30. The app MUST let the herder narrow its views to one assignment, and show all of them together
     (*All*). A switch at the top SHOULD show each assignment's light, its period length and how many
     cards wait on the herder for it.
-31. What the herder says to the app with *All* picked MUST go to the personal session (rule 32). With
-    one assignment picked, it MUST go to that assignment's coordinator.
+31. What the herder says to the herd MUST go to the coordinator of the one assignment in view, and to
+    the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
+    15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
 
 ### The personal session
 
 32. Above the assignments the app SHOULD run one **personal session**. It keeps the herder's personal
     context: who they are, each assignment and what it expects of them, and what they have said
     across them. It splits what the herder says about several assignments at once, briefs each
-    assignment's coordinator with its part, and hands work over between assignments. It MUST show the
-    herder where each part went, and MUST let them undo a part.
+    assignment's coordinator with its part, and hands work over between assignments. The session splits
+    what was said, never the app. It MUST write where each part went where the herder can read it, and
+    SHOULD let them undo a part; the app MUST NOT hold what was said back for the herder to confirm a
+    split (AH-8 rule 16).
 33. The personal session MUST NOT plan or schedule the herder's own time. The app keeps no calendar of
     the herder's days: the agents are always working, and the herder answers when they can.
 
@@ -138,13 +142,20 @@ is one person across all of them.
 
 34. The app's first run MUST ask about the herder and their work: where they work or who their clients
     are, and what each expects of them. It MUST NOT ask what the agents work on; the app finds the
-    sessions already running itself (AH-1). The answer MAY be spoken or typed.
-35. The answer MUST go to the personal session, which writes the personal context, one record per
-    assignment, the current chapter's ending lines (rule 37) and the period's goals.
-36. The app MUST play back what was understood, one assignment at a time, and mark what it is unsure
-    of or was not told. The herder confirms it, or corrects it by saying what is wrong. Then the app
-    MUST show the sessions it found, each under the goal it works on, and those on no goal apart.
-    Nothing is moved or restarted to do this.
+    sessions already running itself (AH-1). The answer MAY be spoken or typed. Beside the question the
+    app SHOULD offer to join a team that already uses it (rule 58). ([mock-up](../mockups/first-run.svg))
+35. The answer MUST go to the personal session. Before it writes or asks anything, it MUST look at what
+    is already on the computer: the sessions running, the folders they work in, and those folders'
+    recent history. Then it writes the personal context, one record per assignment, the current
+    chapter's ending lines (rule 37) and the period's goals, and asks only what a look could not answer.
+36. The app MUST play back what was understood as one ordinary card (AH-3): *Are these your three
+    assignments?*, with one short row per assignment in its note (what it is, how often it plans and
+    where, where its work comes in), what it is unsure of marked, and *Yes, start them* as its answer.
+    Any other answer goes to the personal session, which corrects the assignments and asks again on a
+    new card, closing the old one. Until the yes, the app MUST show that card and nothing else, on every
+    screen, and no assignment's coordinator starts. What a look could not answer comes after the yes,
+    as each coordinator's own cards, one at a time. Then the app MUST show the sessions it found, each
+    under the goal it works on, and those on no goal apart. Nothing is moved or restarted to do this.
 
 ### Chapters
 
@@ -184,6 +195,80 @@ is one person across all of them.
     say *outside* rather than red; a card waiting on the herder still lights it orange. With nobody
     chasing it, it is a gap (rule 13).
 
+### Your turn
+
+*Your turn* is the one place the herder answers: everything that waits on them, under the assignment
+and goal it belongs to, each card whole. It is the same on every screen (AH-8 rule 18).
+
+46. Your turn MUST hold every open card and every goal's next step that waits on the herder and that
+    no card already asks (rule 52), and nothing else.
+47. It MUST open as an overview: one row per assignment with something waiting, with its name, how many
+    wait, and its coordinator's newest step in plain words; under it, one line per goal with something
+    waiting, with its light, its title and how many. A card that names no goal sits under the assignment
+    whose plan or coordinator asked it; a card no assignment claims sits under *Other cards*, last.
+    ([desktop](../mockups/your-turn-overview-desktop.svg), [phone](../mockups/your-turn-overview-phone.svg))
+48. Its order is *most urgent first*, and the screen MUST say so: cards on a red goal first, then
+    orange, green and unlit goals, then cards that serve no goal of the period, by number inside each;
+    the app's own asks last (AH-3 rule 15). The first item of each assignment and goal decides where
+    that assignment and goal stand.
+49. An assignment's row MUST open its page: its cards under their goals' headings, each card whole (AH-3
+    rule 12), to read, talk about and answer right there. A goal's line, or its heading on the page,
+    narrows the page to that goal. Each card says where it sits (*2 of 5*) and offers *Next*, so the
+    herder can go card by card without scrolling through a long one. ([mock-up](../mockups/assignment-page-phone.svg))
+50. A *Show every card* switch MUST show every card whole, by assignment then goal, in one scroll.
+51. A card MUST NOT be shown without its context, as a short row that cannot be answered where it
+    stands. The overview's lines are a way to a card, not a list of cards.
+52. A goal's next step that waits on the herder MUST show as a card of its own: the step as its title,
+    the goal and why under it, *Done* as its answer and the herder's own words beside it, both going to
+    the personal session with which goal and which step they are about. It MUST NOT show while a card
+    for that goal is open, nor once a card for it was answered since the goal's last check (AH-3 rule
+    11).
+53. The count on Your turn MUST count everything waiting, whatever the screen is narrowed to.
+
+### This week and the Roadmap
+
+54. The goals view (*This week*) SHOULD show one block per assignment, in the switch's order, an
+    assignment with no goal this period included; each goal one row with its light, whether it has a
+    proof (rule 57), and either **you** on a step that waits on the herder or what it waits on, with
+    *no agent on it* when nothing moves it. A banner MUST say how many next steps nobody takes (rule
+    17). Blocks stand side by side, three at most, then wrap downwards, never sideways.
+55. The chapters (rule 37) SHOULD show as a *Roadmap*: one lane per assignment, months across the top,
+    today as a line, the current chapter as a solid bar and a drafted next chapter as a dashed one. A
+    chapter whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
+    goes to the assignment's coordinator. ([mock-up](../mockups/roadmap-desktop.svg))
+56. File names, paths and citations the sessions write for each other MUST NOT show on a screen meant
+    for the herder. They are for the agents.
+
+### Proof
+
+57. Each goal SHOULD hold its proof: where it shows in production, and a screenshot or a link. A goal
+    has *landed* when it is demoable and has a proof. The demo (rule 21) plays the goals that landed,
+    then lists the rest as carried or with no proof yet. A proof page holds proofs only, never cards,
+    sessions, reasons or who takes a step, and is kept with the herder's own files, not published by
+    the app.
+
+### Joining a team
+
+A herder whose team already uses the app joins it by pointing at the place the team keeps its goals.
+No invite is needed.
+
+58. The first run SHOULD offer *My team already uses this app*: the herder picks the folder the team
+    shares (in a synced drive) or gives the address of the team's repository, which the app copies to
+    the computer.
+59. Joining MUST make the team's goals this herd's goals, read and written where the team keeps them,
+    so the app, every coordinator and the herder's own tools see the team's files and nothing is copied
+    over. What is the herder's own MUST stay theirs and out of the team's place: the personal context
+    and the first run's record, what they said to the herd, their card numbers and this computer's
+    record of checks. A joiner still has their own first run (rule 34), told that the assignments
+    already there are the team's.
+60. What a teammate adds to the team's goals MUST reach the joiner by the next check. A repository is
+    brought up to date by the app regularly, only where that needs no merge. What the herder changes
+    there goes back through the herder's own tools: the app MUST NOT push or merge on their behalf.
+61. Joining MUST be refused, with the reason, when the herd has already started on its own or has
+    joined another team. Nothing of the herder's own is deleted to make room for the team's; what is in
+    the way is set aside and kept.
+62. A joiner's assignments run in the app until the herder picks a place for each (AH-12 rule 7).
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
@@ -202,9 +287,16 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   phase that starts with a vote shown before the vote is in?
 - Is a working day the right clock for handed-over work (rule 25) everywhere, or should the herder set
   it per source?
+- What would an invite to a team carry that pointing at the team's folder or repository does not
+  (rules 58 to 62)?
 
 ## Changes
 
+- v0.6: *Your turn*, by assignment and goal, every card whole (rules 46 to 53); This week and the
+  Roadmap (54 to 56); proof (57); joining a team with no invite (58 to 62); the first view may be Your
+  turn (rule 8); talk goes to the coordinator of the assignment in view (31); the personal session
+  splits what was said, never the app (32); first run offers joining a team, looks at the computer
+  first, and plays back on one ordinary card (34 to 36).
 - v0.6: assignments (rules 26 to 31), the personal session (32, 33), first run (34 to 36),
   chapters (37 to 39), standing goals (40, 41), the plan for the next period (42, 43) and people (44,
   45).
