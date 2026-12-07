@@ -7,6 +7,16 @@ person running it: what they see, what they decide, and how the agents come to t
 and the method. It holds no source code and says nothing about how to build it. Anyone may build an
 app that follows it, adopt part of it in an app they already have, or propose a change to it.
 
+## What the app shows is the herd's picture
+
+The goals, the roadmap and the status an app following these specs shows are not the herder's plan as
+the herder holds it. They are what the herd understood: the context its sessions have, written by them
+and mirrored back. A large part of herding is keeping that picture true: saying *no, you misunderstood
+this, the goals this week are these*, and telling the herd when things change, until the picture
+matches what is real and the sessions can do their work accurately. So every goal and the roadmap say
+whose picture they are, who wrote them and when the herder last confirmed them, and one tap corrects
+them (AH-2 rules 63 to 66).
+
 ## Words
 
 - **Herder:** the person running the herd. Every spec is written from their side.
@@ -32,6 +42,8 @@ app that follows it, adopt part of it in an app they already have, or propose a 
 - **Your turn:** the one place the herder answers: everything that waits on them, by assignment and
   goal (AH-2).
 - **Talk control:** the one control on every screen for speaking to the herd (AH-8).
+- **Picture:** what the app shows of the goals, the roadmap and their state: the herd's understanding,
+  which the herder confirms or corrects (AH-2).
 
 The words MUST, MUST NOT, SHOULD and MAY are used as in RFC 2119: a MUST is what adopting a spec
 promises, a SHOULD is strong advice, a MAY is left to you.
@@ -94,6 +106,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.7: what the app shows is the herd's picture, not the herder's plan; the word *picture*.
 - v0.6: adds AH-12 *Where the herd runs*, the words *session host*, *account*, *Your turn* and *talk
   control*, and wireframe mock-ups.
 - v0.6: the words *assignment*, *personal session* and *chapter*; a coordinator is per

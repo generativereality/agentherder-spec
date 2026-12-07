@@ -269,11 +269,39 @@ No invite is needed.
     the way is set aside and kept.
 62. A joiner's assignments run in the app until the herder picks a place for each (AH-12 rule 7).
 
+### Correcting the picture
+
+The goals, the Roadmap and every state on them are written by the herd: they are what its sessions
+understood, not what the herder holds in their head (AH-0). The herder's main way to steer is to say
+where that picture is wrong, and to say that it is right, so the herd knows which parts it can lean on.
+([mock-up](../mockups/goals-view-desktop.svg))
+
+63. Under every goal, and under each chapter on the Roadmap, the app MUST show one quiet line: that it
+    is the herd's picture, who wrote it, and when the herder last confirmed it, or that they have not
+    yet (*The herd's picture · written by the coordinator · you confirmed it 3 Dec*). The app MUST NOT
+    present the herd's picture as the herder's own words.
+64. Beside that line, *That's not right* MUST be one tap. It opens the talk control (AH-8 rule 12)
+    already addressed to that goal or chapter, and says so (*Correcting "Sign-up mails reach new
+    users"*). What the herder then says goes to the coordinator of that goal's assignment (rule 31) as
+    a correction of it, with that goal or chapter as what was on screen, whatever else the herder
+    looked at while talking. The coordinator MUST take the herder's words as how it really is: rewrite
+    the goal or chapter to match where it lives (rule 1), put right what rested on the old picture
+    (next steps, streams, open cards, ending lines), and tell the herder what it changed.
+    When it cannot tell what the herder means, it asks one card. A correction is the herder changing
+    their own goal (rule 3), so it needs no further card to be agreed.
+65. Beside it, *Looks right* MUST record the day the herder confirmed the goal or chapter, in the
+    place it lives (rule 1), and send nothing else. Only the herder's *Looks right* sets that day. A
+    session that changes what a goal or chapter means MUST clear it, so the line says it is no longer
+    confirmed.
+66. Who wrote a goal or a chapter MUST be kept with it: the coordinator, the herder, the personal
+    session or a named session. With nothing kept, the line leaves the writer out; the app never
+    guesses one.
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
 against them in production, and opens on them: each goal with its measured state, its next step and who
-takes it.
+takes it, shown as the herd's picture that the herder confirms or corrects in one tap.
 
 ## Open questions
 
@@ -289,9 +317,14 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   it per source?
 - What would an invite to a team carry that pointing at the team's folder or repository does not
   (rules 58 to 62)?
+- Should a confirmation grow old (rule 65): a goal confirmed in an earlier period, or before its last
+  big change, shown as needing a look again?
 
 ## Changes
 
+- v0.7: correcting the picture (rules 63 to 66): every goal and chapter says it is the herd's picture,
+  who wrote it and when the herder last confirmed it; *That's not right* opens the talk control
+  addressed to it, as a correction for its coordinator; *Looks right* records the day.
 - v0.6: *Your turn*, by assignment and goal, every card whole (rules 46 to 53); This week and the
   Roadmap (54 to 56); proof (57); joining a team with no invite (58 to 62); the first view may be Your
   turn (rule 8); talk goes to the coordinator of the assignment in view (31); the personal session

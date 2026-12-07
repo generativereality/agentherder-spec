@@ -35,21 +35,30 @@
   <text x="68" y="289" font-size="14" font-weight="600" fill="#222" text-anchor="start">Sign-up page is live</text>
   <text x="378" y="289" font-size="12" font-weight="normal" fill="#777" text-anchor="end">✓ proof</text>
   <text x="68" y="314" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Demoable. Next: nothing left</text>
-  <line x1="40" y1="332" x2="378" y2="332" stroke="#e4e4e4" stroke-width="1"/>
-  <circle cx="50" cy="354" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
-  <text x="50" y="358" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
-  <text x="68" y="359" font-size="14" font-weight="600" fill="#222" text-anchor="start">Sign-up mails reach new users</text>
-  <text x="378" y="359" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
-  <rect x="68" y="370" width="36" height="18" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
-  <text x="86" y="383" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">YOU</text>
-  <text x="112" y="384" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Say whether to merge the mail fix (#17)</text>
-  <line x1="40" y1="402" x2="378" y2="402" stroke="#e4e4e4" stroke-width="1"/>
-  <circle cx="50" cy="424" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
-  <text x="50" y="428" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
-  <text x="68" y="429" font-size="14" font-weight="600" fill="#222" text-anchor="start">Pricing page shows the new plans</text>
-  <text x="378" y="429" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
-  <text x="68" y="454" font-size="12" font-weight="normal" fill="#777" text-anchor="start">stream pricing-page · checking the preview</text>
-  <line x1="40" y1="472" x2="378" y2="472" stroke="#e4e4e4" stroke-width="1"/>
+  <text x="68" y="333" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Herd’s picture · by you · you confirmed Mon</text>
+  <text x="68" y="351" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">Looks right</text>
+  <text x="148" y="351" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">That’s not right</text>
+  <line x1="40" y1="364" x2="378" y2="364" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="50" cy="380" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="50" y="384" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
+  <text x="68" y="385" font-size="14" font-weight="600" fill="#222" text-anchor="start">Sign-up mails reach new users</text>
+  <text x="378" y="385" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
+  <rect x="68" y="396" width="36" height="18" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="86" y="409" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">YOU</text>
+  <text x="112" y="410" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Say whether to merge the mail fix (#17)</text>
+  <text x="68" y="429" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Herd’s picture · by the coordinator · you confirmed Tue</text>
+  <text x="68" y="447" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">Looks right</text>
+  <text x="148" y="447" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">That’s not right</text>
+  <line x1="40" y1="460" x2="378" y2="460" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="50" cy="476" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="50" y="480" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
+  <text x="68" y="481" font-size="14" font-weight="600" fill="#222" text-anchor="start">Pricing page shows the new plans</text>
+  <text x="378" y="481" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
+  <text x="68" y="506" font-size="12" font-weight="normal" fill="#777" text-anchor="start">stream pricing-page · checking the preview</text>
+  <text x="68" y="525" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Herd’s picture · by the coordinator · not confirmed yet</text>
+  <text x="68" y="543" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">Looks right</text>
+  <text x="148" y="543" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">That’s not right</text>
+  <line x1="40" y1="556" x2="378" y2="556" stroke="#e4e4e4" stroke-width="1"/>
   <rect x="40" y="584" width="160" height="34" rx="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
   <text x="120.0" y="606.0" font-size="14" font-weight="normal" fill="#222" text-anchor="middle">Play the demo</text>
   <rect x="210" y="584" width="160" height="34" rx="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
@@ -63,13 +72,19 @@
   <text x="459" y="289" font-size="14" font-weight="600" fill="#222" text-anchor="start">Checkout works on mobile</text>
   <text x="769" y="289" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
   <text x="459" y="314" font-size="12" font-weight="normal" fill="#777" text-anchor="start">no agent on it</text>
-  <line x1="431" y1="332" x2="769" y2="332" stroke="#e4e4e4" stroke-width="1"/>
-  <circle cx="441" cy="354" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
-  <text x="441" y="358" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">S</text>
-  <text x="459" y="359" font-size="14" font-weight="600" fill="#222" text-anchor="start">Store listing approved</text>
-  <text x="769" y="359" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
-  <text x="459" y="384" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Outside: waits on store review · you chase it · since Tue</text>
-  <line x1="431" y1="402" x2="769" y2="402" stroke="#e4e4e4" stroke-width="1"/>
+  <text x="459" y="333" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Herd’s picture · by the coordinator · not confirmed yet</text>
+  <text x="459" y="351" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">Looks right</text>
+  <text x="539" y="351" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">That’s not right</text>
+  <line x1="431" y1="364" x2="769" y2="364" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="441" cy="380" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="441" y="384" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">S</text>
+  <text x="459" y="385" font-size="14" font-weight="600" fill="#222" text-anchor="start">Store listing approved</text>
+  <text x="769" y="385" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
+  <text x="459" y="410" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Outside: waits on store review · you chase it · since Tue</text>
+  <text x="459" y="429" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Herd’s picture · by the coordinator · you confirmed Mon</text>
+  <text x="459" y="447" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">Looks right</text>
+  <text x="539" y="447" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">That’s not right</text>
+  <line x1="431" y1="460" x2="769" y2="460" stroke="#e4e4e4" stroke-width="1"/>
   <rect x="806" y="214" width="370" height="420" rx="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
   <text x="822" y="244" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Data platform</text>
   <text x="1160" y="244" font-size="12" font-weight="normal" fill="#777" text-anchor="end">not checked yet</text>
@@ -78,12 +93,19 @@
   <text x="850" y="289" font-size="14" font-weight="600" fill="#222" text-anchor="start">Nightly import runs under 10 min</text>
   <text x="1160" y="289" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
   <text x="850" y="314" font-size="12" font-weight="normal" fill="#777" text-anchor="start">not checked this week</text>
-  <line x1="822" y1="332" x2="1160" y2="332" stroke="#e4e4e4" stroke-width="1"/>
-  <circle cx="832" cy="354" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
-  <text x="832" y="358" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
-  <text x="850" y="359" font-size="14" font-weight="600" fill="#222" text-anchor="start">Reports page loads in 2 s</text>
-  <text x="1160" y="359" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
-  <text x="850" y="384" font-size="12" font-weight="normal" fill="#777" text-anchor="start">no agent on it</text>
-  <line x1="822" y1="402" x2="1160" y2="402" stroke="#e4e4e4" stroke-width="1"/>
+  <text x="850" y="333" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Herd’s picture · not confirmed by you yet</text>
+  <text x="850" y="351" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">Looks right</text>
+  <text x="930" y="351" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">That’s not right</text>
+  <line x1="822" y1="364" x2="1160" y2="364" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="832" cy="380" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="832" y="384" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
+  <text x="850" y="385" font-size="14" font-weight="600" fill="#222" text-anchor="start">Reports page loads in 2 s</text>
+  <text x="1160" y="385" font-size="12" font-weight="normal" fill="#777" text-anchor="end">Fri</text>
+  <text x="850" y="410" font-size="12" font-weight="normal" fill="#777" text-anchor="start">no agent on it</text>
+  <text x="850" y="429" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Herd’s picture · by the coordinator · not confirmed yet</text>
+  <text x="850" y="447" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">Looks right</text>
+  <text x="930" y="447" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">That’s not right</text>
+  <line x1="822" y1="460" x2="1160" y2="460" stroke="#e4e4e4" stroke-width="1"/>
   <text x="24" y="656" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Lights: R red, O orange, G green, S outside (someone chases it), dashed ring not checked. Three blocks across at most, then they wrap downwards.</text>
+  <text x="24" y="676" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Under each goal: the herd’s picture, who wrote it, when you last confirmed it; Looks right records the day, That’s not right opens the talk line addressed to it.</text>
 </svg>
