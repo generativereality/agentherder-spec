@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="1541" viewBox="0 0 430 1541" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="1560" viewBox="0 0 430 1560" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title>Goals view (This week), phone, variant A</title>
-  <rect width="430" height="1541" fill="#fff"/>
-  <rect x="20" y="20" width="390" height="1501" rx="36" fill="#fff" stroke="#444" stroke-width="2"/>
+  <rect width="430" height="1560" fill="#fff"/>
+  <rect x="20" y="20" width="390" height="1520" rx="36" fill="#fff" stroke="#444" stroke-width="2"/>
   <text x="48" y="54" font-size="13" font-weight="600" fill="#222" text-anchor="start">9:41</text>
   <text x="40" y="112" font-size="28" font-weight="bold" fill="#222" text-anchor="start">This week</text>
   <rect x="290" y="90" width="100" height="30" rx="15" fill="#fff" stroke="#bbb" stroke-width="1"/>
@@ -9,7 +9,7 @@
   <text x="40" y="136" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Week 50 · 7–13 Dec · checked 10:48 today</text>
   <rect x="36" y="156" width="358" height="36" rx="6" fill="#e4e4e4" stroke="#bbb" stroke-width="1"/>
   <text x="52" y="179" font-size="14" font-weight="600" fill="#222" text-anchor="start">2 next steps nobody takes</text>
-  <rect x="36" y="206" width="358" height="463" rx="12" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <rect x="36" y="206" width="358" height="482" rx="12" fill="#fff" stroke="#bbb" stroke-width="1"/>
   <text x="52" y="232" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Website</text>
   <text x="378" y="232" font-size="12" font-weight="normal" fill="#777" text-anchor="end">1 of 3 demoable</text>
   <line x1="36" y1="246" x2="394" y2="246" stroke="#bbb" stroke-width="1"/>
@@ -31,83 +31,84 @@
   <rect x="80" y="448" width="28.95" height="18" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
   <text x="94.475" y="461" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">YOU</text>
   <text x="114.95" y="461" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Say whether to merge the mail fix</text>
-  <text x="80" y="480" font-size="11" font-weight="600" fill="#444" text-anchor="start">2 cards waiting</text>
-  <line x1="52" y1="498" x2="378" y2="498" stroke="#e4e4e4" stroke-width="1"/>
-  <circle cx="62" cy="518" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
-  <text x="62" y="522" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
-  <text x="80" y="523" font-size="15" font-weight="600" fill="#222" text-anchor="start">Pricing page shows the new</text>
-  <text x="80" y="543" font-size="15" font-weight="600" fill="#222" text-anchor="start">plans, yearly prices beside</text>
-  <text x="80" y="563" font-size="15" font-weight="600" fill="#222" text-anchor="start">monthly</text>
-  <text x="378" y="523" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
-  <text x="80" y="585" font-size="12" font-weight="normal" fill="#777" text-anchor="start">New plans are on the preview; yearly prices</text>
-  <text x="80" y="602" font-size="12" font-weight="normal" fill="#777" text-anchor="start">are not there yet.</text>
-  <text x="80" y="623" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Next: Add yearly prices and check the preview</text>
-  <text x="80" y="640" font-size="12" font-weight="normal" fill="#222" text-anchor="start">on a phone · pricing-page</text>
-  <rect x="36" y="683" width="358" height="289" rx="12" fill="#fff" stroke="#bbb" stroke-width="1"/>
-  <text x="52" y="709" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Mobile app</text>
-  <text x="378" y="709" font-size="12" font-weight="normal" fill="#777" text-anchor="end">0 of 2 demoable</text>
-  <line x1="36" y1="723" x2="394" y2="723" stroke="#bbb" stroke-width="1"/>
-  <circle cx="62" cy="751" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
-  <text x="62" y="755" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
-  <text x="80" y="756" font-size="15" font-weight="600" fill="#222" text-anchor="start">Checkout works on mobile, with</text>
-  <text x="80" y="776" font-size="15" font-weight="600" fill="#222" text-anchor="start">card and wallet payments</text>
-  <text x="378" y="756" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
-  <text x="80" y="798" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Card payments work. Wallet payments time out</text>
-  <text x="80" y="815" font-size="12" font-weight="normal" fill="#777" text-anchor="start">after 30 s.</text>
-  <rect x="80" y="823" width="91.1" height="18" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
-  <text x="125.55" y="836" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">NO AGENT ON IT</text>
-  <text x="80" y="856" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Next: Find why wallet payments time out</text>
-  <line x1="52" y1="875" x2="378" y2="875" stroke="#e4e4e4" stroke-width="1"/>
-  <circle cx="62" cy="895" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
-  <text x="62" y="899" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">S</text>
-  <text x="80" y="900" font-size="15" font-weight="600" fill="#222" text-anchor="start">Store listing approved</text>
-  <text x="378" y="900" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
-  <text x="80" y="922" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Outside: waits on the store's review · you</text>
-  <text x="80" y="939" font-size="12" font-weight="normal" fill="#777" text-anchor="start">chase it · since Tue</text>
-  <rect x="36" y="986" width="358" height="341" rx="12" fill="#fff" stroke="#bbb" stroke-width="1"/>
-  <text x="52" y="1012" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Data platform</text>
-  <text x="378" y="1012" font-size="12" font-weight="normal" fill="#777" text-anchor="end">0 of 2 demoable</text>
-  <line x1="36" y1="1026" x2="394" y2="1026" stroke="#bbb" stroke-width="1"/>
-  <circle cx="62" cy="1054" r="8" fill="#fff" stroke="#444" stroke-width="1.2" stroke-dasharray="2 2"/>
-  <text x="80" y="1059" font-size="15" font-weight="600" fill="#222" text-anchor="start">Nightly import runs under 10 min</text>
-  <text x="378" y="1059" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
-  <text x="80" y="1081" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Not checked this week: the import log could</text>
-  <text x="80" y="1098" font-size="12" font-weight="normal" fill="#777" text-anchor="start">not be read.</text>
-  <rect x="80" y="1106" width="91.1" height="18" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
-  <text x="125.55" y="1119" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">NO AGENT ON IT</text>
-  <text x="80" y="1139" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Next: Read last night's import time</text>
-  <line x1="52" y1="1158" x2="378" y2="1158" stroke="#e4e4e4" stroke-width="1"/>
-  <circle cx="62" cy="1178" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
-  <text x="62" y="1182" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
-  <text x="80" y="1183" font-size="15" font-weight="600" fill="#222" text-anchor="start">Reports page loads in 2 s for</text>
-  <text x="80" y="1203" font-size="15" font-weight="600" fill="#222" text-anchor="start">the largest customer</text>
-  <text x="378" y="1183" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
-  <text x="80" y="1225" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Loads in 6.4 s on production; 1.8 s on the</text>
-  <text x="80" y="1242" font-size="12" font-weight="normal" fill="#777" text-anchor="start">preview with the new index.</text>
-  <text x="80" y="1263" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Next: Ship the new index and measure on</text>
-  <text x="80" y="1280" font-size="12" font-weight="normal" fill="#222" text-anchor="start">production · reports-speed</text>
-  <text x="80" y="1299" font-size="11" font-weight="600" fill="#444" text-anchor="start">1 card waiting</text>
-  <rect x="21" y="1362" width="388" height="63" rx="0" fill="#fff" stroke="#fff" stroke-width="1"/>
-  <rect x="32" y="1370" width="366" height="47" rx="14" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
-  <rect x="48" y="1383.5" width="8" height="13" rx="4" fill="none" stroke="#777" stroke-width="1.6"/>
-  <path d="M44 1392.5 Q44 1401.5 52 1401.5 Q60 1401.5 60 1392.5 M52 1401.5 L52 1405.5" stroke="#777" stroke-width="1.6" fill="none"/>
-  <text x="70" y="1389" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Hold or tap to talk about</text>
-  <text x="70" y="1406" font-size="13" font-weight="600" fill="#222" text-anchor="start">This week · all assignments</text>
-  <rect x="21" y="1425" width="388" height="94" rx="0" fill="#fff" stroke="#fff" stroke-width="1"/>
-  <line x1="21" y1="1425" x2="409" y2="1425" stroke="#bbb" stroke-width="1"/>
-  <rect x="49" y="1441" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
-  <text x="59" y="1477" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Your turn</text>
-  <circle cx="73" cy="1441" r="9" fill="#444"/>
-  <text x="73" y="1445" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
-  <rect x="127" y="1441" width="20" height="16" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
-  <text x="137" y="1477" font-size="11" font-weight="600" fill="#222" text-anchor="middle">This week</text>
-  <circle cx="215" cy="1457" r="24" fill="#fff" stroke="#444" stroke-width="1.5"/>
-  <rect x="211" y="1447" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
-  <path d="M207 1456 Q207 1465 215 1465 Q223 1465 223 1456 M215 1465 L215 1469" stroke="#444" stroke-width="1.6" fill="none"/>
-  <text x="215" y="1497" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Hold to talk</text>
-  <rect x="283" y="1441" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
-  <text x="293" y="1477" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Roadmap</text>
-  <rect x="361" y="1441" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
-  <text x="371" y="1477" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">More</text>
-  <rect x="20" y="20" width="390" height="1501" rx="36" fill="none" stroke="#444" stroke-width="2"/>
+  <text x="80" y="480" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Mail provider: no reply yet · checked 10:48</text>
+  <text x="80" y="499" font-size="11" font-weight="600" fill="#444" text-anchor="start">2 cards waiting</text>
+  <line x1="52" y1="517" x2="378" y2="517" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="62" cy="537" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="62" y="541" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
+  <text x="80" y="542" font-size="15" font-weight="600" fill="#222" text-anchor="start">Pricing page shows the new</text>
+  <text x="80" y="562" font-size="15" font-weight="600" fill="#222" text-anchor="start">plans, yearly prices beside</text>
+  <text x="80" y="582" font-size="15" font-weight="600" fill="#222" text-anchor="start">monthly</text>
+  <text x="378" y="542" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
+  <text x="80" y="604" font-size="12" font-weight="normal" fill="#777" text-anchor="start">New plans are on the preview; yearly prices</text>
+  <text x="80" y="621" font-size="12" font-weight="normal" fill="#777" text-anchor="start">are not there yet.</text>
+  <text x="80" y="642" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Next: Add yearly prices and check the preview</text>
+  <text x="80" y="659" font-size="12" font-weight="normal" fill="#222" text-anchor="start">on a phone · pricing-page</text>
+  <rect x="36" y="702" width="358" height="289" rx="12" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="52" y="728" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Mobile app</text>
+  <text x="378" y="728" font-size="12" font-weight="normal" fill="#777" text-anchor="end">0 of 2 demoable</text>
+  <line x1="36" y1="742" x2="394" y2="742" stroke="#bbb" stroke-width="1"/>
+  <circle cx="62" cy="770" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="62" y="774" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">R</text>
+  <text x="80" y="775" font-size="15" font-weight="600" fill="#222" text-anchor="start">Checkout works on mobile, with</text>
+  <text x="80" y="795" font-size="15" font-weight="600" fill="#222" text-anchor="start">card and wallet payments</text>
+  <text x="378" y="775" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
+  <text x="80" y="817" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Card payments work. Wallet payments time out</text>
+  <text x="80" y="834" font-size="12" font-weight="normal" fill="#777" text-anchor="start">after 30 s.</text>
+  <rect x="80" y="842" width="91.1" height="18" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="125.55" y="855" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">NO AGENT ON IT</text>
+  <text x="80" y="875" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Next: Find why wallet payments time out</text>
+  <line x1="52" y1="894" x2="378" y2="894" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="62" cy="914" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="62" y="918" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">S</text>
+  <text x="80" y="919" font-size="15" font-weight="600" fill="#222" text-anchor="start">Store listing approved</text>
+  <text x="378" y="919" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
+  <text x="80" y="941" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Outside: waits on the store's review · you</text>
+  <text x="80" y="958" font-size="12" font-weight="normal" fill="#777" text-anchor="start">chase it · since Tue</text>
+  <rect x="36" y="1005" width="358" height="341" rx="12" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="52" y="1031" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Data platform</text>
+  <text x="378" y="1031" font-size="12" font-weight="normal" fill="#777" text-anchor="end">0 of 2 demoable</text>
+  <line x1="36" y1="1045" x2="394" y2="1045" stroke="#bbb" stroke-width="1"/>
+  <circle cx="62" cy="1073" r="8" fill="#fff" stroke="#444" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <text x="80" y="1078" font-size="15" font-weight="600" fill="#222" text-anchor="start">Nightly import runs under 10 min</text>
+  <text x="378" y="1078" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
+  <text x="80" y="1100" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Not checked this week: the import log could</text>
+  <text x="80" y="1117" font-size="12" font-weight="normal" fill="#777" text-anchor="start">not be read.</text>
+  <rect x="80" y="1125" width="91.1" height="18" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="125.55" y="1138" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">NO AGENT ON IT</text>
+  <text x="80" y="1158" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Next: Read last night's import time</text>
+  <line x1="52" y1="1177" x2="378" y2="1177" stroke="#e4e4e4" stroke-width="1"/>
+  <circle cx="62" cy="1197" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="62" y="1201" font-size="10" font-weight="bold" fill="#444" text-anchor="middle">O</text>
+  <text x="80" y="1202" font-size="15" font-weight="600" fill="#222" text-anchor="start">Reports page loads in 2 s for</text>
+  <text x="80" y="1222" font-size="15" font-weight="600" fill="#222" text-anchor="start">the largest customer</text>
+  <text x="378" y="1202" font-size="18" font-weight="normal" fill="#777" text-anchor="end">›</text>
+  <text x="80" y="1244" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Loads in 6.4 s on production; 1.8 s on the</text>
+  <text x="80" y="1261" font-size="12" font-weight="normal" fill="#777" text-anchor="start">preview with the new index.</text>
+  <text x="80" y="1282" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Next: Ship the new index and measure on</text>
+  <text x="80" y="1299" font-size="12" font-weight="normal" fill="#222" text-anchor="start">production · reports-speed</text>
+  <text x="80" y="1318" font-size="11" font-weight="600" fill="#444" text-anchor="start">1 card waiting</text>
+  <rect x="21" y="1381" width="388" height="63" rx="0" fill="#fff" stroke="#fff" stroke-width="1"/>
+  <rect x="32" y="1389" width="366" height="47" rx="14" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <rect x="48" y="1402.5" width="8" height="13" rx="4" fill="none" stroke="#777" stroke-width="1.6"/>
+  <path d="M44 1411.5 Q44 1420.5 52 1420.5 Q60 1420.5 60 1411.5 M52 1420.5 L52 1424.5" stroke="#777" stroke-width="1.6" fill="none"/>
+  <text x="70" y="1408" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Hold or tap to talk about</text>
+  <text x="70" y="1425" font-size="13" font-weight="600" fill="#222" text-anchor="start">This week · all assignments</text>
+  <rect x="21" y="1444" width="388" height="94" rx="0" fill="#fff" stroke="#fff" stroke-width="1"/>
+  <line x1="21" y1="1444" x2="409" y2="1444" stroke="#bbb" stroke-width="1"/>
+  <rect x="49" y="1460" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="59" y="1496" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Your turn</text>
+  <circle cx="73" cy="1460" r="9" fill="#444"/>
+  <text x="73" y="1464" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+  <rect x="127" y="1460" width="20" height="16" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="137" y="1496" font-size="11" font-weight="600" fill="#222" text-anchor="middle">This week</text>
+  <circle cx="215" cy="1476" r="24" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="211" y="1466" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M207 1475 Q207 1484 215 1484 Q223 1484 223 1475 M215 1484 L215 1488" stroke="#444" stroke-width="1.6" fill="none"/>
+  <text x="215" y="1516" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Hold to talk</text>
+  <rect x="283" y="1460" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="293" y="1496" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Roadmap</text>
+  <rect x="361" y="1460" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="371" y="1496" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">More</text>
+  <rect x="20" y="20" width="390" height="1520" rx="36" fill="none" stroke="#444" stroke-width="2"/>
 </svg>

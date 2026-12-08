@@ -99,6 +99,8 @@ looking, put to the herder instead, turns the check back into the herder's job.
 24. Until then a watch MUST show on its goal, on the goal's row and its page, as one quiet line naming
     who or what is watched, what the source said and when it was last read (*Reviewer: no reply yet ·
     checked 19:25*). It MUST NOT show among the herder's cards: those are for decisions only (AH-3).
+    ([desktop](../mockups/goals-view-desktop.svg), [phone](../mockups/goals-view-phone.svg),
+    [goal's page](../mockups/goal-page-phone.svg))
 25. A watch MUST be closed once its card is answered, or when it no longer matters. A closed watch
     shows nowhere.
 26. A source a watch cannot read is never turned into a card asking the herder to read it (AH-11 rules
