@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Your turn as an overview, desktop</title>
+  <rect width="1200" height="800" fill="#fff"/>
+  <rect x="0" y="0" width="1200" height="800" rx="10" fill="#fff" stroke="#444" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="36" rx="10" fill="#f2f2f2" stroke="#444" stroke-width="2"/>
+  <rect x="1" y="20" width="1198" height="16" fill="#f2f2f2"/>
+  <circle cx="20" cy="18" r="6" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <circle cx="38" cy="18" r="6" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <circle cx="56" cy="18" r="6" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <rect x="24" y="50" width="120" height="32" rx="16" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="84.0" y="71" font-size="14" font-weight="normal" fill="#fff" text-anchor="middle">Your turn  5</text>
+  <rect x="154" y="50" width="120" height="32" rx="16" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="214.0" y="71" font-size="14" font-weight="normal" fill="#222" text-anchor="middle">This week</text>
+  <rect x="284" y="50" width="120" height="32" rx="16" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="344.0" y="71" font-size="14" font-weight="normal" fill="#222" text-anchor="middle">Roadmap</text>
+
+  <!-- Your turn column -->
+  <text x="24" y="132" font-size="30" font-weight="normal" fill="#222" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">Your turn</text>
+
+  <text x="24" y="182" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">WEBSITE</text>
+  <rect x="16" y="194" width="408" height="34" rx="6" fill="#f4f4f4"/>
+  <circle cx="32" cy="211" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="32" y="215" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">R</text>
+  <text x="50" y="216" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Sign-up page live</text>
+  <text x="414" y="216" font-size="14" font-weight="normal" fill="#999" text-anchor="end">2</text>
+  <circle cx="32" cy="251" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="32" y="255" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">O</text>
+  <text x="50" y="256" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Pricing page shows the new plans</text>
+  <text x="414" y="256" font-size="14" font-weight="normal" fill="#999" text-anchor="end">1</text>
+
+  <text x="24" y="308" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">MOBILE APP</text>
+  <circle cx="32" cy="335" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="32" y="339" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">R</text>
+  <text x="50" y="340" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Checkout works on phones</text>
+  <text x="414" y="340" font-size="14" font-weight="normal" fill="#999" text-anchor="end">1</text>
+
+  <text x="24" y="392" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">DATA PLATFORM</text>
+  <circle cx="32" cy="419" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="32" y="423" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">G</text>
+  <text x="50" y="424" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Reports page loads in 2 s</text>
+  <text x="414" y="424" font-size="14" font-weight="normal" fill="#999" text-anchor="end">1</text>
+
+  <text x="24" y="476" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">OTHER CARDS</text>
+  <circle cx="32" cy="503" r="8" fill="#fff" stroke="#bbb" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <text x="50" y="508" font-size="14" font-weight="normal" fill="#555" text-anchor="start">We have something to ask</text>
+  <text x="414" y="508" font-size="14" font-weight="normal" fill="#999" text-anchor="end">1</text>
+
+  <line x1="24" y1="684" x2="424" y2="684" stroke="#e4e4e4" stroke-width="1"/>
+  <text x="24" y="714" font-size="14" font-weight="normal" fill="#777" text-anchor="start">Show every card</text>
+  <rect x="384" y="698" width="40" height="22" rx="11" fill="#e4e4e4" stroke="#bbb" stroke-width="1"/>
+  <circle cx="395" cy="709" r="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
+
+  <line x1="442" y1="100" x2="442" y2="724" stroke="#eee" stroke-width="1"/>
+
+  <!-- The opened goal, beside the column -->
+  <text x="460" y="124" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">WEBSITE</text>
+  <circle cx="468" cy="147" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="468" y="151" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">R</text>
+  <text x="486" y="152" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Sign-up page live</text>
+  <text x="1166" y="152" font-size="14" font-weight="normal" fill="#999" text-anchor="end">2</text>
+
+  <rect x="460" y="170" width="706" height="364" rx="12" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="480" y="196" font-size="12" font-weight="normal" fill="#999" text-anchor="start" font-family="SFMono-Regular, Menlo, Consolas, monospace">#17 · since Wed</text>
+  <text x="480" y="232" font-size="22" font-weight="normal" fill="#222" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">Merge the sign-up page to main?</text>
+  <text x="480" y="262" font-size="14" font-weight="normal" fill="#777" text-anchor="start">Built and tested on the preview: a test sign-up went through in 40 s. Merging puts it live;</text>
+  <text x="480" y="281" font-size="14" font-weight="normal" fill="#777" text-anchor="start">waiting keeps the old page today.</text>
+  <rect x="480" y="298" width="666" height="34" rx="8" fill="#fafafa" stroke="#ddd" stroke-width="1"/>
+  <text x="492" y="320" font-size="14" font-weight="normal" fill="#777" text-anchor="start">Open review</text>
+  <text x="1134" y="320" font-size="16" font-weight="normal" fill="#999" text-anchor="end">›</text>
+  <rect x="480" y="346" width="666" height="40" rx="8" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="813" y="371" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Merge it</text>
+  <rect x="480" y="394" width="666" height="40" rx="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="813" y="419" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">Wait for review</text>
+  <rect x="480" y="448" width="666" height="42" rx="21" fill="#fff" stroke="#ddd" stroke-width="1"/>
+  <text x="498" y="474" font-size="14" font-weight="normal" fill="#999" text-anchor="start">Or say something</text>
+  <circle cx="1122" cy="469" r="14" fill="#fff" stroke="#777" stroke-width="1.5"/>
+  <rect x="1118" y="459" width="8" height="13" rx="4" fill="none" stroke="#777" stroke-width="1.6"/>
+  <path d="M1114 468 Q1114 477 1122 477 Q1130 477 1130 468 M1122 477 L1122 481" stroke="#777" stroke-width="1.6" fill="none"/>
+  <text x="480" y="516" font-size="13" font-weight="normal" fill="#999" text-anchor="start">Something's off?</text>
+
+  <rect x="460" y="550" width="706" height="176" rx="12" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="480" y="576" font-size="12" font-weight="normal" fill="#999" text-anchor="start" font-family="SFMono-Regular, Menlo, Consolas, monospace">#18 · since Thu</text>
+  <text x="480" y="612" font-size="22" font-weight="normal" fill="#222" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">Answer the tester who could not sign up?</text>
+  <text x="480" y="642" font-size="14" font-weight="normal" fill="#777" text-anchor="start">A tester wrote that the page froze on the second step. It is fixed on the preview; the reply below</text>
+  <text x="480" y="661" font-size="14" font-weight="normal" fill="#777" text-anchor="start">says so and thanks them.</text>
+  <rect x="480" y="676" width="666" height="40" rx="8" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="813" y="701" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">Send the reply</text>
+
+  <rect x="1" y="728" width="1198" height="8" fill="#fff"/>
+  <line x1="1" y1="736" x2="1199" y2="736" stroke="#bbb" stroke-width="1"/>
+  <rect x="24" y="748" width="1152" height="40" rx="20" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <circle cx="50" cy="768" r="16" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="46" y="758" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M42 767 Q42 776 50 776 Q58 776 58 767 M50 776 L50 780" stroke="#444" stroke-width="1.6" fill="none"/>
+  <text x="76" y="773" font-size="14" font-weight="normal" fill="#777" text-anchor="start">Hold to talk, or tap to start. What you see goes with it.</text>
+  <path d="M1142 772 L1142 762 Q1142 758 1146 758 Q1150 758 1150 762 L1150 773 Q1150 777 1146 777 Q1142 777 1142 773" stroke="#444" stroke-width="1.5" fill="none"/>
+</svg>

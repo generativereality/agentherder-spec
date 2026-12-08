@@ -7,12 +7,29 @@ person running it: what they see, what they decide, and how the agents come to t
 and the method. It holds no source code and says nothing about how to build it. Anyone may build an
 app that follows it, adopt part of it in an app they already have, or propose a change to it.
 
+## What the app shows is the herd's picture
+
+The goals, the roadmap and the status an app following these specs shows are not the herder's plan as
+the herder holds it. They are what the herd understood: the context its sessions have, written by them
+and mirrored back. A large part of herding is keeping that picture true: saying *no, you misunderstood
+this, the goals this week are these*, and telling the herd when things change, until the picture
+matches what is real and the sessions can do their work accurately. So a goal's page and the roadmap
+say whose picture they are, who wrote them and when they were last checked. The herder corrects them
+the way they say everything else: by talking, with the goal or chapter open, and the herd rewrites it
+and says what changed. Nobody confirms goals one by one; the herd asks only when it is unsure (AH-2
+rules 63 to 67).
+
 ## Words
 
 - **Herder:** the person running the herd. Every spec is written from their side.
 - **Session:** one AI coding agent at work, with its own copy of the files.
 - **Work stream:** one line of work towards a goal, carried by one session at a time.
-- **Coordinator:** the one session the herder talks to, which drives the others (AH-1).
+- **Coordinator:** the session that drives the others in one assignment (AH-1, AH-2).
+- **Assignment:** a job or a client the herder works for, with its own goals and coordinator (AH-2).
+- **Personal session:** the one session above every assignment, which holds the herder's personal
+  context and splits what they say across assignments (AH-2).
+- **Chapter:** several periods of one assignment, with ending lines in pencil until they are true
+  (AH-2).
 - **Card:** one question from a session to the herder (AH-3).
 - **Review page:** what a session writes when a card's note is not enough (AH-4).
 - **Check:** one pass by the coordinator over the herd and its goals, run on a clock (AH-10).
@@ -21,6 +38,14 @@ app that follows it, adopt part of it in an app they already have, or propose a 
   chat (AH-11).
 - **Host:** the machine the herd runs on, the herder's own desktop or one in the cloud. The herder's
   phone and other screens reach the herd through it.
+- **Session host:** where on the host a session runs: in the app itself, or a tab or session host the
+  herder already uses (AH-12).
+- **Account:** the account with the AI provider a session runs under (AH-12).
+- **Your turn:** the one place the herder answers: everything that waits on them, by assignment and
+  goal (AH-2).
+- **Talk control:** the one control on every screen for speaking to the herd (AH-8).
+- **Picture:** what the app shows of the goals, the roadmap and their state: the herd's understanding,
+  which the herder corrects by talking with it open (AH-2).
 
 The words MUST, MUST NOT, SHOULD and MAY are used as in RFC 2119: a MUST is what adopting a spec
 promises, a SHOULD is strong advice, a MAY is left to you.
@@ -41,6 +66,10 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-9 | [Nightly runs](AH-9-nightly-runs.md) | draft |
 | AH-10 | [The check](AH-10-the-check.md) | draft |
 | AH-11 | [What comes in](AH-11-what-comes-in.md) | draft |
+| AH-12 | [Where the herd runs](AH-12-where-the-herd-runs.md) | draft |
+
+Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
+a screen and where, not how it should look.
 
 ## Versions
 
@@ -79,6 +108,12 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.7: what the app shows is the herd's picture, not the herder's plan, corrected by talking; the
+  word *picture*.
+- v0.6: adds AH-12 *Where the herd runs*, the words *session host*, *account*, *Your turn* and *talk
+  control*, and wireframe mock-ups.
+- v0.6: the words *assignment*, *personal session* and *chapter*; a coordinator is per
+  assignment.
 - v0.5: adds AH-10 *The check* and AH-11 *What comes in*, and the words *check*, *commitment* and
   *source*.
 - v0.3: the goals view is in AH-2, so the first view is named.

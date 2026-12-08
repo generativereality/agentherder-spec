@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="900" viewBox="0 0 860 900" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>First run: the question, then the playback on one card</title>
+  <rect width="860" height="900" fill="#fff"/>
+  <text x="20" y="24" font-size="14" font-weight="600" fill="#222" text-anchor="start">1. The first question</text>
+  <rect x="20" y="36" width="390" height="844" rx="36" fill="#fff" stroke="#444" stroke-width="2"/>
+  <text x="48" y="70" font-size="13" font-weight="600" fill="#222" text-anchor="start">9:41</text>
+  <text x="40" y="128" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Getting started</text>
+  <text x="40" y="152" font-size="13" font-weight="normal" fill="#777" text-anchor="start">1 question before anything starts</text>
+  <rect x="36" y="176" width="358" height="330" rx="12" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="52" y="208" font-size="18" font-weight="bold" fill="#222" text-anchor="start">Tell me about your work.</text>
+  <text x="52" y="236" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Where do you work, or who are your clients?</text>
+  <text x="52" y="255" font-size="13" font-weight="normal" fill="#222" text-anchor="start">What does each of them expect from you?</text>
+  <text x="52" y="274" font-size="13" font-weight="normal" fill="#222" text-anchor="start"></text>
+  <text x="52" y="293" font-size="13" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">For example: I build the website for a shop</text>
+  <text x="52" y="312" font-size="13" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">and the app for a clinic; the shop plans</text>
+  <text x="52" y="331" font-size="13" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">every two weeks, the clinic monthly.</text>
+  <rect x="52" y="366" width="326" height="44" rx="22" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="68" y="393" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Type, or hold to speak…</text>
+  <path d="M306 392 L306 382 Q306 378 310 378 Q314 378 314 382 L314 393 Q314 397 310 397 Q306 397 306 393" stroke="#444" stroke-width="1.5" fill="none"/>
+  <circle cx="350" cy="388" r="15" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="346" y="378" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M342 387 Q342 396 350 396 Q358 396 358 387 M350 396 L350 400" stroke="#444" stroke-width="1.6" fill="none"/>
+  <rect x="52" y="426" width="326" height="36" rx="8" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="215.0" y="449.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Send</text>
+  <rect x="36" y="526" width="358" height="70" rx="12" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="52" y="554" font-size="14" font-weight="600" fill="#222" text-anchor="start">My team already uses this app</text>
+  <text x="52" y="576" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Pick the folder your team shares, or its repository.</text>
+  <text x="40" y="636" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Your week, the roadmap and the tabs come after your yes.</text>
+  <text x="440" y="24" font-size="14" font-weight="600" fill="#222" text-anchor="start">2. The playback, one ordinary card</text>
+  <rect x="440" y="36" width="390" height="844" rx="36" fill="#fff" stroke="#444" stroke-width="2"/>
+  <text x="468" y="70" font-size="13" font-weight="600" fill="#222" text-anchor="start">9:41</text>
+  <text x="460" y="128" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Getting started</text>
+  <text x="460" y="152" font-size="13" font-weight="normal" fill="#777" text-anchor="start">1 question before anything starts</text>
+  <rect x="456" y="176" width="358" height="560" rx="12" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="472" y="208" font-size="17" font-weight="bold" fill="#222" text-anchor="start">Are these your three assignments?</text>
+  <rect x="472" y="226" width="326" height="98" rx="8" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="486" y="250" font-size="15" font-weight="600" fill="#222" text-anchor="start">Website</text>
+  <text x="486" y="270" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Client work · team of 4</text>
+  <text x="486" y="288" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Plans every 2 weeks, at the Tuesday meeting</text>
+  <text x="486" y="306" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Work comes in: issue tracker, team chat</text>
+  <rect x="472" y="334" width="326" height="98" rx="8" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="486" y="358" font-size="15" font-weight="600" fill="#222" text-anchor="start">Mobile app</text>
+  <text x="486" y="378" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Side client · just you</text>
+  <text x="486" y="396" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Plans monthly</text>
+  <text x="486" y="414" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Work comes in: mail</text>
+  <rect x="704" y="344" width="82" height="22" rx="11" fill="#fff" stroke="#444" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="745" y="359" font-size="11" font-weight="normal" fill="#222" text-anchor="middle">not sure</text>
+  <rect x="472" y="442" width="326" height="98" rx="8" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
+  <text x="486" y="466" font-size="15" font-weight="600" fill="#222" text-anchor="start">Data platform</text>
+  <text x="486" y="486" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Your employer · team of 6</text>
+  <text x="486" y="504" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Plans weekly</text>
+  <text x="486" y="522" font-size="12" font-weight="normal" fill="#777" text-anchor="start">Work comes in: tickets</text>
+  <rect x="472" y="556" width="326" height="38" rx="8" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="635.0" y="580.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Yes, start them</text>
+  <rect x="472" y="604" width="326" height="44" rx="22" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="488" y="631" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Or say what's wrong…</text>
+  <path d="M726 630 L726 620 Q726 616 730 616 Q734 616 734 620 L734 631 Q734 635 730 635 Q726 635 726 631" stroke="#444" stroke-width="1.5" fill="none"/>
+  <circle cx="770" cy="626" r="15" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="766" y="616" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M762 625 Q762 634 770 634 Q778 634 778 625 M770 634 L770 638" stroke="#444" stroke-width="1.6" fill="none"/>
+  <text x="460" y="776" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">What a look could not answer comes after the yes,</text>
+  <text x="460" y="794" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">as each coordinator's own cards, one at a time.</text>
+</svg>

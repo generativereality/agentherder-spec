@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="884" viewBox="0 0 430 884" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Your turn as an overview, phone</title>
+  <rect width="430" height="884" fill="#fff"/>
+  <rect x="20" y="20" width="390" height="844" rx="36" fill="#fff" stroke="#444" stroke-width="2"/>
+  <text x="48" y="54" font-size="13" font-weight="normal" fill="#222" text-anchor="start">9:41</text>
+  <text x="40" y="114" font-size="30" font-weight="normal" fill="#222" text-anchor="start" font-family="Georgia, 'Times New Roman', serif">Your turn</text>
+
+  <text x="40" y="168" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">WEBSITE</text>
+  <circle cx="48" cy="195" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="48" y="199" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">R</text>
+  <text x="66" y="200" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Sign-up page live</text>
+  <text x="390" y="200" font-size="14" font-weight="normal" fill="#999" text-anchor="end">2</text>
+  <circle cx="48" cy="235" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="48" y="239" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">O</text>
+  <text x="66" y="240" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Pricing page shows the new plans</text>
+  <text x="390" y="240" font-size="14" font-weight="normal" fill="#999" text-anchor="end">1</text>
+
+  <text x="40" y="292" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">MOBILE APP</text>
+  <circle cx="48" cy="319" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="48" y="323" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">R</text>
+  <text x="66" y="324" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Checkout works on phones</text>
+  <text x="390" y="324" font-size="14" font-weight="normal" fill="#999" text-anchor="end">1</text>
+
+  <text x="40" y="376" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">DATA PLATFORM</text>
+  <circle cx="48" cy="403" r="8" fill="#fff" stroke="#444" stroke-width="1.2"/>
+  <text x="48" y="407" font-size="10" font-weight="normal" fill="#444" text-anchor="middle">G</text>
+  <text x="66" y="408" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Reports page loads in 2 s</text>
+  <text x="390" y="408" font-size="14" font-weight="normal" fill="#999" text-anchor="end">1</text>
+
+  <text x="40" y="460" font-size="12" font-weight="normal" fill="#888" text-anchor="start" letter-spacing="1.2">OTHER CARDS</text>
+  <circle cx="48" cy="487" r="8" fill="#fff" stroke="#bbb" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <text x="66" y="492" font-size="14" font-weight="normal" fill="#555" text-anchor="start">We have something to ask</text>
+  <text x="390" y="492" font-size="14" font-weight="normal" fill="#999" text-anchor="end">1</text>
+
+  <rect x="21" y="718" width="388" height="50" fill="#fff"/>
+  <line x1="21" y1="718" x2="409" y2="718" stroke="#e4e4e4" stroke-width="1"/>
+  <text x="40" y="748" font-size="14" font-weight="normal" fill="#777" text-anchor="start">Show every card</text>
+  <rect x="350" y="732" width="40" height="22" rx="11" fill="#e4e4e4" stroke="#bbb" stroke-width="1"/>
+  <circle cx="361" cy="743" r="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
+
+  <line x1="21" y1="768" x2="409" y2="768" stroke="#bbb" stroke-width="1"/>
+  <rect x="49.0" y="784" width="20" height="16" rx="4" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="59.0" y="820" font-size="11" font-weight="normal" fill="#222" text-anchor="middle">Your turn</text>
+  <circle cx="73.0" cy="784" r="9" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="73.0" y="788" font-size="10" font-weight="normal" fill="#fff" text-anchor="middle">5</text>
+  <rect x="127.0" y="784" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="137.0" y="820" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">This week</text>
+  <circle cx="215.0" cy="800" r="24" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <rect x="211.0" y="790" width="8" height="13" rx="4" fill="none" stroke="#444" stroke-width="1.6"/>
+  <path d="M207.0 799 Q207.0 808 215.0 808 Q223.0 808 223.0 799 M215.0 808 L215.0 812" stroke="#444" stroke-width="1.6" fill="none"/>
+  <text x="215.0" y="840" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Hold to talk</text>
+  <rect x="283.0" y="784" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="293.0" y="820" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Roadmap</text>
+  <rect x="361.0" y="784" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="371.0" y="820" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">More</text>
+</svg>

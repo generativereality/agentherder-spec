@@ -66,21 +66,64 @@ again and every gap closed or turned into a card.
     this"), the ruling MUST be written into the check's instruction, with the herder's words and the
     date, so the next check keeps it after any restart or loss of context.
 
+### Several assignments
+
+17. Each assignment's coordinator (AH-2 rule 28) MUST be checked. The clock is one: at each check it
+    goes to every coordinator that is idle. A coordinator at work MUST NOT be interrupted (rule 10); it
+    gets the next check.
+18. A coordinator's check MUST act only on its own assignment's goals, cards and streams. Work it finds
+    for another assignment goes to the personal session (AH-2 rule 32), not to that assignment's
+    streams.
+19. The personal session is not on the clock. It acts when the herder talks to it, or when a
+    coordinator hands it something.
+20. The last check that falls near a period's end MUST produce the plan for the next period (AH-2
+    rules 42 and 43), as one card, once per period.
+
+### Watches
+
+A check exists so the herder does not have to look. A question the coordinator could answer by
+looking, put to the herder instead, turns the check back into the herder's job.
+
+21. A question for the herder that a source the coordinator reads can answer (has someone replied,
+    did something happen, is something out) MUST NOT be raised as a card. The coordinator MUST write it
+    as a **watch**: what is watched, the goal it serves, who or what it is about, the source, how the
+    source was read, since when, when it was last read and what it said, and optionally a time by which
+    to ask the herder whether to nudge. Watches MUST be kept where the next check finds them after a
+    restart or the loss of the coordinator's context, beside the goals.
+22. Every check, one that reads only the herder's answers included, MUST read the source of every open
+    watch again, and record when it read it and what it found.
+23. A watch MUST raise a card only when the answer arrives, and that card MUST carry the answer (what was
+    said, by whom, when) with the next step as its answers; or when the nudge time passes with nothing
+    in, as one card asking whether to nudge, with the nudge drafted word for word (AH-3 rule 10), asked
+    once.
+24. Until then a watch MUST show on its goal, on the goal's row and its page, as one quiet line naming
+    who or what is watched, what the source said and when it was last read (*Reviewer: no reply yet ·
+    checked 19:25*). It MUST NOT show among the herder's cards: those are for decisions only (AH-3).
+25. A watch MUST be closed once its card is answered, or when it no longer matters. A closed watch
+    shows nowhere.
+26. A source a watch cannot read is never turned into a card asking the herder to read it (AH-11 rules
+    16 to 18): the watch's line says instead that the source was not read, since when, and why.
+
 ## Adopting AH-10
 
 means your coordinator checks on a clock, and each check reads the herder's answers, the streams and
-what came in, measures every goal again, closes every gap, and never interrupts a working stream or
-decides what only the herder may.
+what came in, measures every goal again, closes every gap, watches what a source can answer instead of
+asking the herder, and never interrupts a working stream or decides what only the herder may.
 
 ## Open questions
 
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - When the herd is large, should one check cover every stream, or should streams be split between two
-  coordinators that watch each other's liveness rather than each other's work?
+  coordinators that watch each other's liveness rather than each other's work? With one coordinator
+  per assignment (rule 17), should they also watch each other's liveness?
 - How does a check tell a stream that stopped to report (and only needs "carry on") from one that
   stopped because it is really done?
 
 ## Changes
 
+- v0.8: watches (rules 21 to 26): a question a source can answer is watched at every check, shows as one
+  line on its goal, and becomes a card only with the answer or at the nudge time.
+- v0.6: one coordinator per assignment, on one clock (rules 17 to 19); the plan for the next period
+  comes from the check (rule 20).
 - v0.5: first draft.

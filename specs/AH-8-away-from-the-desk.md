@@ -14,7 +14,9 @@ if the herder can review and steer from wherever they are, which is usually a ph
 3. Notifications MUST be for cards only: something that needs a decision. Progress, finished work and
    routine reports MUST NOT notify; they are there when the herder looks.
 4. The herd keeps running on the host (AH-0) while the herder is away. When the host cannot be
-   reached, the app MUST say so plainly, and MUST NOT show stale states as current.
+   reached, the app MUST say so plainly, and MUST NOT show stale states as current. When the phone and
+   the host are on different networks or accounts, a relay carries what passes between them
+   ([AH-13](AH-13-the-relay.md)).
 5. An answer given away from the desk MUST be acted on exactly as an answer given at the desk (AH-5).
 6. The app SHOULD let the herder see the goals view (AH-2) and the whole herd (AH-1) from the phone,
    not only the open cards.
@@ -40,6 +42,45 @@ if the herder can review and steer from wherever they are, which is usually a ph
 11. The herder SHOULD be able to send the coordinator a new instruction from the phone, typed or
     spoken, not only answer cards.
 
+## Talking from any screen
+
+The herder looks at the herd and says what they think about what they see. The talk line is how: one
+control on every screen, always there, that sends what they say with what they were looking at.
+([mock-up](../mockups/talk-box.svg))
+
+12. Every screen MUST have one talk control, always in view and never covering the cards, and it MUST
+    say what it is addressed to: *Hold or tap to talk about* the goal or chapter open (AH-2 rule 64),
+    else the card, the assignment or the page (*This week · all assignments*). The screens stay usable while the herder talks: they can scroll, open an assignment or go to another view, and
+    keep talking.
+13. The herder MUST be able to hold the control to talk, or tap it to start and tap again to stop.
+    Stopping keeps the recording; it does not send it. With a recording kept, the herder MUST be able
+    to play it back, *Add more* (the new part joined onto the end, so one recording goes), attach a
+    file, a picture or *This screen*, record again, or send it. Cancelling while recording more throws
+    away only the new part.
+14. What goes MUST be the one recording, the files attached, and every screen seen from the first
+    press to the send, each once, named in one line (*Your turn · Website · cards 17, 15 → Roadmap ·
+    Website · Chapter 2*), so that "this one" and "that chapter" mean something to whoever reads it.
+15. Where it goes MUST be decided on the host, from the screens seen: when they show exactly one
+    assignment, its coordinator; when they show several, or none (the overview, settings), the
+    personal session (AH-2 rule 32). With a goal's page or a chapter open, that goal or chapter is
+    what was on screen, so the words go to its assignment's coordinator (AH-2 rule 64); no button
+    addresses the control.
+16. What the herder said MUST go as it was said: the app does not split it, rewrite it or show it back
+    for a check before or after it goes. The recording is turned into text on the host (rule 7), and
+    kept beside its text (AH-5 rule 2).
+17. On a screen with a keyboard the talk control MAY also take typed words, which go the same way. A
+    card keeps its own box for answering it (AH-3 rule 13).
+
+## The same on every screen
+
+18. The phone and the desktop MUST show the same views with the same grouping and order: Your turn by
+    assignment and goal (AH-2 rules 46 to 53), This week, the Roadmap and the talk control. A wider
+    screen MAY show more at once, side by side, but nothing is only on the phone or only on the desktop
+    except what a device cannot do.
+19. The card the herder has open MUST stay open while the screen updates around it: new, answered or
+    reordered cards move only the others. A card answered elsewhere while it is open stays, marked as
+    answered, until the herder moves on. An update MUST NOT stop a recording the herder is making.
+
 ## Adopting AH-8
 
 means a herder can do all of their deciding from a phone, and is interrupted only when a decision is
@@ -57,6 +98,15 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   answer carried later?
 
 ## Changes
+
+- v0.7: the talk control says what it is addressed to, and with a goal's page or a chapter open it
+  goes to that one's coordinator (rules 12 and 15, AH-2 rule 64).
+- v0.7: how a phone reaches a host on another network is now [AH-13 The relay](AH-13-the-relay.md);
+  the open question is closed.
+- v0.6: talking from any screen: one talk control on every screen, stop keeps the recording, every
+  screen seen goes with it, the coordinator of the assignment in view or else the personal session,
+  never split by the app (rules 12 to 17); the same views on the phone and the desktop (rule 18); the
+  open card stays open while the screen updates (rule 19).
 
 - v0.3: answering a card by voice is a MUST (rule 2).
 - v0.3: the goals view on the phone too (rule 6).

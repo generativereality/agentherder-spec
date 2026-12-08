@@ -56,11 +56,36 @@ the sources the coordinator reads.
     ticket's own notifications often say only that something changed.
 13. Issues handed to the herder are work handed over in the period (AH-2 rules 14 and 25).
 
+### Sources the app watches
+
+14. A source MAY be a folder the herder names, where meeting transcripts or chat exports land. The app
+    MAY notice new or changed files there and hand their paths to the coordinator of the assignment the
+    source belongs to, or to the herder's personal session when it belongs to none. It MUST NOT read them
+    into the app, and MUST NOT write to the chat or the meeting tool.
+15. A card raised from a source MUST keep the source and the file it came from with it, so the herder
+    can be told where it came from when they ask. The card does not show it as a line (AH-2 rule 51).
+
+### A source that can't be read
+
+16. A source the coordinator cannot read MUST NOT become a card asking the herder to read it, or to say
+    what it says. Rule 6 applies on the goals that depend on it: each MUST show the source as not read,
+    since when, and why (*Team chat not read since 13:07 · access refused*), on the goal's row and its
+    page.
+17. The coordinator MUST try to get the access back at every check: first the way that last worked,
+    which it MUST keep with the source or its watch (AH-10 rule 21), because a check may start with no
+    memory of the last one; then any other way it has. It MUST NOT conclude from an earlier check's
+    report that a source cannot be read without trying it again. Once it reads, the line goes and the
+    way that worked is kept.
+18. Only when the fix needs the herder's own hand, such as a permission to allow or a sign-in, MAY the
+    coordinator raise one card for that fix, saying exactly what to allow and where. Never a card for
+    what the source says.
+
 ## Adopting AH-11
 
 means your coordinator reads the sources the herder names, turns every question for the herder into a
-card with its exact words, applies what changes a goal to every goal that depends on it, and says when
-a source could not be read.
+card with its exact words, applies what changes a goal to every goal that depends on it, and says on the
+goal when a source could not be read, and why, while it gets the access back, never asking the herder
+to read it instead.
 
 ## Open questions
 
@@ -73,4 +98,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.8: a card keeps its source with it instead of showing it as a line (rule 15); a source that can't be
+  read shows on its goals and is never a card asking the herder to read it, and the coordinator keeps
+  the way in that worked (rules 16 to 18).
+- v0.6: sources the app watches (rules 14, 15).
 - v0.5: first draft.

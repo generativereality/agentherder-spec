@@ -43,6 +43,11 @@ round. A herder looks at the whole herd and decides; the moving along is done by
     checks have stopped running (AH-10) MUST show as *stopped*, not as *working*. A coordinator the
     herder talks to directly is waiting on the herder when it is quiet, and that quiet MUST NOT be
     treated as a fault.
+11. The app MUST find the sessions already running, in every place the herd runs (AH-12), and show
+    each under the goal that names it. A session no goal names MUST show apart, with how many there
+    are, never guessed onto the nearest goal.
+12. Streams MAY run in different places and under different accounts (AH-12). The herd is still one:
+    every stream MUST show in the same views with the same states, wherever it runs.
 
 ## Adopting AH-1
 
@@ -58,6 +63,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 - How does the coordinator tell a stream that is stuck from one that is slow?
 
 ## Changes
+
+- v0.6: sessions already running are found and placed under the goal that names them, never guessed
+  (rule 11); streams may run in different places and accounts, and are still one herd (rule 12).
 
 - v0.5: state is read from a stream's history, never its screen (rule 7); a restarted stream starts
   where its history was made, or not at all (rule 8); closed streams can be reopened (rule 9); the
