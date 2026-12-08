@@ -200,26 +200,41 @@ is one person across all of them.
 ### Your turn
 
 *Your turn* is the one place the herder answers: everything that waits on them, under the assignment
-and goal it belongs to, each card whole. It is the same on every screen (AH-8 rule 18).
+and goal it belongs to, each card whole. It is the same on every screen (AH-8 rule 18). The card's
+question is the only loud thing on it.
 
 46. Your turn MUST hold every open card and every goal's next step that waits on the herder and that
     no card already asks (rule 52), and nothing else.
-47. It MUST open as an overview: one row per assignment with something waiting, with its name, how many
-    wait, and its coordinator's newest step in plain words; under it, one line per goal with something
-    waiting, with its light, its title and how many. A card that names no goal sits under the assignment
-    whose plan or coordinator asked it; a card no assignment claims sits under *Other cards*, last.
-    ([desktop](../mockups/your-turn-overview-desktop.svg), [phone](../mockups/your-turn-overview-phone.svg))
-48. Its order is *most urgent first*, and the screen MUST say so: cards on a red goal first, then
-    orange, green and unlit goals, then cards that serve no goal of the period, by number inside each;
-    the app's own asks last (AH-3 rule 15). The first item of each assignment and goal decides where
-    that assignment and goal stand.
-49. An assignment's row MUST open its page: its cards under their goals' headings, each card whole (AH-3
-    rule 12), to read, talk about and answer right there. A goal's line, or its heading on the page,
-    narrows the page to that goal. Each card says where it sits (*2 of 5*) and offers *Next*, so the
-    herder can go card by card without scrolling through a long one. ([mock-up](../mockups/assignment-page-phone.svg))
-50. A *Show every card* switch MUST show every card whole, by assignment then goal, in one scroll.
+47. It MUST open as an overview, under the screen's title and nothing else (no count or order line
+    under it): for each assignment with something waiting, its name as a small label; under it, one
+    row per goal with something waiting, with its light, its title and how many cards wait on it. The
+    overview MUST NOT add a count per assignment or the coordinator's newest step. A card that names
+    no goal sits under the assignment whose plan or coordinator asked it; a card no assignment claims
+    sits under *Other cards*, last. ([desktop](../mockups/your-turn-overview-desktop.svg),
+    [phone](../mockups/your-turn-overview-phone.svg))
+48. Its order MUST be This week's order (rule 54): assignments in the switch's order, goals in the
+    order This week shows them, and the cards under each goal by number, a goal's next step (rule 52)
+    after its numbered cards; then *Other cards*, the app's own asks last (AH-3 rule 15). Your turn
+    MUST NOT reorder by urgency, so a goal sits in the same place in Your turn as in This week.
+49. An assignment's label MUST open its page: its cards under their goals, each card whole (AH-3 rule
+    12), to read, talk about and answer right there. A goal's row narrows the page to that goal. The
+    herder moves between cards by scrolling: a card MUST NOT show where it sits among the others
+    (*2 of 5*) nor offer a *Next* button. ([mock-up](../mockups/assignment-page-phone.svg))
+50. A *Show every card* switch MUST sit at the bottom of the screen: on a phone fixed just above the
+    tab bar, on a wider screen at the bottom of the Your turn column. On, it shows every card whole, by
+    assignment then goal, in the order of rule 48, in one scroll. There is no other way to narrow Your
+    turn: no assignment picker and no *Only this*.
 51. A card MUST NOT be shown without its context, as a short row that cannot be answered where it
-    stands. The overview's lines are a way to a card, not a list of cards.
+    stands; the overview's rows are a way to a card, not a list of cards. A card shows, in this order:
+    its number and how long it has waited as one quiet line inside its top (*#17 · since Wed*); the
+    question; the note (why); its attachments; *Open review* only when it carries a draft (AH-4); the
+    answers; its own box for the herder's words, spoken or typed (AH-3 rule 13); and *Something's
+    off?* (AH-3 rule 16). It MUST NOT show a line over it saying where it came from, a footer naming
+    the session that asked, its position among the cards or a *Next* button; the goal's light is on
+    the goal's row, not beside the number. The type stays quiet: a serif only for the screen's title
+    and a card's question, one size of sans for everything else, nothing bold but the answers, and
+    grey for all but the question and the answers. An assignment's name is a small grey label in
+    capitals, not a heading.
 52. A goal's next step that waits on the herder MUST show as a card of its own: the step as its title,
     the goal and why under it, *Done* as its answer and the herder's own words beside it, both going to
     the personal session with which goal and which step they are about. It MUST NOT show while a card
@@ -341,6 +356,11 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.8: *Your turn* redone (rules 47 to 51): the card's question is the only loud thing; it follows
+  This week's order, not most urgent first; the overview shows a small label per assignment and one
+  row per goal with how many wait, and no per-assignment count or coordinator's line; *Show every
+  card* sits at the bottom of the screen; no assignment picker, *Only this*, position or *Next*; a
+  card shows its number and age inside its top, and no source line or footer.
 - v0.7: correcting the picture (rules 63 to 66): a goal's page and each chapter say it is the herd's
   picture, who wrote it and when it was last checked; no goal or chapter carries *Looks right* or
   *That's not right*; the herder corrects one by talking with it open, which goes to its coordinator,

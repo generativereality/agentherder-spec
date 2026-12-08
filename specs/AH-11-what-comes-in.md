@@ -62,8 +62,8 @@ the sources the coordinator reads.
     MAY notice new or changed files there and hand their paths to the coordinator of the assignment the
     source belongs to, or to the herder's personal session when it belongs to none. It MUST NOT read them
     into the app, and MUST NOT write to the chat or the meeting tool.
-15. A card raised from a source MUST name the source and the file it came from, so the herder sees where
-    it came from without opening it.
+15. A card raised from a source MUST keep the source and the file it came from with it, so the herder
+    can be told where it came from when they ask. The card does not show it as a line (AH-2 rule 51).
 
 ## Adopting AH-11
 
@@ -82,5 +82,6 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.8: a card keeps its source with it instead of showing it as a line (rule 15).
 - v0.6: sources the app watches (rules 14, 15).
 - v0.5: first draft.
