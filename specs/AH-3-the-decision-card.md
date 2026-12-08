@@ -96,6 +96,13 @@ A card is one question from one session to the herder. It has:
     goes with it, such as the app's version and its recent log, and the herder SHOULD be able to see the
     reports they sent.
 
+### Not a card
+
+18. A question a source the coordinator reads can answer (has someone replied, did something happen) is
+    not a decision and MUST NOT be a card: it is a watch on the goal (AH-10 rules 21 to 26), and a card
+    comes only with the answer or at the nudge time. A card asking the herder to read a source for the
+    coordinator, or to say what it says, MUST NOT be sent (AH-11 rule 16).
+
 ## Adopting AH-3
 
 means your app shows cards with these parts and keeps these rules. How you store, sync or notify is
@@ -113,7 +120,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - v0.8: the card whole is laid out by AH-2 rule 51: number and age inside its top, no line over it
   saying where it came from and no footer naming the session that asked; both are kept with the card
-  (rule 12).
+  (rule 12). A question a source can answer is a watch, not a card, and no card asks the herder to read
+  a source (rule 18).
 - v0.6: an answered card stands for its goal's step until the next check (rule 11); every card whole,
   and the same box on every card and its review page (12, 13); cards the app asks itself, the favour
   at most once a month (14, 15); *Something's off* and *Tell us* (16, 17).
