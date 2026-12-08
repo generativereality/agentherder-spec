@@ -42,7 +42,7 @@ give up the setup they work in.
 6. The answer, tapped or in the herder's own words, MUST be written on the assignment, and the card is
    not raised again for it. An answer that names no one place is kept on the card and not acted on.
 7. Until the card is answered, the work runs where it ran before, so a herder whose tabs already ran in
-   a host sees no change; with nothing else installed, in the app. A herd that joined a team (AH-2
+   a host sees no change; with nothing else installed, in the app. A herd that reads a team's planning (AH-2
    rule 58) runs in the app until a place is picked.
 8. When the place chosen for an assignment is no longer on the computer, its work MUST run in the app,
    and the assignment's row MUST say so. A host that is installed but not open is opened by the app.

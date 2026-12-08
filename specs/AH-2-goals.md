@@ -143,7 +143,7 @@ is one person across all of them.
 34. The app's first run MUST ask about the herder and their work: where they work or who their clients
     are, and what each expects of them. It MUST NOT ask what the agents work on; the app finds the
     sessions already running itself (AH-1). The answer MAY be spoken or typed. Beside the question the
-    app SHOULD offer to join a team that already uses it (rule 58). ([mock-up](../mockups/first-run.svg))
+    app SHOULD offer to read the place the team plans in (rule 58). ([mock-up](../mockups/first-run.svg))
 35. The answer MUST go to the personal session. Before it writes or asks anything, it MUST look at what
     is already on the computer: the sessions running, the folders they work in, and those folders'
     recent history. Then it writes the personal context, one record per assignment, the current
@@ -247,27 +247,37 @@ and goal it belongs to, each card whole. It is the same on every screen (AH-8 ru
     sessions, reasons or who takes a step, and is kept with the herder's own files, not published by
     the app.
 
-### Joining a team
+### Reading the team's planning
 
-A herder whose team already uses the app joins it by pointing at the place the team keeps its goals.
-No invite is needed.
+A herder who works in a team does not plan alone: the team already plans somewhere, in files of its own
+(a weekly plan with each person's goals, a roadmap, objectives, sprint notes), in a synced folder or a
+repository. The herd reads that place; it never writes there. What the herd understood from it is its
+picture (rule 63), kept in the herder's own place (rule 1), and each part of it says the line it was
+read from. No invite is needed, and the first on a team does the same as everyone after.
 
-58. The first run SHOULD offer *My team already uses this app*: the herder picks the folder the team
-    shares (in a synced drive) or gives the address of the team's repository, which the app copies to
-    the computer.
-59. Joining MUST make the team's goals this herd's goals, read and written where the team keeps them,
-    so the app, every coordinator and the herder's own tools see the team's files and nothing is copied
-    over. What is the herder's own MUST stay theirs and out of the team's place: the personal context
-    and the first run's record, what they said to the herd, their card numbers and this computer's
-    record of checks. A joiner still has their own first run (rule 34), told that the assignments
-    already there are the team's.
-60. What a teammate adds to the team's goals MUST reach the joiner by the next check. A repository is
-    brought up to date by the app regularly, only where that needs no merge. What the herder changes
-    there goes back through the herder's own tools: the app MUST NOT push or merge on their behalf.
-61. Joining MUST be refused, with the reason, when the herd has already started on its own or has
-    joined another team. Nothing of the herder's own is deleted to make room for the team's; what is in
-    the way is set aside and kept.
-62. A joiner's assignments run in the app until the herder picks a place for each (AH-12 rule 7).
+58. The first run SHOULD offer to read the place the team plans in: the herder picks any folder (in a
+    synced drive, or a repository already on the computer) or gives the address of the team's
+    repository, which the app copies to the computer. Any folder MUST be accepted; none is refused for
+    lacking a layout of the app's.
+59. The team's place MUST be read only. The app and every session MUST NOT create, change, move or
+    link anything there, and MUST NOT require a folder or a file of the app's own in it. A copied
+    repository is brought up to date by the app regularly, only where that needs no merge; the app MUST
+    NOT commit, push or merge there. The herd's goals, assignments, chapters, proof and the herder's
+    own records stay in the herder's own place (rule 1).
+60. The app MUST find which files the team plans in by what is in them (weeks or sprints, goals,
+    objectives, a roadmap, next steps), not by fixed names, and ask the herder once, as one ordinary
+    card (AH-3), naming those files: *Your team plans in these files: … Read your week's goals from
+    here?* The answer is kept as where the team plans; any other answer goes to the personal session,
+    which keeps the files the herder named. Every check MUST read those files again, so what a
+    teammate changes there reaches the herd by the next check.
+61. Every goal, chapter or assignment taken from the team's files MUST say the line it was read from
+    (the file, and whose or which section: *read from plan.md, Mia, week 50*), kept with it, and
+    the herd's picture line SHOULD show it (rule 63).
+62. When the herder corrects something read from the team's files (rule 64), the herd MUST put its
+    own picture right and SHOULD offer the matching change to the team's file as one card: the file,
+    and the change in the file's own format, for the herder to commit with their own tools. The app
+    MUST NOT write it. Assignments read from a team's place run in the app until the herder picks a
+    place for each (AH-12 rule 7).
 
 ### Correcting the picture
 
@@ -316,12 +326,17 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 - Is a working day the right clock for handed-over work (rule 25) everywhere, or should the herder set
   it per source?
 - What would an invite to a team carry that pointing at the team's folder or repository does not
-  (rules 58 to 62)?
+  (rules 58 to 62)? Should teammates share anything beyond the team's own files (who took which
+  stream), and where, without writing into the team's place?
 - Should a confirmation grow old (rule 65): a goal confirmed in an earlier period, or before its last
   big change, shown as needing a look again?
 
 ## Changes
 
+- v0.7: reading the team's planning (rules 58 to 62) replaces joining a team: the team's folder or
+  repository is read, never written; the files the team plans in are found by what is in them and
+  confirmed on one card; each goal says the line it was read from; a correction offers the matching
+  change to the team's file as a card. The first run offers it beside its question (rule 34).
 - v0.7: correcting the picture (rules 63 to 66): every goal and chapter says it is the herd's picture,
   who wrote it and when the herder last confirmed it; *That's not right* opens the talk control
   addressed to it, as a correction for its coordinator; *Looks right* records the day.
