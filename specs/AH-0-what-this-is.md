@@ -13,9 +13,11 @@ The goals, the roadmap and the status an app following these specs shows are not
 the herder holds it. They are what the herd understood: the context its sessions have, written by them
 and mirrored back. A large part of herding is keeping that picture true: saying *no, you misunderstood
 this, the goals this week are these*, and telling the herd when things change, until the picture
-matches what is real and the sessions can do their work accurately. So every goal and the roadmap say
-whose picture they are, who wrote them and when the herder last confirmed them, and one tap corrects
-them (AH-2 rules 63 to 66).
+matches what is real and the sessions can do their work accurately. So a goal's page and the roadmap
+say whose picture they are, who wrote them and when they were last checked. The herder corrects them
+the way they say everything else: by talking, with the goal or chapter open, and the herd rewrites it
+and says what changed. Nobody confirms goals one by one; the herd asks only when it is unsure (AH-2
+rules 63 to 67).
 
 ## Words
 
@@ -43,7 +45,7 @@ them (AH-2 rules 63 to 66).
   goal (AH-2).
 - **Talk control:** the one control on every screen for speaking to the herd (AH-8).
 - **Picture:** what the app shows of the goals, the roadmap and their state: the herd's understanding,
-  which the herder confirms or corrects (AH-2).
+  which the herder corrects by talking with it open (AH-2).
 
 The words MUST, MUST NOT, SHOULD and MAY are used as in RFC 2119: a MUST is what adopting a spec
 promises, a SHOULD is strong advice, a MAY is left to you.
@@ -106,7 +108,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.7: what the app shows is the herd's picture, not the herder's plan; the word *picture*.
+- v0.7: what the app shows is the herd's picture, not the herder's plan, corrected by talking; the
+  word *picture*.
 - v0.6: adds AH-12 *Where the herd runs*, the words *session host*, *account*, *Your turn* and *talk
   control*, and wireframe mock-ups.
 - v0.6: the words *assignment*, *personal session* and *chapter*; a coordinator is per

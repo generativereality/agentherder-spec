@@ -59,12 +59,13 @@ A card is one question from one session to the herder. It has:
 
 ### The card whole
 
-12. Wherever a card is shown it MUST be whole, and the same on every screen. Over it: its number, its
-    goal's light, the assignment and goal it serves (or the headings above it say so), how long it has
-    waited, and where what it asks came from (AH-11 rule 15). Then the ask, the note, the answers, the
-    herder's own words (rule 3) and the review page's link. Under it: the session that asked, with what
-    that session is doing now, and where the answer goes. When the session that asked has stopped, the
-    card MUST say so, and that the answer will start it again (AH-5 rule 1).
+12. Wherever a card is shown it MUST be whole, and the same on every screen: its number and how long it
+    has waited, the ask, the note, its attachments, the review page's link when it carries a draft, the
+    answers, the herder's own words (rule 3) and *Something's off* (rule 16), as AH-2 rule 51 lays
+    out. The assignment and goal it serves are said by the headings above it. Where what it asks came
+    from (AH-11 rule 15) and the session that asked are kept with the card, not shown as lines over or
+    under it. When the session that asked has stopped, the note MUST say so, and that the answer will
+    start it again (AH-5 rule 1).
 13. The box for the herder's own words MUST be the same on every card: type, attach a file or a picture,
     or speak, with what was spoken kept as a recording until it is sent (AH-8 rule 13). The card and its
     review page share one box: what was started in one is there in the other.
@@ -95,6 +96,13 @@ A card is one question from one session to the herder. It has:
     goes with it, such as the app's version and its recent log, and the herder SHOULD be able to see the
     reports they sent.
 
+### Not a card
+
+18. A question a source the coordinator reads can answer (has someone replied, did something happen) is
+    not a decision and MUST NOT be a card: it is a watch on the goal (AH-10 rules 21 to 26), and a card
+    comes only with the answer or at the nudge time. A card asking the herder to read a source for the
+    coordinator, or to say what it says, MUST NOT be sent (AH-11 rule 16).
+
 ## Adopting AH-3
 
 means your app shows cards with these parts and keeps these rules. How you store, sync or notify is
@@ -105,11 +113,15 @@ yours.
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - Should a card be able to expire, or say by when it needs an answer, and what happens when that passes?
-- Is *most urgent first* (AH-2 rule 48) the right order, or should the herder be able to put their own
-  priority on a card?
+- Is This week's order (AH-2 rule 48) the right order for cards, or should the herder be able to put
+  their own priority on a card?
 
 ## Changes
 
+- v0.8: the card whole is laid out by AH-2 rule 51: number and age inside its top, no line over it
+  saying where it came from and no footer naming the session that asked; both are kept with the card
+  (rule 12). A question a source can answer is a watch, not a card, and no card asks the herder to read
+  a source (rule 18).
 - v0.6: an answered card stands for its goal's step until the next check (rule 11); every card whole,
   and the same box on every card and its review page (12, 13); cards the app asks itself, the favour
   at most once a month (14, 15); *Something's off* and *Tell us* (16, 17).

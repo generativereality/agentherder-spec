@@ -48,8 +48,9 @@ The herder looks at the herd and says what they think about what they see. The t
 control on every screen, always there, that sends what they say with what they were looking at.
 ([mock-up](../mockups/talk-box.svg))
 
-12. Every screen MUST have one talk control, always in view and never covering the cards. The screens
-    stay usable while the herder talks: they can scroll, open an assignment or go to another view, and
+12. Every screen MUST have one talk control, always in view and never covering the cards, and it MUST
+    say what it is addressed to: *Hold or tap to talk about* the goal or chapter open (AH-2 rule 64),
+    else the card, the assignment or the page (*This week · all assignments*). The screens stay usable while the herder talks: they can scroll, open an assignment or go to another view, and
     keep talking.
 13. The herder MUST be able to hold the control to talk, or tap it to start and tap again to stop.
     Stopping keeps the recording; it does not send it. With a recording kept, the herder MUST be able
@@ -61,9 +62,9 @@ control on every screen, always there, that sends what they say with what they w
     Website · Chapter 2*), so that "this one" and "that chapter" mean something to whoever reads it.
 15. Where it goes MUST be decided on the host, from the screens seen: when they show exactly one
     assignment, its coordinator; when they show several, or none (the overview, settings), the
-    personal session (AH-2 rule 32). The control need not say where it goes. A correction is the one
-    exception: the control opened by *That's not right* goes to that goal's or chapter's coordinator
-    and says what it corrects (AH-2 rule 64).
+    personal session (AH-2 rule 32). With a goal's page or a chapter open, that goal or chapter is
+    what was on screen, so the words go to its assignment's coordinator (AH-2 rule 64); no button
+    addresses the control.
 16. What the herder said MUST go as it was said: the app does not split it, rewrite it or show it back
     for a check before or after it goes. The recording is turned into text on the host (rule 7), and
     kept beside its text (AH-5 rule 2).
@@ -98,8 +99,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.7: the talk control opened by *That's not right* is addressed to the goal or chapter it corrects
-  (rule 15, AH-2 rule 64).
+- v0.7: the talk control says what it is addressed to, and with a goal's page or a chapter open it
+  goes to that one's coordinator (rules 12 and 15, AH-2 rule 64).
 - v0.7: how a phone reaches a host on another network is now [AH-13 The relay](AH-13-the-relay.md);
   the open question is closed.
 - v0.6: talking from any screen: one talk control on every screen, stop keeps the recording, every

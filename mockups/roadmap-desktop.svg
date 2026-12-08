@@ -24,7 +24,6 @@
   <path d="M1142 612 L1142 602 Q1142 598 1146 598 Q1150 598 1150 602 L1150 613 Q1150 617 1146 617 Q1142 617 1142 613" stroke="#444" stroke-width="1.5" fill="none"/>
   <text x="24" y="122" font-size="26" font-weight="bold" fill="#222" text-anchor="start">Roadmap</text>
   <text x="24" y="146" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Each chapter ends when its lines are true. Lines stay in pencil until a check measured them.</text>
-  <text x="24" y="161" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">This is the herd’s picture of where the work is going. Open a chapter to say it looks right, or that it’s not.</text>
   <text x="206.0" y="186" font-size="13" font-weight="600" fill="#777" text-anchor="start">Dec</text>
   <line x1="200.0" y1="196" x2="200.0" y2="546" stroke="#e4e4e4" stroke-width="1"/>
   <text x="446.0" y="186" font-size="13" font-weight="600" fill="#777" text-anchor="start">Jan</text>
@@ -40,9 +39,7 @@
   <text x="212.0" y="241" font-size="13" font-weight="600" fill="#fff" text-anchor="start">Chapter 2: Sign-up that sells</text>
   <rect x="651.2" y="220" width="316.80000000000007" height="32" rx="6" fill="#fff" stroke="#444" stroke-width="1" stroke-dasharray="6 4"/>
   <text x="663.2" y="241" font-size="13" font-weight="normal" fill="#222" text-anchor="start">Chapter 3 (drafted)</text>
-  <text x="200" y="272" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Herd’s picture · by the coordinator · you confirmed it 1 Dec</text>
-  <text x="500" y="272" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">Looks right</text>
-  <text x="580" y="272" font-size="11" font-weight="600" fill="#222" text-anchor="start" text-decoration="underline">That’s not right</text>
+  <text x="200" y="272" font-size="11" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">The herd’s picture · written by the coordinator · checked 10:48 today</text>
   <line x1="24" y1="296" x2="1176" y2="296" stroke="#e4e4e4" stroke-width="1"/>
   <text x="24" y="342" font-size="15" font-weight="600" fill="#222" text-anchor="start">Mobile app</text>
   <rect x="200.0" y="322" width="595.2" height="32" rx="6" fill="#444" stroke="#444" stroke-width="1"/>
@@ -55,5 +52,5 @@
   <rect x="884.0" y="436" width="170" height="28" rx="8" fill="#fff" stroke="#bbb" stroke-width="1"/>
   <text x="969.0" y="455" font-size="12" font-weight="normal" fill="#222" text-anchor="middle">Say when it ends</text>
   <line x1="24" y1="478" x2="1176" y2="478" stroke="#e4e4e4" stroke-width="1"/>
-  <text x="24" y="556" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Solid: the current chapter. Dashed: the next chapter, drafted in pencil. Fading: a chapter whose end is not said yet. Under the chapter: whose picture it is, with Looks right and That’s not right.</text>
+  <text x="24" y="556" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Solid: the current chapter. Dashed: the next chapter, drafted in pencil. Fading: a chapter whose end is not said yet. Under the chapter: whose picture it is and when it was checked. To correct it, open it and talk.</text>
 </svg>

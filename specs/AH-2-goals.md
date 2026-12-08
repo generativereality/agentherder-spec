@@ -33,7 +33,9 @@ against it.
 8. The app's first view MUST be the current period's goals. It MAY open on *Your turn* (rule 46),
    which shows what waits on the herder under its assignments and goals, with the goals view one tap
    away. In the goals view each goal shows its state, the fact today in one line, the one next step that
-   moves it, and who takes that step: a stream, a person, or *nobody*. ([mock-up](../mockups/goals-view-desktop.svg))
+   moves it, and who takes that step: a stream, a person, or *nobody*, each goal shown whole and
+   opening its own page with one tap (rule 67). ([desktop](../mockups/goals-view-desktop.svg),
+   [phone](../mockups/goals-view-phone.svg))
 9. A goal's state MUST be one of *demoable* (it can be shown in production now), *moving*, *waiting on
    you* (a card is open for it, AH-3), *blocked* (with who or what it waits on) or *not checked*. A
    demoable goal stays *demoable* even when it still has next steps: the state says what can be shown
@@ -198,26 +200,41 @@ is one person across all of them.
 ### Your turn
 
 *Your turn* is the one place the herder answers: everything that waits on them, under the assignment
-and goal it belongs to, each card whole. It is the same on every screen (AH-8 rule 18).
+and goal it belongs to, each card whole. It is the same on every screen (AH-8 rule 18). The card's
+question is the only loud thing on it.
 
 46. Your turn MUST hold every open card and every goal's next step that waits on the herder and that
     no card already asks (rule 52), and nothing else.
-47. It MUST open as an overview: one row per assignment with something waiting, with its name, how many
-    wait, and its coordinator's newest step in plain words; under it, one line per goal with something
-    waiting, with its light, its title and how many. A card that names no goal sits under the assignment
-    whose plan or coordinator asked it; a card no assignment claims sits under *Other cards*, last.
-    ([desktop](../mockups/your-turn-overview-desktop.svg), [phone](../mockups/your-turn-overview-phone.svg))
-48. Its order is *most urgent first*, and the screen MUST say so: cards on a red goal first, then
-    orange, green and unlit goals, then cards that serve no goal of the period, by number inside each;
-    the app's own asks last (AH-3 rule 15). The first item of each assignment and goal decides where
-    that assignment and goal stand.
-49. An assignment's row MUST open its page: its cards under their goals' headings, each card whole (AH-3
-    rule 12), to read, talk about and answer right there. A goal's line, or its heading on the page,
-    narrows the page to that goal. Each card says where it sits (*2 of 5*) and offers *Next*, so the
-    herder can go card by card without scrolling through a long one. ([mock-up](../mockups/assignment-page-phone.svg))
-50. A *Show every card* switch MUST show every card whole, by assignment then goal, in one scroll.
+47. It MUST open as an overview, under the screen's title and nothing else (no count or order line
+    under it): for each assignment with something waiting, its name as a small label; under it, one
+    row per goal with something waiting, with its light, its title and how many cards wait on it. The
+    overview MUST NOT add a count per assignment or the coordinator's newest step. A card that names
+    no goal sits under the assignment whose plan or coordinator asked it; a card no assignment claims
+    sits under *Other cards*, last. ([desktop](../mockups/your-turn-overview-desktop.svg),
+    [phone](../mockups/your-turn-overview-phone.svg))
+48. Its order MUST be This week's order (rule 54): assignments in the switch's order, goals in the
+    order This week shows them, and the cards under each goal by number, a goal's next step (rule 52)
+    after its numbered cards; then *Other cards*, the app's own asks last (AH-3 rule 15). Your turn
+    MUST NOT reorder by urgency, so a goal sits in the same place in Your turn as in This week.
+49. An assignment's label MUST open its page: its cards under their goals, each card whole (AH-3 rule
+    12), to read, talk about and answer right there. A goal's row narrows the page to that goal. The
+    herder moves between cards by scrolling: a card MUST NOT show where it sits among the others
+    (*2 of 5*) nor offer a *Next* button. ([mock-up](../mockups/assignment-page-phone.svg))
+50. A *Show every card* switch MUST sit at the bottom of the screen: on a phone fixed just above the
+    tab bar, on a wider screen at the bottom of the Your turn column. On, it shows every card whole, by
+    assignment then goal, in the order of rule 48, in one scroll. There is no other way to narrow Your
+    turn: no assignment picker and no *Only this*.
 51. A card MUST NOT be shown without its context, as a short row that cannot be answered where it
-    stands. The overview's lines are a way to a card, not a list of cards.
+    stands; the overview's rows are a way to a card, not a list of cards. A card shows, in this order:
+    its number and how long it has waited as one quiet line inside its top (*#17 · since Wed*); the
+    question; the note (why); its attachments; *Open review* only when it carries a draft (AH-4); the
+    answers; its own box for the herder's words, spoken or typed (AH-3 rule 13); and *Something's
+    off?* (AH-3 rule 16). It MUST NOT show a line over it saying where it came from, a footer naming
+    the session that asked, its position among the cards or a *Next* button; the goal's light is on
+    the goal's row, not beside the number. The type stays quiet: a serif only for the screen's title
+    and a card's question, one size of sans for everything else, nothing bold but the answers, and
+    grey for all but the question and the answers. An assignment's name is a small grey label in
+    capitals, not a heading.
 52. A goal's next step that waits on the herder MUST show as a card of its own: the step as its title,
     the goal and why under it, *Done* as its answer and the herder's own words beside it, both going to
     the personal session with which goal and which step they are about. It MUST NOT show while a card
@@ -228,9 +245,11 @@ and goal it belongs to, each card whole. It is the same on every screen (AH-8 ru
 ### This week and the Roadmap
 
 54. The goals view (*This week*) SHOULD show one block per assignment, in the switch's order, an
-    assignment with no goal this period included; each goal one row with its light, whether it has a
-    proof (rule 57), and either **you** on a step that waits on the herder or what it waits on, with
-    *no agent on it* when nothing moves it. A banner MUST say how many next steps nobody takes (rule
+    assignment with no goal this period included; each goal one row, shown whole: its light, its title
+    never cut short, the fact today, its next step and who takes it (**you** on a step that waits on
+    the herder, *no agent on it* when nothing moves it, or what it waits on outside), how many cards
+    wait on it, and whether it has a proof (rule 57). A tap on the row opens the goal's page (rule
+    67). A banner MUST say how many next steps nobody takes (rule
     17). Blocks stand side by side, three at most, then wrap downwards, never sideways.
 55. The chapters (rule 37) SHOULD show as a *Roadmap*: one lane per assignment, months across the top,
     today as a line, the current chapter as a solid bar and a drafted next chapter as a dashed one. A
@@ -283,35 +302,50 @@ read from. No invite is needed, and the first on a team does the same as everyon
 
 The goals, the Roadmap and every state on them are written by the herd: they are what its sessions
 understood, not what the herder holds in their head (AH-0). The herder's main way to steer is to say
-where that picture is wrong, and to say that it is right, so the herd knows which parts it can lean on.
-([mock-up](../mockups/goals-view-desktop.svg))
+where that picture is wrong. They say it by talking, with the goal or chapter open, the way they say
+everything else (AH-8 rule 12); no goal carries buttons of its own for it.
+([goal's page](../mockups/goal-page-phone.svg), [correcting by talking](../mockups/goal-page-talking-phone.svg))
 
-63. Under every goal, and under each chapter on the Roadmap, the app MUST show one quiet line: that it
-    is the herd's picture, who wrote it, and when the herder last confirmed it, or that they have not
-    yet (*The herd's picture · written by the coordinator · you confirmed it 3 Dec*). The app MUST NOT
-    present the herd's picture as the herder's own words.
-64. Beside that line, *That's not right* MUST be one tap. It opens the talk control (AH-8 rule 12)
-    already addressed to that goal or chapter, and says so (*Correcting "Sign-up mails reach new
-    users"*). What the herder then says goes to the coordinator of that goal's assignment (rule 31) as
-    a correction of it, with that goal or chapter as what was on screen, whatever else the herder
-    looked at while talking. The coordinator MUST take the herder's words as how it really is: rewrite
-    the goal or chapter to match where it lives (rule 1), put right what rested on the old picture
-    (next steps, streams, open cards, ending lines), and tell the herder what it changed.
-    When it cannot tell what the herder means, it asks one card. A correction is the herder changing
-    their own goal (rule 3), so it needs no further card to be agreed.
-65. Beside it, *Looks right* MUST record the day the herder confirmed the goal or chapter, in the
-    place it lives (rule 1), and send nothing else. Only the herder's *Looks right* sets that day. A
-    session that changes what a goal or chapter means MUST clear it, so the line says it is no longer
-    confirmed.
+63. A goal's page (rule 67), and each chapter on the Roadmap, MUST show one quiet line: that it is the
+    herd's picture, who wrote it, and when it was last checked (*The herd's picture · written by the
+    coordinator · checked 10:48 today*), or that it has not been checked yet. The app MUST NOT present
+    the herd's picture as the herder's own words, and MUST NOT ask the herder to confirm goals or
+    chapters one by one: no *Looks right* or *That's not right* under a goal or a chapter.
+64. With a goal's page or a chapter open, the talk control MUST say it is about that goal or chapter
+    (*Hold or tap to talk about Sign-up mails reach new users*), and what the herder says goes to the
+    coordinator of that goal's assignment (rule 31), with that goal or chapter as what was on screen,
+    whatever else the herder looked at while talking (AH-8 rule 15). The coordinator MUST take the
+    herder's words as how it really is: rewrite the goal or chapter to match where it lives (rule 1),
+    put right what rested on the old picture (next steps, streams, open cards, ending lines), and say
+    what changed, on the goal. When it cannot tell what the herder means, it asks one card. A
+    correction is the herder changing their own goal (rule 3), so it needs no further card to be agreed,
+    and nothing asks the herder to check the rewrite: if it is still wrong, they talk again.
+65. The herd asks about a goal only when it is unsure the goal still holds, for example when the
+    team's plan and the goals disagree, or a goal has lost its reason. It asks one ordinary card in Your
+    turn, under that goal (*Is "Reports page loads in 2 s" still this week's goal?*), with what it saw.
+    It MUST NOT raise a card asking whether all the goals are right, nor ask about a goal it has no
+    doubt about. ([mock-up](../mockups/your-turn-goal-question-phone.svg))
 66. Who wrote a goal or a chapter MUST be kept with it: the coordinator, the herder, the personal
     session or a named session. With nothing kept, the line leaves the writer out; the app never
     guesses one.
+
+### A goal's page
+
+67. Every goal MUST open its own page with one tap, on every screen (AH-8 rule 18). The page shows,
+    under the goal's title, its state and assignment and the quiet line (rule 63): what done looks
+    like; why it matters this period; its state now as measured, and when it was checked (rule 10);
+    the next step and who takes it; the streams on it, each of which can be opened; its open cards,
+    each of which can be opened to answer it; its proof (rule 57); and where it came from (the period's
+    plan, carried over, a chapter's line or a new ask). A section the goal's files say nothing about
+    MUST be left out, never filled in by the app. ([phone](../mockups/goal-page-phone.svg),
+    [desktop](../mockups/goals-view-desktop.svg))
 
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
 against them in production, and opens on them: each goal with its measured state, its next step and who
-takes it, shown as the herd's picture that the herder confirms or corrects in one tap.
+takes it, each opening its own page, shown as the herd's picture that the herder corrects by talking
+with the goal open, and asked about only when the herd is unsure.
 
 ## Open questions
 
@@ -328,18 +362,25 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 - What would an invite to a team carry that pointing at the team's folder or repository does not
   (rules 58 to 62)? Should teammates share anything beyond the team's own files (who took which
   stream), and where, without writing into the team's place?
-- Should a confirmation grow old (rule 65): a goal confirmed in an earlier period, or before its last
-  big change, shown as needing a look again?
+- When the herd is unsure about several goals at once (rule 65), should it still ask one card per goal,
+  or one card for the period?
 
 ## Changes
 
+- v0.8: *Your turn* redone (rules 47 to 51): the card's question is the only loud thing; it follows
+  This week's order, not most urgent first; the overview shows a small label per assignment and one
+  row per goal with how many wait, and no per-assignment count or coordinator's line; *Show every
+  card* sits at the bottom of the screen; no assignment picker, *Only this*, position or *Next*; a
+  card shows its number and age inside its top, and no source line or footer.
 - v0.7: reading the team's planning (rules 58 to 62) replaces joining a team: the team's folder or
   repository is read, never written; the files the team plans in are found by what is in them and
   confirmed on one card; each goal says the line it was read from; a correction offers the matching
   change to the team's file as a card. The first run offers it beside its question (rule 34).
-- v0.7: correcting the picture (rules 63 to 66): every goal and chapter says it is the herd's picture,
-  who wrote it and when the herder last confirmed it; *That's not right* opens the talk control
-  addressed to it, as a correction for its coordinator; *Looks right* records the day.
+- v0.7: correcting the picture (rules 63 to 66): a goal's page and each chapter say it is the herd's
+  picture, who wrote it and when it was last checked; no goal or chapter carries *Looks right* or
+  *That's not right*; the herder corrects one by talking with it open, which goes to its coordinator,
+  who rewrites it and says what changed; the herd asks one card about a goal only when unsure. A goal's
+  page (rule 67); goals shown whole in the list (rules 8, 54).
 - v0.6: *Your turn*, by assignment and goal, every card whole (rules 46 to 53); This week and the
   Roadmap (54 to 56); proof (57); joining a team with no invite (58 to 62); the first view may be Your
   turn (rule 8); talk goes to the coordinator of the assignment in view (31); the personal session
