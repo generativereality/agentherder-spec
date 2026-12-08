@@ -276,6 +276,8 @@ understood, not what the herder holds in their head (AH-0). The herder's main wa
 where that picture is wrong, and to say that it is right, so the herd knows which parts it can lean on.
 ([mock-up](../mockups/goals-view-desktop.svg))
 
+> Draft note: the redrawn mock-ups ([goals](../mockups/goals-view-phone.svg), [a goal's page](../mockups/goal-page-phone.svg), [correcting by talking](../mockups/goal-page-talking-phone.svg), [the herd asks](../mockups/your-turn-goal-question-phone.svg)) drop the per-goal *Looks right* and *That's not right*; rules 63 to 65 are to be rewritten to match.
+
 63. Under every goal, and under each chapter on the Roadmap, the app MUST show one quiet line: that it
     is the herd's picture, who wrote it, and when the herder last confirmed it, or that they have not
     yet (*The herd's picture · written by the coordinator · you confirmed it 3 Dec*). The app MUST NOT
