@@ -39,7 +39,9 @@ A card is one question from one session to the herder. It has:
    does not depend on it.
 5. A card the herder dismisses is a no. The session MUST NOT ask it again in other words.
 6. The herder MUST be able to answer several cards in one message by number, for example
-   `176 A, 177 merge, 178 later`.
+   `176 A, 177 merge, 178 later`. The talk control (AH-8 rule 12) takes it: when every part of what
+   is said or typed starts with the number of an open card, it answers those cards, a letter picking
+   that offered answer, and anything else goes as talk.
 7. A card MUST name its goal or say `none`. An app MAY refuse a card that does neither, or one that
    names a goal the current period does not have.
 8. Numbers SHOULD stay short. An app MAY start each period at 1, above any card still open from the
@@ -118,6 +120,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.9: answering several cards by number goes through the talk control (rule 6).
 - v0.8: the card whole is laid out by AH-2 rule 51: number and age inside its top, no line over it
   saying where it came from and no footer naming the session that asked; both are kept with the card
   (rule 12). A question a source can answer is a watch, not a card, and no card asks the herder to read

@@ -173,5 +173,5 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.7: who may use a relay is the relay's own choice, and the pairing's security never rests on it (rule 2); a relay that asks for a sign-in says so (rule 9).
+- v0.9: who may use a relay is the relay's own choice, and the pairing's security never rests on it (rule 2); a relay that asks for a sign-in says so (rule 9).
 - v0.7: first draft, answering AH-8's open question on how a phone reaches a host on another network.

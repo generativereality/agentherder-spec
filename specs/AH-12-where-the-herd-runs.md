@@ -25,8 +25,12 @@ give up the setup they work in.
 2. The personal session and every assignment's coordinator (AH-2 rules 28 and 32) MUST run in the app.
    A coordinator already running in another host when the app starts doing this keeps running there
    until it ends, so nothing starts twice; when it starts again, it starts in the app.
-3. A session in the app has no terminal. The herder MUST still be able to read what it is doing and
-   what it said, in the app. *Open in a terminal* is offered only where a session's host has one.
+3. A session in the app has no terminal of its own, but the herder MUST still be able to read what it
+   is doing and what it said, in the app: opening a stream shows its record there. Where the app can
+   attach to the session itself, because it runs in the app's own runner or in a terminal
+   multiplexer or session host the app can attach to, opening it SHOULD show the session inline, as
+   a live terminal the herder can read and type into. *Open in a terminal* is offered only where a
+   session's host has one.
 
 ### Each assignment picks a place
 
@@ -114,4 +118,6 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.9: opening a stream shows its record, and the live session inline where the app can attach
+  to it (rule 3).
 - v0.6: first draft.
