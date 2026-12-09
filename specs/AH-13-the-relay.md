@@ -22,8 +22,11 @@ without asking either side to open a door it is not allowed to open. That someth
 
 1. A screen MUST join a host only through something the herder shows or scans on the host, such as a
    code or a link, and the herder confirms it on the host. Nothing else pairs them.
-2. Pairing MUST NOT need an account with the relay's operator, and MUST NOT need the host and the
-   screen to share a cloud account.
+2. Pairing MUST NOT need the host and the screen to share a cloud account. Who may use a relay is
+   the relay's own choice: it may be open, or ask for a sign-in, such as a company's for its own
+   people, or for a device the company manages. Whatever it asks for, the pairing's security never
+   rests on it: the pairing secret never reaches the relay (rule 7), and what travels stays sealed
+   (rule 6).
 3. Either side MUST be able to unpair. Unpairing ends the pairing on both sides, and the relay drops
    everything it holds for it.
 
@@ -44,8 +47,9 @@ without asking either side to open a door it is not allowed to open. That someth
 8. This holds for every kind of relay, the platform's cloud included: where a cloud offers fields its
    operator cannot read, with keys that stay on the herder's own devices, the app SHOULD use them.
 9. What a relay can see MUST be stated to the herder: which opaque pairing ids exist, the sizes and
-   times of messages, and the addresses they come from. Anything more, such as what a wake needs
-   (rule 20), MUST be stated where it is used.
+   times of messages, and the addresses they come from, and, where the relay asks for a sign-in,
+   who signed in. Anything more, such as what a wake needs (rule 20), MUST be stated where it is
+   used.
 
 ### Delivery
 
@@ -169,4 +173,5 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.9: who may use a relay is the relay's own choice, and the pairing's security never rests on it (rule 2); a relay that asks for a sign-in says so (rule 9).
 - v0.7: first draft, answering AH-8's open question on how a phone reaches a host on another network.

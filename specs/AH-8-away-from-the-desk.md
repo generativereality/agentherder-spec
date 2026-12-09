@@ -81,6 +81,13 @@ control on every screen, always there, that sends what they say with what they w
     reordered cards move only the others. A card answered elsewhere while it is open stays, marked as
     answered, until the herder moves on. An update MUST NOT stop a recording the herder is making.
 
+## A phone in someone else's hand
+
+20. On a phone or tablet the app MUST ask for the device's own biometrics (or its passcode) every time
+    it opens, and again whenever it comes back after leaving the screen. Someone holding an unlocked
+    device MUST NOT be able to read a card, answer one, or speak to the herd.
+21. The app MUST show none of its content in the device's app switcher or recent-apps view.
+
 ## Adopting AH-8
 
 means a herder can do all of their deciding from a phone, and is interrupted only when a decision is
@@ -99,6 +106,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.9: the phone locks: biometrics to open and on every return, nothing in the app switcher
+  (rules 20, 21).
 - v0.7: the talk control says what it is addressed to, and with a goal's page or a chapter open it
   goes to that one's coordinator (rules 12 and 15, AH-2 rule 64).
 - v0.7: how a phone reaches a host on another network is now [AH-13 The relay](AH-13-the-relay.md);

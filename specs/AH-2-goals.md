@@ -250,7 +250,9 @@ question is the only loud thing on it.
     the herder, *no agent on it* when nothing moves it, or what it waits on outside), how many cards
     wait on it, and whether it has a proof (rule 57). A tap on the row opens the goal's page (rule
     67). A banner MUST say how many next steps nobody takes (rule
-    17). Blocks stand side by side, three at most, then wrap downwards, never sideways.
+    17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
+    in its block MUST be kept with the goal, where it lives (rule 1), and kept when the goal is
+    rewritten (rule 64), so Your turn and This week show it in the same place.
 55. The chapters (rule 37) SHOULD show as a *Roadmap*: one lane per assignment, months across the top,
     today as a line, the current chapter as a solid bar and a drafted next chapter as a dashed one. A
     chapter whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
@@ -334,7 +336,7 @@ everything else (AH-8 rule 12); no goal carries buttons of its own for it.
 67. Every goal MUST open its own page with one tap, on every screen (AH-8 rule 18). The page shows,
     under the goal's title, its state and assignment and the quiet line (rule 63): what done looks
     like; why it matters this period; its state now as measured, and when it was checked (rule 10);
-    the next step and who takes it; the streams on it, each of which can be opened; its open cards,
+    the next step and who takes it; the streams on it, each of which opens as AH-12 rule 3 says; its open cards,
     each of which can be opened to answer it; its proof (rule 57); and where it came from (the period's
     plan, carried over, a chapter's line or a new ask). A section the goal's files say nothing about
     MUST be left out, never filled in by the app. ([phone](../mockups/goal-page-phone.svg),
@@ -367,6 +369,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.9: a goal keeps its place in its block when rewritten (rule 54); a stream on a goal's page
+  opens as AH-12 rule 3 says (rule 67).
 - v0.8: *Your turn* redone (rules 47 to 51): the card's question is the only loud thing; it follows
   This week's order, not most urgent first; the overview shows a small label per assignment and one
   row per goal with how many wait, and no per-assignment count or coordinator's line; *Show every
