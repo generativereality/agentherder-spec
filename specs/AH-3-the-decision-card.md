@@ -117,7 +117,8 @@ job, after the answer has gone.
 
 19. The answer box MUST always be a text field the herder can type into, with the microphone and the
     paperclip beside it, in every state: empty, while recording, with a recording kept, and with files
-    attached.
+    attached. The one exception is the talk control on a phone, which MAY take voice and files only
+    (AH-8 rule 17).
 20. The herder MUST be able to hold the microphone to talk and let go to stop, or tap it once to start
     and tap it again to stop. Either way, stopping keeps the recording in the box. It does not send it,
     and it does not turn it into text in the field.

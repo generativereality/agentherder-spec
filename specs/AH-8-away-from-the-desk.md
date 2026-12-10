@@ -68,9 +68,10 @@ control on every screen, always there, that sends what they say with what they w
 16. What the herder said MUST go as it was said: the app does not split it, rewrite it or show it back
     for a check before or after it goes. What goes is the recording; it is turned into text on the host
     (rule 7) before the words reach anyone, and kept beside its text (AH-5 rule 2).
-17. The talk control MUST also take typed words, on every screen, the phone included, and they go the
-    same way, alone or with a recording (AH-3 rules 19 and 24). A card keeps its own box for answering
-    it (AH-3 rule 13).
+17. On a screen with a keyboard the talk control MUST also take typed words, and they go the same way,
+    alone or with a recording (AH-3 rules 19 and 24). On a phone it MAY take voice and files only: there
+    it sits over the tabs, and a keyboard would cover what the herder is talking about. A card keeps its
+    own box for answering it (AH-3 rule 13), and that box always takes typed words.
 
 ## The same on every screen
 
@@ -109,7 +110,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - v0.12: the talk control is the answer box of AH-3 (rules 13, 16, 17): the button that throws a kept
   recording away says *Discard*; what goes is the recording, written down on the host; typing is a
-  MUST on every screen, not a MAY.
+  MUST on a screen with a keyboard, and the phone's talk control MAY stay voice and files only.
 - v0.9: the phone locks: biometrics to open and on every return, nothing in the app switcher
   (rules 20, 21).
 - v0.7: the talk control says what it is addressed to, and with a goal's page or a chapter open it
