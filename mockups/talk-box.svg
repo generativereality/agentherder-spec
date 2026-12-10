@@ -80,7 +80,7 @@
   <text x="906" y="320" font-size="13" font-weight="600" fill="#222" text-anchor="start">0:12</text>
   <text x="952" y="320" font-size="13" font-weight="600" fill="#222" text-anchor="start">Add more</text>
   <path d="M1040 319 L1040 309 Q1040 305 1044 305 Q1048 305 1048 309 L1048 320 Q1048 324 1044 324 Q1040 324 1040 320" stroke="#444" stroke-width="1.5" fill="none"/>
-  <text x="1068" y="320" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Record again</text>
+  <text x="1068" y="320" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Discard</text>
   <text x="1212" y="321" font-size="16" font-weight="normal" fill="#777" text-anchor="middle">✕</text>
   <line x1="861" y1="344" x2="1249" y2="344" stroke="#bbb" stroke-width="1"/>
   <rect x="889.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>

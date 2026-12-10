@@ -69,8 +69,9 @@ A card is one question from one session to the herder. It has:
     under it. When the session that asked has stopped, the note MUST say so, and that the answer will
     start it again (AH-5 rule 1).
 13. The box for the herder's own words MUST be the same on every card: type, attach a file or a picture,
-    or speak, with what was spoken kept as a recording until it is sent (AH-8 rule 13). The card and its
-    review page share one box: what was started in one is there in the other.
+    or speak, with what was spoken kept as a recording until it is sent. It is the answer box, and works
+    as rules 19 to 26 say. The card and its review page share one box: what was started in one is there
+    in the other.
 
 ### Cards the app asks itself
 
@@ -105,6 +106,51 @@ A card is one question from one session to the herder. It has:
     comes only with the answer or at the nudge time. A card asking the herder to read a source for the
     coordinator, or to say what it says, MUST NOT be sent (AH-11 rule 16).
 
+### The answer box
+
+([mock-up](../mockups/talk-box.svg))
+
+The box on every card (rule 13) and the talk control on every screen (AH-8 rules 12 to 17) are one
+box, and work the same way. What the herder sends from it is what they made in it: their words as
+typed, their voice as recorded, and the files they attached. Turning the voice into text is the host's
+job, after the answer has gone.
+
+19. The answer box MUST always be a text field the herder can type into, with the microphone and the
+    paperclip beside it, in every state: empty, while recording, with a recording kept, and with files
+    attached.
+20. The herder MUST be able to hold the microphone to talk and let go to stop, or tap it once to start
+    and tap it again to stop. Either way, stopping keeps the recording in the box. It does not send it,
+    and it does not turn it into text in the field.
+21. With a recording kept, the box MUST show it as a recording, with its length and a way to play it
+    back, and MUST offer:
+    - **Add more:** record again and join the new part onto the end, so one recording goes. Cancelling
+      while adding more throws away only the new part.
+    - **Discard:** throw the recording away. What was typed and attached stays.
+    - attaching a file or a picture, and typing;
+    - **Send.**
+22. The control that throws a recording away MUST say *Discard*, or the same word in the herder's
+    language, not *Record again* or *Say it again*: it says what happens to what was said, and
+    recording again is what the microphone is for.
+23. The herder MUST be able to attach files and pictures to any answer, typed or spoken, at any point
+    before it is sent: before recording, while recording, and while a recording is kept. Attaching
+    never discards a recording, and recording or discarding never drops a file.
+24. What is sent is what the box holds, as one answer: the recording as it was recorded, the words
+    typed and the files attached, any of them alone or together. The screen MUST NOT turn the recording
+    into text before it goes, and MUST NOT make the herder wait for text before Send works. A spoken
+    answer is the recording, not a transcript of it.
+25. The host that receives the answer turns the recording into text (AH-8 rule 7) and only then hands
+    the words to the coordinator (AH-5 rule 1): what was typed first, then what was said, with the
+    files named. This MUST be the same whichever screen sent it: the desktop app on the host itself, a
+    phone or tablet through the platform's cloud, or any screen through a relay (AH-13). No screen sends
+    the session words the host has not written from the recording, and none sends the session a
+    recording.
+26. Until the words exist, the card MUST show that it was answered with a recording and that its words
+    are being written, with the recording's length (*Answered · 1:42 recording · writing it down*), and
+    the herder MUST NOT be able to answer it a second time. If the recording cannot be turned into text
+    and nothing was typed, the card MUST open again and say why, with the recording still there to play.
+    A recording kept in a box but not yet sent SHOULD survive the box closing and the app quitting, until
+    it is sent or discarded.
+
 ## Adopting AH-3
 
 means your app shows cards with these parts and keeps these rules. How you store, sync or notify is
@@ -120,6 +166,11 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.12: the answer box (rules 19 to 26): always a text field; hold, or tap to start and tap to stop;
+  a finished recording is kept as a recording, with *Add more*, *Discard* (not *Record again*),
+  attach and Send; files with any answer, a recording kept or not; what goes is the recording, and the
+  host writes its words before the coordinator gets them, from the desk or through the relay alike.
+  Rule 13 points to it.
 - v0.11: no step's card any more (AH-2 rule 52): rules 11 and 16 speak of cards only.
 - v0.9: answering several cards by number goes through the talk control (rule 6).
 - v0.8: the card whole is laid out by AH-2 rule 51: number and age inside its top, no line over it

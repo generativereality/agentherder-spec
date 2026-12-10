@@ -131,8 +131,8 @@ which is how a host sends its whole state again (rule 12).
 | Document | From | One block is | It carries |
 |---|---|---|---|
 | Cards waiting | Host | one card | what AH-3 says a card shows: the question, the note, the answers offered, the review page, who asked, when, and whether it is answered |
-| Answers | Screen | one answer | the card it answers, the answer typed or a voice recording's id, attached files' ids, when (AH-5) |
-| Talk | Screen | one thing said | the words or a voice recording's id, attached files' ids, the screens seen in order (AH-8 rule 14), when; or that a reply was seen, or undone |
+| Answers | Screen | one answer | the card it answers, the words typed, a voice recording's id, or both, attached files' ids, when (AH-5, AH-3 rule 24) |
+| Talk | Screen | one thing said | the words typed, a voice recording's id, or both, attached files' ids, the screens seen in order (AH-8 rule 14), when; or that a reply was seen, or undone |
 | Talk replies | Host | one reply | what the herd said back, and to which talk |
 | Goals view | Host | the whole view | the goals view of AH-2 as one structured document, replaced whole when it changes |
 | Presence | Host | one line | that the host is reachable, when it last was, and whether the herd is at work |
@@ -173,5 +173,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.12: an answer or a talk carries the words typed and a recording together when the herder made both;
+  the recording travels as itself, and the host writes its words (AH-3 rules 24 and 25).
 - v0.9: who may use a relay is the relay's own choice, and the pairing's security never rests on it (rule 2); a relay that asks for a sign-in says so (rule 9).
 - v0.7: first draft, answering AH-8's open question on how a phone reaches a host on another network.
