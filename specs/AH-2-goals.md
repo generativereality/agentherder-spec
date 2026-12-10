@@ -90,8 +90,9 @@ A commitment is still a goal, and every rule above applies to it.
     copy. Rule 3 holds for the goals the herder sets alone; a commitment changes where the team
     changes it.
 21. Each commitment MUST say what will be shown at the period's demo, and it is fulfilled only when
-    that can be shown in production by then (rule 4). The demo is how the period ends: the app SHOULD
-    let the herder run it from the goals view, with each goal's place in production and what to show.
+    that can be shown in production by then (rule 4). The demo is how the period ends: the herd
+    prepares it from each goal's proof (rule 57), wherever the team holds it; the app MAY let the
+    herder play it from the goals view.
 22. A commitment not fulfilled at the end of the period MUST be carried into the next one or dropped
     with its reason, never left out of the next plan silently.
 
@@ -248,7 +249,11 @@ question is the only loud thing on it.
     assignment with no goal this period included; each goal one row, shown whole: its light, its title
     never cut short, the fact today, its next step and who takes it (**you** on a step that waits on
     the herder, *no agent on it* when nothing moves it, or what it waits on outside), how many cards
-    wait on it, and whether it has a proof (rule 57). A tap on the row opens the goal's page (rule
+    wait on it, and whether it has a proof (rule 57). The row MUST say it is a goal and when it is due
+    before the title, so the goal is never read as what has happened. Each line under the title says
+    what it is (*Now*, *Waits on*, *Next*, *Working*, *Cards*, *Proof*) and starts at the same indent.
+    One sans for all of it, the title the only larger text, no boxed or bold words but the title, and
+    the herder's colour only on **you**. A tap on the row opens the goal's page (rule
     67). A banner MUST say how many next steps nobody takes (rule
     17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
     in its block MUST be kept with the goal, where it lives (rule 1), and kept when the goal is
@@ -258,15 +263,18 @@ question is the only loud thing on it.
     chapter whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
     goes to the assignment's coordinator. ([mock-up](../mockups/roadmap-desktop.svg))
 56. File names, paths and citations the sessions write for each other MUST NOT show on a screen meant
-    for the herder. They are for the agents.
+    for the herder. They are for the agents. A card is named by its number, which opens it, never by
+    its file name.
 
 ### Proof
 
 57. Each goal SHOULD hold its proof: where it shows in production, and a screenshot or a link. A goal
     has *landed* when it is demoable and has a proof. The demo (rule 21) plays the goals that landed,
-    then lists the rest as carried or with no proof yet. A proof page holds proofs only, never cards,
-    sessions, reasons or who takes a step, and is kept with the herder's own files, not published by
-    the app.
+    then lists the rest as carried or with no proof yet. The proof is the herd's evidence. When the
+    work needs showing (the team's demo, something for a client, a recording, slides), a session
+    makes it from the proofs as ordinary work and asks the herder before it goes to anyone. What is
+    made for others MUST NOT show cards, sessions, reasons or who takes a step. The app does not make
+    or send proof pages.
 
 ### Reading the team's planning
 
@@ -369,6 +377,11 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.10: a goal's row says it is a goal, its state and when it is due before the title, and names
+  each line under it (*Now*, *Waits on*, *Next*, *Working*, *Cards*, *Proof*) at one indent, in one
+  font (rule 54); a card is named by its number, never its file name (rule 56); the app makes and
+  sends no proof page: the herd makes what the work needs from each goal's proof and asks first
+  (rules 21, 57).
 - v0.9: a goal keeps its place in its block when rewritten (rule 54); a stream on a goal's page
   opens as AH-12 rule 3 says (rule 67).
 - v0.8: *Your turn* redone (rules 47 to 51): the card's question is the only loud thing; it follows
