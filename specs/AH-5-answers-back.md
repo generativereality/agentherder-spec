@@ -7,9 +7,11 @@ believes it is handled. And a herder who answered needs to see what came of it, 
 
 ## Rules
 
-1. An answer MUST reach the session or work stream that asked, even if that session has stopped since.
-   The app MAY resume it, or start a new session with its history; either way the answer is acted on
-   by the stream that owns the question.
+1. An answer MUST reach the coordinator of the card's assignment (AH-1), with the card and the stream
+   it was asked for. The coordinator MUST get the herder's words, as said, to the stream that owns the
+   question, even if that stream has stopped since, or act on them itself. It MAY resume the stream,
+   or start a new session with its history. While the coordinator cannot be reached, the card MUST
+   show its answer as waiting to be delivered.
 2. A typed or spoken answer MUST count the same as a tapped one. A spoken answer MUST be kept with
    the card both as the recording and as its text, and the herder MUST be able to play the recording
    next to the text, so a word heard wrong can be caught.
@@ -38,6 +40,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.9: every answer goes to the assignment's coordinator, which gets the herder's words to the
+  stream that owns the question (rule 1).
 - v0.2: the reasons behind a no are kept for next time (rule 7); open questions.
 - v0.2: a spoken answer keeps its recording beside its text.
 - v0.1: first draft.
