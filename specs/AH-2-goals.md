@@ -204,8 +204,8 @@ is one person across all of them.
 and goal it belongs to, each card whole. It is the same on every screen (AH-8 rule 18). The card's
 question is the only loud thing on it.
 
-46. Your turn MUST hold every open card and every goal's next step that waits on the herder and that
-    no card already asks (rule 52), and nothing else.
+46. Your turn MUST hold every open card, and nothing else. The app never makes a card of its own out
+    of a goal's next step (rule 52).
 47. It MUST open as an overview, under the screen's title and nothing else (no count or order line
     under it): for each assignment with something waiting, its name as a small label; under it, one
     row per goal with something waiting, with its light, its title and how many cards wait on it. The
@@ -214,9 +214,9 @@ question is the only loud thing on it.
     sits under *Other cards*, last. ([desktop](../mockups/your-turn-overview-desktop.svg),
     [phone](../mockups/your-turn-overview-phone.svg))
 48. Its order MUST be This week's order (rule 54): assignments in the switch's order, goals in the
-    order This week shows them, and the cards under each goal by number, a goal's next step (rule 52)
-    after its numbered cards; then *Other cards*, the app's own asks last (AH-3 rule 15). Your turn
-    MUST NOT reorder by urgency, so a goal sits in the same place in Your turn as in This week.
+    order This week shows them, and the cards under each goal by number; then *Other cards*, the
+    app's own asks last (AH-3 rule 15). Your turn MUST NOT reorder by urgency, so a goal sits in the
+    same place in Your turn as in This week.
 49. An assignment's label MUST open its page: its cards under their goals, each card whole (AH-3 rule
     12), to read, talk about and answer right there. A goal's row narrows the page to that goal. The
     herder moves between cards by scrolling: a card MUST NOT show where it sits among the others
@@ -236,11 +236,14 @@ question is the only loud thing on it.
     and a card's question, one size of sans for everything else, nothing bold but the answers, and
     grey for all but the question and the answers. An assignment's name is a small grey label in
     capitals, not a heading.
-52. A goal's next step that waits on the herder MUST show as a card of its own: the step as its title,
-    the goal and why under it, *Done* as its answer and the herder's own words beside it, both going to
-    the personal session with which goal and which step they are about. It MUST NOT show while a card
-    for that goal is open, nor once a card for it was answered since the goal's last check (AH-3 rule
-    11).
+52. The app MUST NOT make a card out of a goal's next step. A step that needs the herder shows on its
+    goal's row in This week (**you**, rule 54), and is never handed to the herder as a chore: the
+    session first does what it can of it itself, and asks the herder on an ordinary card (AH-3) only
+    when it truly needs them, as a question with real answers. Work shared with the herder is written
+    as *we* (*Shall we prepare Friday's session together now?*); work the session already did says so
+    (*I've prepared Friday's session. Go through it now?*). A step and a card are written in plain
+    words for the herder: no period keys (*W51*), no notes the session wrote to itself (*carry into*,
+    *per the invite*), and days as days.
 53. The count on Your turn MUST count everything waiting, whatever the screen is narrowed to.
 
 ### This week and the Roadmap
@@ -377,6 +380,10 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.11: the app makes no card out of a goal's next step; Your turn holds only cards (rules 46, 48).
+  A step that needs the herder is asked by the session, on an ordinary card, only when it truly needs
+  them, after doing what it can itself; shared work is *we*, and steps and cards are in plain words
+  (rule 52).
 - v0.10: a goal's row says it is a goal, its state and when it is due before the title, and names
   each line under it (*Now*, *Waits on*, *Next*, *Working*, *Cards*, *Proof*) at one indent, in one
   font (rule 54); a card is named by its number, never its file name (rule 56); the app makes and

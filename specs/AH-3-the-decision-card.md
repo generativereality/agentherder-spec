@@ -56,8 +56,8 @@ A card is one question from one session to the herder. It has:
 ### One card per decision, until the next check
 
 11. An answered card stands for its goal's step until the coordinator checks that goal again (AH-10).
-    In the meantime the step it asked MUST NOT come back as a card of its own, nor be asked again on
-    another card, so the herder never makes the same decision twice.
+    In the meantime the step it asked MUST NOT be asked again on another card, so the herder never
+    makes the same decision twice.
 
 ### The card whole
 
@@ -89,9 +89,9 @@ A card is one question from one session to the herder. It has:
 
 ### Something's off, and telling the makers
 
-16. *Something's off* (rule 3) MUST be on every card and every step's card, and send the card back to
-    the session that asked (or, for a step, to the personal session) with the herder's reasons and
-    words. The herder MAY send the same words to the app's makers at the same time.
+16. *Something's off* (rule 3) MUST be on every card, and send the card back to the session that
+    asked with the herder's reasons and words. The herder MAY send the same words to the app's makers
+    at the same time.
 17. The herder MUST be able to tell the app's makers about a problem with the app itself from every
     screen they use, the phone included (*Tell us*), typed or spoken. A spoken report SHOULD be turned
     into text on the host (AH-8 rule 7) and shown in the box before it goes. The report SHOULD say what
@@ -120,6 +120,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.11: no step's card any more (AH-2 rule 52): rules 11 and 16 speak of cards only.
 - v0.9: answering several cards by number goes through the talk control (rule 6).
 - v0.8: the card whole is laid out by AH-2 rule 51: number and age inside its top, no line over it
   saying where it came from and no footer naming the session that asked; both are kept with the card
