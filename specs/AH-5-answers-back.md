@@ -25,7 +25,9 @@ believes it is handled. And a herder who answered needs to see what came of it, 
    can do instead, and MUST NOT carry out something else in its place.
 6. The herder SHOULD be able to see, for any card, what was answered, when, and what came of it.
 7. When the herder says no, or sends a card back, the reason SHOULD be kept where the stream reads it
-   before its next piece of similar work, so the same correction is never needed twice.
+   before its next piece of similar work, so the same correction is never needed twice. A card sent
+   back with *Something's off?* carries its reasons, each with what to do, and the coordinator passes
+   them on whole (AH-14 rules 9 to 13).
 
 ## Adopting AH-5
 
@@ -41,6 +43,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.13: a card sent back with *Something's off?* goes like any answer, with its reasons and what to
+  do for each, passed on whole (rule 7, AH-14).
 - v0.12: a spoken answer travels as its recording and gets its words on the host (rule 2, AH-3 rules
   24 and 25).
 - v0.9: every answer goes to the assignment's coordinator, which gets the herder's words to the

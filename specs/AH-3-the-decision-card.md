@@ -90,14 +90,16 @@ A card is one question from one session to the herder. It has:
 
 ### Something's off, and telling the makers
 
-16. *Something's off* (rule 3) MUST be on every card, and send the card back to the session that
-    asked with the herder's reasons and words. The herder MAY send the same words to the app's makers
-    at the same time.
+16. *Something's off* (rule 3) MUST be on every card, and send the card back with the herder's reasons
+    and words, the way every answer goes (AH-5 rule 1). The herder MAY send the same words to the app's makers
+    at the same time. What a tap opens, the reasons, and what the herd gets back are in
+    [AH-14](AH-14-something-off-and-tell-us.md) rules 1 to 16.
 17. The herder MUST be able to tell the app's makers about a problem with the app itself from every
-    screen they use, the phone included (*Tell us*), typed or spoken. A spoken report SHOULD be turned
-    into text on the host (AH-8 rule 7) and shown in the box before it goes. The report SHOULD say what
-    goes with it, such as the app's version and its recent log, and the herder SHOULD be able to see the
-    reports they sent.
+    screen they use, the phone included (*Tell us*), typed or spoken. A spoken report goes as its
+    recording and the makers write it down. The report says what goes with it, such as the app's
+    version and its recent log, and the herder SHOULD be able to see the reports they sent. How it
+    works, and the endpoint that receives it, are in [AH-14](AH-14-something-off-and-tell-us.md) rules
+    17 to 33.
 
 ### Not a card
 
@@ -167,6 +169,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.13: *Something's off* and *Tell us* are spelled out in AH-14 (rules 16 and 17 point to it); a
+  spoken report goes as its recording and the makers write it down, instead of the host writing it into
+  the box before it goes (rule 17).
 - v0.12: the answer box (rules 19 to 26): always a text field; hold, or tap to start and tap to stop;
   a finished recording is kept as a recording, with *Add more*, *Discard* (not *Record again*),
   attach and Send; files with any answer, a recording kept or not; what goes is the recording, and the
