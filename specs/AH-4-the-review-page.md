@@ -8,8 +8,10 @@ screen, without opening the code.
 
 ## What a review page is
 
-A page a session writes for one decision. It opens with the decision and the recommendation, then
-gives the herder just enough to agree or disagree. ([mock-up](../mockups/review-page.svg))
+A document a session writes for one decision, in Markdown, kept with the herd's files beside its card.
+It opens with the decision and the recommendation, then gives the herder just enough to agree or
+disagree. The live things it rests on (a pull request, the running site, a dashboard) are links inside
+it, never the page itself. ([mock-up](../mockups/review-page.svg))
 
 It is the session's work as much as the work it asks about. A card says what is asked; the review page
 holds everything needed to answer it well: the recommendation, the evidence and context behind it, the
@@ -18,7 +20,7 @@ answers there.
 
 ## Rules
 
-1. One page per decision, linked from its card (AH-3). Its address MUST stay the same until the card
+1. One page per decision, linked from its card (AH-3). It MUST stay the same document until the card
    is answered.
 2. The page MUST open with what is being decided and the recommended answer, in a few lines.
 3. It MUST say what was done, what was checked and how (a test that ran, a screenshot, a link to the
@@ -66,7 +68,9 @@ answers there.
 15. The review page MUST open from its card in one step, on every screen where the card is shown, the
     phone included: in Your turn, on a goal's page, and from a notification that opens the card. How it
     is shown (a sheet or modal over the card, a view inside the app, its own window, or a web page) is
-    the app's choice. It MUST NOT need a browser sign-in, a file path or a desktop to open.
+    the app's choice. It MUST NOT need a browser sign-in, a file path or a desktop to open. The app
+    MUST show the page itself, formatted, never a live site in its place; a link inside it opens in the
+    herder's browser while the card stays open to be answered.
 16. The page travels with its card, the way the card's other parts do: through the platform's cloud, a
     relay (AH-13) or the host itself, with the pictures it shows, within rule 6's sizes. A screen that
     has the card but not its page yet MUST say the page is on its way, not show the card as if it had
@@ -104,6 +108,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.15: a review page is a Markdown document kept with the herd's files, with the live things it
+  rests on as links inside it (rule 1); the app shows the page itself, formatted, and its links open
+  in the browser while the card stays open (rule 15).
 - v0.14: when a decision needs a review page, and that a card without one is a defect (rules 9 to 11);
   the context and what each answer leads to (12 to 14); opening it from the card on every screen, the
   phone included, however the app shows it, with the card offline and over a relay (15 to 17); an
