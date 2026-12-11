@@ -19,7 +19,9 @@ A card is one question from one session to the herder. It has:
   seconds. Every page it mentions MUST be a full, tappable link.
 - **up to three answers:** one-tap replies, the likeliest first. Each MUST be a real answer, so
   pressing it means the same as typing it. Four or more is a form, not a card.
-- **a review page** (optional): the finished work or plan, for when the note is not enough (AH-4).
+- **a review page:** what the herder needs to decide well, opened from the card, whenever the note is
+  not enough: the recommendation, the evidence, the alternatives and what each answer leads to. A
+  decision that needs one MUST NOT be asked without it (AH-4 rules 9 to 11).
 - **who asked:** which session or work stream raised it, so the answer can go back (AH-5).
 - **the goal it serves** (AH-2), or that it serves none, so the herder sees what the answer moves.
 - **a number:** unique among the open cards and never used again in the same period, so several can
@@ -62,7 +64,7 @@ A card is one question from one session to the herder. It has:
 ### The card whole
 
 12. Wherever a card is shown it MUST be whole, and the same on every screen: its number and how long it
-    has waited, the ask, the note, its attachments, the review page's link when it carries a draft, the
+    has waited, the ask, the note, its attachments, the way to its review page when it carries one, the
     answers, the herder's own words (rule 3) and *Something's off* (rule 16), as AH-2 rule 51 lays
     out. The assignment and goal it serves are said by the headings above it. Where what it asks came
     from (AH-11 rule 15) and the session that asked are kept with the card, not shown as lines over or
@@ -169,6 +171,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.14: a card carries a review page whenever its decision needs one (AH-4 rules 9 to 11), not
+  only for a draft; rule 12 shows it whenever the card carries one.
 - v0.13: *Something's off* and *Tell us* are spelled out in AH-14 (rules 16 and 17 point to it); a
   spoken report goes as its recording and the makers write it down, instead of the host writing it into
   the box before it goes (rule 17).
