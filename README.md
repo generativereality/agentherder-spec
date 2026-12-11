@@ -19,7 +19,7 @@ The specs behind the Agent Herder app, an app for running a herd of AI coding ag
 | AH-12 | [Where the herd runs](specs/AH-12-where-the-herd-runs.md) |
 | AH-13 | [The relay](specs/AH-13-the-relay.md) |
 | AH-14 | [Something's off, and Tell us](specs/AH-14-something-off-and-tell-us.md) |
-| AH-15 | [The demo](specs/AH-15-the-demo.md) |
+| AH-15 | [The demo, and every deliverable](specs/AH-15-the-demo.md) |
 
 Plain wireframes of the screens the specs describe are in [mockups](mockups/), each linked from the
 rules it illustrates.

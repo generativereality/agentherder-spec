@@ -77,7 +77,7 @@ again and every gap closed or turned into a card.
 19. The personal session is not on the clock. It acts when the herder talks to it, or when a
     coordinator hands it something.
 20. The last check that falls near a period's end MUST produce the plan for the next period (AH-2
-    rules 42 and 43), with its demo deck (AH-15 rules 1 to 4), as one card, once per period.
+    rules 42 and 43), with its demo deck (AH-15 rule 15), as one card, once per period.
 
 ### Watches
 
@@ -109,9 +109,10 @@ looking, put to the herder instead, turns the check back into the herder's job.
 ### The demo
 
 27. Every check MUST compare each goal's slide in the period's demo deck with what is real and have
-    its proof frame filled or updated (AH-15 rules 9 and 10). In the hour before the period's demo, one check
-    MUST measure every goal again and update every light and frame, so no slide shows a state older
-    than that check (AH-15 rule 13).
+    its proof frame filled or updated (AH-15 rules 8 and 9), and so for the deck of every other
+    deliverable the herder has started (AH-15 rule 21) until its deadline. In the hour before a
+    deliverable's deadline, one check MUST measure its goals again and update every light and frame,
+    so no slide shows a state older than that check (AH-15 rule 11).
 
 ## Adopting AH-10
 
@@ -131,8 +132,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.16: the check fills the demo deck's proof frames, and a check runs in the hour before the demo
-  (rule 27, AH-15); the plan for the next period comes with its deck (rule 20).
+- v0.16: the check fills the proof frames of the demo deck and of every deliverable's deck, and a check
+  runs in the hour before each deadline (rule 27, AH-15); the plan for the next period comes with its deck (rule 20).
 - v0.8: watches (rules 21 to 26): a question a source can answer is watched at every check, shows as one
   line on its goal, and becomes a card only with the answer or at the nudge time.
 - v0.6: one coordinator per assignment, on one clock (rules 17 to 19); the plan for the next period

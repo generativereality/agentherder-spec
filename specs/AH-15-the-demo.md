@@ -1,103 +1,143 @@
-# AH-15 The demo
+# AH-15 The demo, and every deliverable
 
 **Status:** draft · **Since:** v0.16
 
-**Why.** A goal is only done when it can be shown in production (AH-2 rule 4). A herd that first asks
-how its goals will be shown at the end of the period finds the vague ones on the first day, not the
-last. It gives the coordinator one target for the whole period: every goal's slide full of real proof.
-The end of the period then becomes presenting what is already there, not a morning of preparing it.
+**Why.** Whenever something has to be shown by a deadline, it goes best the same way: first say what
+will be shown at the end, then work until each part of it can be shown for real, check it just before,
+and show it. The period's demo works like this, and so do a sales meeting, a client meeting, a meeting
+with colleagues, a set of slides or material sent to someone. A herd that first asks how the result will
+be shown finds the vague parts on the first day, not the last, and the deadline becomes showing what is
+already there, not a morning of preparing it.
 
-The deck is not a report made from the goals. It is how the goals' state is shown, so the herd's core
-loop runs through the goals and the deck together: a goal and its slide change as one. It has a
-chapter of its own so it can be read and adopted as one piece; every goal rule in AH-2 still holds.
+This chapter specifies that loop once (rules 1 to 13). Its main application is the period's demo, which
+drives the whole herd through every period (rules 14 to 20). The herder can also start it for any meeting
+or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still holds.
 
-## The period is one loop
+## The loop
 
-1. **Plan.** The period's goals are drafted as the demo that will end it: a status slide with every
-   goal, and one slide per goal saying what will be shown, with an empty frame for the proof.
-2. **Work.** Every check fills the frames with proof as goals land. The empty frames are the gaps,
-   and the coordinator works them until every goal can be shown.
-3. **Demo.** The herder presents the deck from the app. Its state is minutes old.
-4. **Next plan.** What didn't land carries its slide into the next period's deck, or is dropped with
-   its reason.
+1. **Draft.** Before the work starts, the deliverable is drafted as what will be shown: an overview
+   slide, and one slide per goal saying what will be shown, with an empty frame for the proof.
+2. **Fill.** Every check fills the frames with proof as goals land. The empty frames are the gaps, and
+   the coordinator works them until every goal can be shown.
+3. **Show.** At the deadline the herder presents the deck from the app, or the material made from it
+   is sent once the herder says yes. Its state is minutes old.
+4. **Carry.** What didn't land carries its slide on, or is dropped with its reason.
 
 ## Words
 
-- **Demo deck:** the state of the period's goals, shown as slides: one status slide, then one slide
-  per goal.
-- **Status slide:** every goal of the period with its light and one line, on one slide. It is This
-  week (AH-2 rule 54) shown as a slide.
+- **Deliverable:** something to be shown or sent to an audience by a deadline: the period's demo, a
+  meeting, slides, a document or other material sent.
+- **Deck:** a deliverable's state, as slides: one overview slide, then one slide per goal of the
+  deliverable. For material that is sent, the deck is its outline; for a meeting without slides, its
+  agenda.
+- **Overview slide:** every goal of the deliverable with its light and one line, on one slide. For the
+  period's demo it is the **status slide**: This week (AH-2 rule 54) shown as a slide.
 - **Proof frame:** the part of a goal's slide that holds its proof: empty, shown on a test system, or
   shown in production.
+- **Demo deck:** the deck of the period's demo, the main application of this loop.
 
 ## Rules
 
-### Drafting the deck
+### Every deliverable
 
-1. When a period's goals are drafted (AH-2 rule 42), the coordinator MUST have the period's demo deck
-   drafted in the same pass, by itself or by a session it briefs for the deck (rule 7): the status
-   slide, then one slide per goal in This week's order (AH-2 rule 54).
-2. A goal's slide MUST hold the goal's title as it will read when done; in a few words, what will be
-   shown (which screen, which number, which flow); where it will be shown (production, unless the goal
-   says otherwise); and its proof frame, empty until there is proof.
-3. A goal whose slide cannot say what will be shown is not checkable yet (AH-2 rule 2). Before the
-   period starts, the coordinator MUST ask one card about it, never leave the slide vague.
-4. The deck MUST come to the herder on the plan card (AH-2 rule 43), as part of the plan: *Use this
-   plan and this demo for the next period?*
-
-### The deck is the goals
-
-5. A goal's slide shows that goal. When the goal changes, the coordinator MUST have its slide changed
-   before the check ends, and the herder corrects a slide the way they correct a goal: by talking
-   with it open (AH-2 rule 64).
-6. The status slide MUST show every goal of the period with its light and one line, grouped: the goals
-   of the period's plan, the goals that wait on something outside (AH-2 rule 45), then the work handed
-   to the herder during the period (AH-2 rule 14). Standing goals (AH-2 rule 40) sit with the plan's
-   goals.
-7. A session writes the slides: the coordinator, or a session that writes decks, briefed and
-   coordinated by the coordinator like any other stream (AH-6). That session never takes its work
-   from the herder directly; what the herder says about the deck goes to the coordinator (AH-5
-   rule 1). The app shows the slides the session wrote, and keeps each beside its goal.
-8. The goals view MUST be able to show the deck: the status slide as its overview, and each goal's
-   slide at the top of the goal's page (AH-2 rule 67), with the working parts (streams, cards, the next
-   step) below it, never on the slide.
+1. A deliverable MUST say who it is for, when it is shown or sent (its deadline), whether it is
+   presented or sent, and its goals: what the audience should see, decide or take away. Each goal of a
+   deliverable is a goal (AH-2) due at the deadline.
+2. Before work starts on a deliverable, its deck MUST be drafted: the overview slide, then one slide per
+   goal. A goal's slide MUST hold the goal's title as it will read when done; in a few words, what will
+   be shown (which screen, which number, which flow, which answer is wanted); where it will be shown
+   (production, unless the goal says otherwise); and its proof frame, empty until there is proof.
+3. A goal whose slide cannot say what will be shown is not checkable yet (AH-2 rule 2). The question
+   about it MUST be asked on the card that brings the deck, under that goal, never on a card of its own
+   and never left vague.
+4. The deck MUST come to the herder on one card: *Use this deck for* the deliverable? A change is said
+   on that card (AH-2 rule 43).
+5. A session writes the slides: the coordinator, or a session that writes decks, briefed and coordinated
+   by the coordinator like any other stream (AH-6). That session never takes its work from the herder
+   directly; what the herder says about a deck goes to the coordinator (AH-5 rule 1).
+6. A deck MUST be kept as one Markdown file per slide in a folder of its own: `00-overview.md`, then
+   one file per goal named after it, in the deck's order. A proof is an image or a link in the goal's
+   file, with where and when it was taken. The app shows these files formatted, as it shows a review
+   page (AH-4); nothing on a slide is live.
+7. A goal's slide shows that goal. When the goal changes, the coordinator MUST have its slide changed
+   before the check ends, and the herder corrects a slide the way they correct a goal: by talking with
+   it open (AH-2 rule 64).
 
 ### Filling it
 
-9. A proof frame MUST be one of: *empty*; *shown on a test system*, which names the system; or *shown
+8. A proof frame MUST be one of: *empty*; *shown on a test system*, which names the system; or *shown
    in production*. Only proof shown in production makes the goal *landed* (AH-2 rule 57). A filled
    frame MUST say where and when its proof was taken.
-10. At every check (AH-10) the coordinator MUST compare each slide with what is real and have its
-    frame filled or updated. A slide still empty, with no stream on its goal that day and no card waiting,
-    is a gap (AH-2 rule 24).
-11. The herd MUST keep off every slide what the herder has said must not be shown to the audience (for
+9. Until the deadline, every check (AH-10) MUST compare each slide with what is real and have its frame
+   filled or updated. A slide still empty, with no stream on its goal that day and no card waiting, is a
+   gap (AH-2 rule 24).
+10. The herd MUST keep off every slide what the herder has said must not be shown to the audience (for
     example prices, customer figures or personal data), and SHOULD use made-up data in a screenshot
     where real data would show it.
 
-### Presenting it
+### Showing it
 
-12. The app MUST be able to present the deck full screen, in order, from the goals view on the
-    desktop. A slide MUST NOT show cards, sessions, who takes a step or why a stream is stuck (AH-2
-    rule 57). A goal that didn't land shows as carried, or as having no proof yet.
-13. In the hour before the demo, the coordinator MUST run one check that measures every goal again
-    and has every light and every frame updated (AH-10 rule 27). A slide MUST NOT show a state older than
-    that check.
-14. The herder's rulings on the deck (its order, its groups, what a slide shows or must not show) MUST
-    be kept where the herd reads them, and applied to every later deck.
+11. In the hour before the deadline, the coordinator MUST run one check that measures every goal of the
+    deliverable again and has every light and every frame updated (AH-10 rule 27). A slide MUST NOT
+    show a state older than that check.
+12. A deck that is presented: the app MUST be able to present it full screen, in order, from the desktop.
+    A slide MUST NOT show cards, sessions, who takes a step or why a stream is stuck (AH-2 rule 57). A
+    goal that didn't land shows as carried, or as having no proof yet. A deliverable that is sent: a
+    session makes the material from the deck (a document, a PDF, a mail) as ordinary work and asks the
+    herder before it goes to anyone. The app sends nothing to anyone.
+13. After the deadline the deck MUST be kept as the deliverable's record, as it was shown or sent. The
+    herder's rulings on a deck (its order, its groups, what a slide shows or must not show) MUST be kept
+    where the herd reads them, and applied to every later deck of the same kind.
 
-### After the demo
+### The period's demo
 
-15. The deck MUST be kept as the period's record, as it was presented.
-16. A goal that didn't land MUST carry its slide into the next period's deck, marked as carried, or be
+14. Every period ends with its demo, a deliverable whose goals are the period's goals and whose audience
+    is the herder and whoever they show it to. Its deadline is the period's end, unless the plan card
+    names a time or the team's planning the herd reads gives one (AH-2 rules 20 to 22).
+15. When a period's goals are drafted (AH-2 rule 42), the coordinator MUST have the period's demo deck
+    drafted in the same pass (rule 2), and the deck MUST come on the plan card (AH-2 rule 43): *Use this
+    plan and this demo for the next period?* A goal whose slide is vague is asked there, under the goal
+    (rule 3).
+16. Each assignment has its own demo deck, drafted and filled by its coordinator, kept beside the
+    period's goals of that assignment. Its status slide MUST show every goal of the period with its light
+    and one line, in This week's order (AH-2 rule 54), grouped: the goals of the period's plan, the goals
+    that wait on something outside (AH-2 rule 45), then the work handed to the herder during the period
+    (AH-2 rule 14). Standing goals (AH-2 rule 40) sit with the plan's goals.
+17. The goals view MUST be able to show the demo deck: the status slide as its overview, and each goal's
+    slide at the top of the goal's page (AH-2 rule 67), with the working parts (streams, cards, the next
+    step) below it, never on the slide. ([desktop](../mockups/demo-status-slide-desktop.svg),
+    [goal's page, phone](../mockups/goal-page-phone.svg))
+18. The phone MUST show the same deck (AH-8 rule 18): the status slide as This week's overview and each
+    goal's slide small at the top of its page. Presenting full screen (rule 12) is on the desktop.
+19. Every check through the period fills the demo deck (rule 9; AH-10 rule 27).
+20. A goal that didn't land MUST carry its slide into the next period's deck, marked as carried, or be
     dropped with its reason (AH-2 rule 22).
-17. A deck for another audience (a client, the whole company, a recording) is ordinary work: a session
-    makes it from the period's deck and asks the herder before it goes to anyone. The app sends no deck
-    to anyone.
+
+### A meeting, slides, or anything else to show
+
+21. The herder MAY start the loop for any deliverable by saying so, wherever they talk to the herd:
+    *prepare the client meeting on Thursday*, *slides for the board*, *the summary we send the client on
+    Friday*. The herd MUST NOT start one on its own; it MAY suggest one on a card it is already asking,
+    never on a card of its own.
+22. The deliverable MUST come back on one card with its deck drafted (rules 2 to 4), asking only what
+    the herder's words leave open: who it is for, the deadline, and what the audience should see, decide
+    or take away.
+23. Once used, the deliverable shows in the goals view of its assignment as one goal, due at its
+    deadline (AH-2 rule 2), whose page opens with its overview slide. Its own goals are on its slides;
+    they get streams, cards and gaps like any goal, and are not added to the period's demo.
+24. A deliverable's deck MAY take slides and proof from the period's demo deck: a client meeting that
+    shows what landed this week points to those slides and does not copy them. What a slide must not show
+    to this audience (rule 10) is decided for this deck.
+25. For a meeting, the deck is what the herder brings: what to show, what to say and the answer wanted,
+    one slide per goal of the meeting. What the meeting decided comes back in through its transcript
+    (AH-11 rule 7) and moves the goals like any other source.
 
 ## Adopting AH-15
 
-means your herd drafts the period's demo before the work starts, through its coordinator, your app
-shows the goals as that deck and presents it, every check fills the deck with proof as goals land, and what didn't land carries on.
+means your herd prepares anything you show the same way: before the work starts it drafts what will be
+shown, through its coordinator; every check fills it with proof as goals land; your app shows it and
+presents it; what didn't land carries on. It runs every period as the demo, and on any meeting, slides
+or material you ask it to prepare.
 
 ## Open questions
 
@@ -107,9 +147,12 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 - When a team holds one shared demo, how do several herders' decks become one?
 - Should a goal's slide be able to show a before and an after, for work that changes something already
   in production?
+- Should the app present a deck for a meeting held on a call by sharing one window, or only full screen?
 
 ## Changes
 
-- v0.16: first draft: the period as one loop that starts with its demo (rules 1 to 4); the deck is the
-  goals, written by a session the coordinator briefs and shown by the app (5 to 8); filling it at every check (9 to 11); presenting it from the app
-  (12 to 14); after the demo (15 to 17).
+- v0.16: first draft: one loop for anything shown by a deadline (rules 1 to 13): drafted first, one
+  Markdown file per slide, the vague goal asked on the card that brings the deck, filled at every check,
+  checked in the hour before, presented or sent; its main application, the period's demo, one deck per
+  assignment, its deadline the period's end unless the plan names a time, shown on the phone too (14 to
+  20); and any meeting, slides or material the herder asks for (21 to 25).
