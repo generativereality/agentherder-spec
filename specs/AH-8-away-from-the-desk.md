@@ -7,7 +7,8 @@ if the herder can review and steer from wherever they are, which is usually a ph
 
 ## Rules
 
-1. Everything needed to answer a card (the card, its note, its review page) MUST work on a phone.
+1. Everything needed to answer a card (the card, its note, its review page) MUST work on a phone, and
+   the review page MUST open from the card there (AH-4 rules 15 to 17).
    Nothing on it may require a desktop, a terminal or a sign-in to another tool. So MUST sending a
    card back with *Something's off?* and telling the makers with *Tell us*, which on a phone works
    even when the host cannot be reached (AH-14 rules 14 and 24).
@@ -110,6 +111,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.14: the review page opens from the card on the phone (rule 1, AH-4).
 - v0.13: *Something's off?* and *Tell us* work on the phone, *Tell us* even without the host (rule 1,
   AH-14).
 - v0.12: the talk control is the answer box of AH-3 (rules 13, 16, 17): the button that throws a kept

@@ -228,7 +228,7 @@ question is the only loud thing on it.
 51. A card MUST NOT be shown without its context, as a short row that cannot be answered where it
     stands; the overview's rows are a way to a card, not a list of cards. A card shows, in this order:
     its number and how long it has waited as one quiet line inside its top (*#17 · since Wed*); the
-    question; the note (why); its attachments; *Open review* only when it carries a draft (AH-4); the
+    question; the note (why); its attachments; *Open review* when it carries a review page (AH-4); the
     answers; its own box for the herder's words, spoken or typed (AH-3 rule 13); and *Something's
     off?* (AH-3 rule 16, AH-14). It MUST NOT show a line over it saying where it came from, a footer naming
     the session that asked, its position among the cards or a *Next* button; the goal's light is on
@@ -380,6 +380,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.14: a card shows *Open review* whenever it carries a review page, not only a draft (rule 51,
+  AH-4).
 - v0.11: the app makes no card out of a goal's next step; Your turn holds only cards (rules 46, 48).
   A step that needs the herder is asked by the session, on an ordinary card, only when it truly needs
   them, after doing what it can itself; shared work is *we*, and steps and cards are in plain words

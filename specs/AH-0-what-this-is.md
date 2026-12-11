@@ -31,7 +31,9 @@ rules 63 to 67).
 - **Chapter:** several periods of one assignment, with ending lines in pencil until they are true
   (AH-2).
 - **Card:** one question from a session to the herder (AH-3).
-- **Review page:** what a session writes when a card's note is not enough (AH-4).
+- **Review page:** what a session writes when a card's note is not enough to decide well: the
+  recommendation, the evidence, the alternatives and what each answer leads to, opened from the card
+  (AH-4).
 - **Check:** one pass by the coordinator over the herd and its goals, run on a clock (AH-10).
 - **Commitment:** a goal the herder promised others, as part of a plan their team agreed (AH-2).
 - **Source:** a place outside the herd where work for the herder arrives, such as meetings or the team
@@ -114,6 +116,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.14: the word *review page* says what one holds and that it opens from the card.
 - v0.13: adds AH-14 *Something's off, and Tell us*, and the words *Something's off* and *maker*; the
   table lists AH-13.
 - v0.7: what the app shows is the herd's picture, not the herder's plan, corrected by talking; the

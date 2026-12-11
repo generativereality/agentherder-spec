@@ -11,6 +11,11 @@ screen, without opening the code.
 A page a session writes for one decision. It opens with the decision and the recommendation, then
 gives the herder just enough to agree or disagree. ([mock-up](../mockups/review-page.svg))
 
+It is the session's work as much as the work it asks about. A card says what is asked; the review page
+holds everything needed to answer it well: the recommendation, the evidence and context behind it, the
+alternatives, and what each answer leads to. The herder opens it from the card, wherever they are, and
+answers there.
+
 ## Rules
 
 1. One page per decision, linked from its card (AH-3). Its address MUST stay the same until the card
@@ -29,10 +34,64 @@ gives the herder just enough to agree or disagree. ([mock-up](../mockups/review-
    with it, quoted (AH-14 rules 1 and 5). The page MUST stay open while the screen behind it updates
    (AH-8 rule 19).
 
+### When a decision needs one
+
+9. When a decision needs more than the card's note to be taken well, the session MUST write a review
+   page before it asks, and the card MUST carry it. That is at least: approving a plan, a draft, a
+   message or a page for others, or a piece of finished work; choosing between options; a choice built
+   on a comparison or a table; and anything the herder would otherwise have to go and look at
+   somewhere else (a pull request, a branch, a file, a filled-in form, a live site) in order to judge.
+10. A link to a pull request, a branch, a file or a folder is not a review page. The page MUST carry
+    what the herder needs from it (what changed, the text, the screenshot), with the link beside it for
+    anyone who wants to go further.
+11. A card that asks such a decision without a review page is a defect, like a card without its
+    question. An app SHOULD refuse such a card when it is asked, saying what is missing, for example
+    when its note holds a table or is too long to read in 30 seconds (AH-3). The coordinator MUST raise
+    one it finds at its next check (AH-10) and have the session ask again with a page.
+
+### What it holds
+
+12. Beyond rules 2 to 5, the page MUST hold the context the decision rests on, not only point to it:
+    the facts and numbers, the source's own words quoted with where they came from, screenshots or
+    pictures of what is judged. A link takes the herder further; it is never the only way to see the
+    evidence.
+13. The page MUST say what each answer the card offers leads to: what the herd does next on it, what it
+    costs, and what cannot be undone.
+14. The page SHOULD hold only what bears on the decision. Logs, full diffs, raw research and earlier
+    versions go last, under their own heading, or behind links, so the decision never depends on
+    reading them.
+
+### Reaching it from the card
+
+15. The review page MUST open from its card in one step, on every screen where the card is shown, the
+    phone included: in Your turn, on a goal's page, and from a notification that opens the card. How it
+    is shown (a sheet or modal over the card, a view inside the app, its own window, or a web page) is
+    the app's choice. It MUST NOT need a browser sign-in, a file path or a desktop to open.
+16. The page travels with its card, the way the card's other parts do: through the platform's cloud, a
+    relay (AH-13) or the host itself, with the pictures it shows, within rule 6's sizes. A screen that
+    has the card but not its page yet MUST say the page is on its way, not show the card as if it had
+    none. Once on a screen, the page MUST still open while the host cannot be reached, for as long as
+    the card is shown there (AH-8 rule 4).
+17. Everything rule 8 offers on the page (the card's answers, its box, *Something's off?* with a
+    selected passage quoted) MUST be there on every screen the page opens on, the phone included.
+
+## An example
+
+One way for a session to write review pages is
+[review-md](https://github.com/generativereality/review-md), an open-source skill and command for
+agents: the session writes the page as Markdown beside its work, and review-md turns it into one
+self-contained page that reads on a phone, with pictures, diagrams and callouts. For work with
+options to pick from, the content studio skill's
+[guide to showing work for a pick](https://github.com/generativereality/content-studio/blob/main/skills/content-studio/references/review.md)
+is one take on rules 4 to 6 and 12: one finished recommendation first, a few whole alternatives, each
+sample labelled with what it cost, images small enough for a phone. Neither is required. Any way of
+writing and showing the page that keeps these rules is as good.
+
 ## Adopting AH-4
 
-means your app's review pages open on the decision, show what was checked, offer whole options, and
-work on a phone.
+means your sessions write a review page whenever a decision needs one, and your app's review pages open
+on the decision, show what was checked and what each answer leads to, offer whole options, open from
+the card on every screen, and work on a phone.
 
 ## Open questions
 
@@ -40,9 +99,15 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - What should a review page hold for work that is a video, a sound or a running app, rather than text
   and pictures?
+- When a session revises the page while its card is open, should the open card take the new version
+  (and say so), or should the session ask a new card?
 
 ## Changes
 
+- v0.14: when a decision needs a review page, and that a card without one is a defect (rules 9 to 11);
+  the context and what each answer leads to (12 to 14); opening it from the card on every screen, the
+  phone included, however the app shows it, with the card offline and over a relay (15 to 17); an
+  example way to write one.
 - v0.13: *Something's off?* on the page, with a selected passage quoted (rule 8, AH-14).
 - v0.6: the card is answered from its review page, with the card's own box (rule 8).
 
