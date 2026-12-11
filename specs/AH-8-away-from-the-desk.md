@@ -52,11 +52,11 @@ control on every screen, always there, that sends what they say with what they w
     say what it is addressed to: *Hold or tap to talk about* the goal or chapter open (AH-2 rule 64),
     else the card, the assignment or the page (*This week · all assignments*). The screens stay usable while the herder talks: they can scroll, open an assignment or go to another view, and
     keep talking.
-13. The herder MUST be able to hold the control to talk, or tap it to start and tap again to stop.
-    Stopping keeps the recording; it does not send it. With a recording kept, the herder MUST be able
-    to play it back, *Add more* (the new part joined onto the end, so one recording goes), attach a
-    file, a picture or *This screen*, record again, or send it. Cancelling while recording more throws
-    away only the new part.
+13. The talk control is the answer box (AH-3 rules 19 to 26). The herder MUST be able to hold it to
+    talk, or tap it to start and tap again to stop. Stopping keeps the recording; it does not send it.
+    With a recording kept, the herder MUST be able to play it back, *Add more* (the new part joined onto
+    the end, so one recording goes), attach a file, a picture or *This screen*, type, *Discard* it, or
+    send it. Cancelling while recording more throws away only the new part.
 14. What goes MUST be the one recording, the files attached, and every screen seen from the first
     press to the send, each once, named in one line (*Your turn · Website · cards 17, 15 → Roadmap ·
     Website · Chapter 2*), so that "this one" and "that chapter" mean something to whoever reads it.
@@ -66,10 +66,12 @@ control on every screen, always there, that sends what they say with what they w
     what was on screen, so the words go to its assignment's coordinator (AH-2 rule 64); no button
     addresses the control.
 16. What the herder said MUST go as it was said: the app does not split it, rewrite it or show it back
-    for a check before or after it goes. The recording is turned into text on the host (rule 7), and
-    kept beside its text (AH-5 rule 2).
-17. On a screen with a keyboard the talk control MAY also take typed words, which go the same way. A
-    card keeps its own box for answering it (AH-3 rule 13).
+    for a check before or after it goes. What goes is the recording; it is turned into text on the host
+    (rule 7) before the words reach anyone, and kept beside its text (AH-5 rule 2).
+17. On a screen with a keyboard the talk control MUST also take typed words, and they go the same way,
+    alone or with a recording (AH-3 rules 19 and 24). On a phone it MAY take voice and files only: there
+    it sits over the tabs, and a keyboard would cover what the herder is talking about. A card keeps its
+    own box for answering it (AH-3 rule 13), and that box always takes typed words.
 
 ## The same on every screen
 
@@ -106,6 +108,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.12: the talk control is the answer box of AH-3 (rules 13, 16, 17): the button that throws a kept
+  recording away says *Discard*; what goes is the recording, written down on the host; typing is a
+  MUST on a screen with a keyboard, and the phone's talk control MAY stay voice and files only.
 - v0.9: the phone locks: biometrics to open and on every return, nothing in the app switcher
   (rules 20, 21).
 - v0.7: the talk control says what it is addressed to, and with a goal's page or a chapter open it
