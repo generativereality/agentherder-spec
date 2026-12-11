@@ -19,6 +19,14 @@ the way they say everything else: by talking, with the goal or chapter open, and
 and says what changed. Nobody confirms goals one by one; the herd asks only when it is unsure (AH-2
 rules 63 to 67).
 
+## The period starts with its demo
+
+A period's goals are drafted as the demo that will end it: a status slide with every goal, and one
+slide per goal saying what will be shown in production. The deck is how the goals' state is shown, so
+the herd's loop runs through the goals and the deck together. All through the period the herd works to fill
+those slides with real proof, and the empty ones are the gaps. At the end the herder presents the deck
+from the app, and the next period's deck is drafted, carrying what didn't land (AH-15).
+
 ## Words
 
 - **Herder:** the person running the herd. Every spec is written from their side.
@@ -50,6 +58,8 @@ rules 63 to 67).
   (AH-14).
 - **Maker:** whoever builds and ships the app the herder uses. *Tell us* on every screen reaches them
   with a problem report (AH-14).
+- **Demo deck:** the state of the period's goals, shown as slides: a status slide, then one slide per goal with what will
+  be shown and its proof (AH-15).
 - **Picture:** what the app shows of the goals, the roadmap and their state: the herd's understanding,
   which the herder corrects by talking with it open (AH-2).
 
@@ -75,6 +85,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-12 | [Where the herd runs](AH-12-where-the-herd-runs.md) | draft |
 | AH-13 | [The relay](AH-13-the-relay.md) | draft |
 | AH-14 | [Something's off, and Tell us](AH-14-something-off-and-tell-us.md) | draft |
+| AH-15 | [The demo](AH-15-the-demo.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
 a screen and where, not how it should look.
@@ -116,6 +127,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.16: the period starts with its demo, the word *demo deck*, and AH-15 in the table.
 - v0.14: the word *review page* says what one holds and that it opens from the card.
 - v0.13: adds AH-14 *Something's off, and Tell us*, and the words *Something's off* and *maker*; the
   table lists AH-13.

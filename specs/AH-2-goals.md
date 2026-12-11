@@ -91,9 +91,9 @@ A commitment is still a goal, and every rule above applies to it.
     copy. Rule 3 holds for the goals the herder sets alone; a commitment changes where the team
     changes it.
 21. Each commitment MUST say what will be shown at the period's demo, and it is fulfilled only when
-    that can be shown in production by then (rule 4). The demo is how the period ends: the herd
-    prepares it from each goal's proof (rule 57), wherever the team holds it; the app MAY let the
-    herder play it from the goals view.
+    that can be shown in production by then (rule 4). The demo is how the period ends, and how it
+    starts: each commitment's slide is drafted with the period's plan and filled with its proof as it
+    lands (AH-15).
 22. A commitment not fulfilled at the end of the period MUST be carried into the next one or dropped
     with its reason, never left out of the next plan silently.
 
@@ -182,8 +182,10 @@ is one person across all of them.
 
 42. Near a period's end the coordinator SHOULD draft the next period's goals in pencil: what will not
     be done this period, the chapter's open lines, and new asks. Each drafted goal MUST say where it
-    came from: *carried*, *chapter line* or *new ask*.
-43. The draft MUST come to the herder as one card: use this plan for the next period? A change is said
+    came from: *carried*, *chapter line* or *new ask*. The period's demo deck is drafted in the same
+    pass (AH-15 rules 1 to 3).
+43. The draft MUST come to the herder as one card, with its demo deck (AH-15 rule 4): use this plan
+    and this demo for the next period? A change is said
     on that card, not edited in a form. A commitment still changes where the team changes it (rule
     20). Until the herder uses it, a drafted goal is not a goal of the period: it has no light, raises
     no gap and no card names it. Using it MUST NOT replace or change a goal the herder already set for
@@ -257,7 +259,8 @@ question is the only loud thing on it.
     before the title, so the goal is never read as what has happened. Each line under the title says
     what it is (*Now*, *Waits on*, *Next*, *Working*, *Cards*, *Proof*) and starts at the same indent.
     One sans for all of it, the title the only larger text, no boxed or bold words but the title, and
-    the herder's colour only on **you**. A tap on the row opens the goal's page (rule
+    the herder's colour only on **you**. This week MAY also be shown as the demo deck's status slide
+    (AH-15 rules 6 and 8). A tap on the row opens the goal's page (rule
     67). The lines the herd writes under a goal (the fact, the next step, a watch's line, the proof)
     are Markdown, shown formatted like a card's note (AH-3). A banner MUST say how many next steps
     nobody takes (rule 17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
@@ -275,11 +278,12 @@ question is the only loud thing on it.
 
 57. Each goal SHOULD hold its proof: where it shows in production, and a screenshot or a link. A goal
     has *landed* when it is demoable and has a proof. The demo (rule 21) plays the goals that landed,
-    then lists the rest as carried or with no proof yet. The proof is the herd's evidence. When the
-    work needs showing (the team's demo, something for a client, a recording, slides), a session
-    makes it from the proofs as ordinary work and asks the herder before it goes to anyone. What is
-    made for others MUST NOT show cards, sessions, reasons or who takes a step. The app does not make
-    or send proof pages.
+    then lists the rest as carried or with no proof yet. The proof is the herd's evidence, and it fills
+    the goal's slide in the period's demo deck (AH-15 rule 9). The app shows each proof on its slide
+    and presents the deck; it sends nothing to anyone. When the work needs showing to another audience
+    (a client, the whole company, a recording), a session makes it from the deck as ordinary work and
+    asks the herder before it goes to anyone (AH-15 rule 17). What is shown to others MUST NOT show
+    cards, sessions, reasons or who takes a step.
 
 ### Reading the team's planning
 
@@ -346,8 +350,8 @@ everything else (AH-8 rule 12); no goal carries buttons of its own for it.
 
 ### A goal's page
 
-67. Every goal MUST open its own page with one tap, on every screen (AH-8 rule 18). The page shows,
-    under the goal's title, its state and assignment and the quiet line (rule 63): what done looks
+67. Every goal MUST open its own page with one tap, on every screen (AH-8 rule 18). The page opens
+    with the goal's slide (AH-15 rule 8), and shows, under it, its state and assignment and the quiet line (rule 63): what done looks
     like; why it matters this period; its state now as measured, and when it was checked (rule 10);
     the next step and who takes it; the streams on it, each of which opens as AH-12 rule 3 says; its open cards,
     each of which can be opened to answer it; its proof (rule 57); and where it came from (the period's
@@ -382,6 +386,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.16: the demo deck is drafted with the period's plan and comes on its card (rules 21, 42, 43);
+  This week may show as the deck's status slide (54); the proof fills the goal's slide, and the app
+  presents the deck (57); a goal's page opens with its slide (67). The loop is in AH-15.
 - v0.15: a goal may say when it is due, else the period's end (rule 2); a goal's lines are Markdown,
   shown formatted (rule 54).
 - v0.14: a card shows *Open review* whenever it carries a review page, not only a draft (rule 51,
