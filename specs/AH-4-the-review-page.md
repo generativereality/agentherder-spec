@@ -25,8 +25,9 @@ gives the herder just enough to agree or disagree. ([mock-up](../mockups/review-
    connection, every link full and tappable.
 7. The page MUST NOT need the herder to run anything, sign in to a tool or read code to decide.
 8. The herder MUST be able to answer the card from the page itself, with the card's answers and the
-   card's own box (AH-3 rule 13), and the page MUST stay open while the screen behind it updates (AH-8
-   rule 19).
+   card's own box (AH-3 rule 13), and *Something's off?*, which takes a passage selected on the page
+   with it, quoted (AH-14 rules 1 and 5). The page MUST stay open while the screen behind it updates
+   (AH-8 rule 19).
 
 ## Adopting AH-4
 
@@ -42,6 +43,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.13: *Something's off?* on the page, with a selected passage quoted (rule 8, AH-14).
 - v0.6: the card is answered from its review page, with the card's own box (rule 8).
 
 - v0.2: open questions.

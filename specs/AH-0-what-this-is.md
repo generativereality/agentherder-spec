@@ -44,6 +44,10 @@ rules 63 to 67).
 - **Your turn:** the one place the herder answers: everything that waits on them, by assignment and
   goal (AH-2).
 - **Talk control:** the one control on every screen for speaking to the herd (AH-8).
+- **Something's off:** the link on every card that sends it back to the herd with the herder's reasons
+  (AH-14).
+- **Maker:** whoever builds and ships the app the herder uses. *Tell us* on every screen reaches them
+  with a problem report (AH-14).
 - **Picture:** what the app shows of the goals, the roadmap and their state: the herd's understanding,
   which the herder corrects by talking with it open (AH-2).
 
@@ -67,6 +71,8 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-10 | [The check](AH-10-the-check.md) | draft |
 | AH-11 | [What comes in](AH-11-what-comes-in.md) | draft |
 | AH-12 | [Where the herd runs](AH-12-where-the-herd-runs.md) | draft |
+| AH-13 | [The relay](AH-13-the-relay.md) | draft |
+| AH-14 | [Something's off, and Tell us](AH-14-something-off-and-tell-us.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
 a screen and where, not how it should look.
@@ -108,6 +114,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.13: adds AH-14 *Something's off, and Tell us*, and the words *Something's off* and *maker*; the
+  table lists AH-13.
 - v0.7: what the app shows is the herd's picture, not the herder's plan, corrected by talking; the
   word *picture*.
 - v0.6: adds AH-12 *Where the herd runs*, the words *session host*, *account*, *Your turn* and *talk

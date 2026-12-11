@@ -230,7 +230,7 @@ question is the only loud thing on it.
     its number and how long it has waited as one quiet line inside its top (*#17 · since Wed*); the
     question; the note (why); its attachments; *Open review* only when it carries a draft (AH-4); the
     answers; its own box for the herder's words, spoken or typed (AH-3 rule 13); and *Something's
-    off?* (AH-3 rule 16). It MUST NOT show a line over it saying where it came from, a footer naming
+    off?* (AH-3 rule 16, AH-14). It MUST NOT show a line over it saying where it came from, a footer naming
     the session that asked, its position among the cards or a *Next* button; the goal's light is on
     the goal's row, not beside the number. The type stays quiet: a serif only for the screen's title
     and a card's question, one size of sans for everything else, nothing bold but the answers, and
