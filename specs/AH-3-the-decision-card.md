@@ -16,12 +16,15 @@ A card is one question from one session to the herder. It has:
   screen (about 100 characters).
 - **the note:** what the herder needs in order to answer *without opening anything else*: what was
   done, what wasn't, what happens on each answer, and what it cost. It SHOULD be readable in 30
-  seconds. Every page it mentions MUST be a full, tappable link.
+  seconds. Every page it mentions MUST be a full, tappable link. The note is Markdown (paragraphs,
+  lists, headings, quotes, bold, italic, code and links); the app MUST show it formatted, never as raw
+  marks, and a link in it MUST open in the herder's browser.
 - **up to three answers:** one-tap replies, the likeliest first. Each MUST be a real answer, so
   pressing it means the same as typing it. Four or more is a form, not a card.
 - **a review page:** what the herder needs to decide well, opened from the card, whenever the note is
   not enough: the recommendation, the evidence, the alternatives and what each answer leads to. A
-  decision that needs one MUST NOT be asked without it (AH-4 rules 9 to 11).
+  decision that needs one MUST NOT be asked without it (AH-4 rules 9 to 11). A pull request, a ticket
+  or a tool's own page is not a review page; it goes in the note, or in the review page, as a link.
 - **who asked:** which session or work stream raised it, so the answer can go back (AH-5).
 - **the goal it serves** (AH-2), or that it serves none, so the herder sees what the answer moves.
 - **a number:** unique among the open cards and never used again in the same period, so several can
@@ -145,7 +148,8 @@ job, after the answer has gone.
     answer is the recording, not a transcript of it.
 25. The host that receives the answer turns the recording into text (AH-8 rule 7) and only then hands
     the words to the coordinator (AH-5 rule 1): what was typed first, then what was said, with the
-    files named. This MUST be the same whichever screen sent it: the desktop app on the host itself, a
+    files named. The files are kept on the host, and each is named by where the coordinator can read
+    it there. This MUST be the same whichever screen sent it: the desktop app on the host itself, a
     phone or tablet through the platform's cloud, or any screen through a relay (AH-13). No screen sends
     the session words the host has not written from the recording, and none sends the session a
     recording.
@@ -171,6 +175,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.15: the note is Markdown, shown formatted, its links opening in the browser; a pull request, a
+  ticket or a tool's page is not a review page; an answer's files are named by where the coordinator
+  reads them on the host (rule 25).
 - v0.14: a card carries a review page whenever its decision needs one (AH-4 rules 9 to 11), not
   only for a draft; rule 12 shows it whenever the card carries one.
 - v0.13: *Something's off* and *Tell us* are spelled out in AH-14 (rules 16 and 17 point to it); a

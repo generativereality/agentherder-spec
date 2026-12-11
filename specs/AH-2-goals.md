@@ -15,7 +15,8 @@ sprint, a cycle. "Sign-up mails reach new users" is a goal; "work on mail" is no
 
 1. Goals MUST live where every session reads them, in plain text, before the period starts.
 2. Each goal MUST be checkable as yes or no in production. A goal that can't be MUST be rewritten
-   before a stream is started for it.
+   before a stream is started for it. A goal MAY say when it is due, as a date within its period; a
+   goal that doesn't is due at the period's end. A goal that landed shows no due date.
 3. Only the herder sets, changes or drops a goal. A session MAY propose a change, as a card (AH-3).
 4. A goal is done only when it can be demoed in production. Merged, built or "ready" is not done.
 5. The coordinator MUST compare each stream with its goal at every check, and for each goal not yet
@@ -257,8 +258,9 @@ question is the only loud thing on it.
     what it is (*Now*, *Waits on*, *Next*, *Working*, *Cards*, *Proof*) and starts at the same indent.
     One sans for all of it, the title the only larger text, no boxed or bold words but the title, and
     the herder's colour only on **you**. A tap on the row opens the goal's page (rule
-    67). A banner MUST say how many next steps nobody takes (rule
-    17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
+    67). The lines the herd writes under a goal (the fact, the next step, a watch's line, the proof)
+    are Markdown, shown formatted like a card's note (AH-3). A banner MUST say how many next steps
+    nobody takes (rule 17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
     in its block MUST be kept with the goal, where it lives (rule 1), and kept when the goal is
     rewritten (rule 64), so Your turn and This week show it in the same place.
 55. The chapters (rule 37) SHOULD show as a *Roadmap*: one lane per assignment, months across the top,
@@ -380,6 +382,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.15: a goal may say when it is due, else the period's end (rule 2); a goal's lines are Markdown,
+  shown formatted (rule 54).
 - v0.14: a card shows *Open review* whenever it carries a review page, not only a draft (rule 51,
   AH-4).
 - v0.11: the app makes no card out of a goal's next step; Your turn holds only cards (rules 46, 48).
