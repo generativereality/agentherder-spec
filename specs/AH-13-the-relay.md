@@ -26,7 +26,8 @@ without asking either side to open a door it is not allowed to open. That someth
    the relay's own choice: it may be open, or ask for a sign-in, such as a company's for its own
    people, or for a device the company manages. Whatever it asks for, the pairing's security never
    rests on it: the pairing secret never reaches the relay (rule 7), and what travels stays sealed
-   (rule 6).
+   (rule 6). A relay that asks for a sign-in SHOULD let a pairing be claimed only by the same
+   signed-in person who opened it, so a code someone else photographed is of no use to them.
 3. Either side MUST be able to unpair. Unpairing ends the pairing on both sides, and the relay drops
    everything it holds for it.
 
@@ -111,12 +112,32 @@ web server the link points to never receives it.
   pairing secret. The host accepts the pairing only if the hello opens, so a relay without the pairing
   secret cannot stand in the middle.
 - **Each message:** sealed with ChaCha20-Poly1305 under a random 96-bit nonce, with the pairing id and the
-  message's header bound as associated data. Each direction numbers its messages; a device refuses a
-  number it has already applied or one out of order.
+  message's header bound as associated data. Each direction numbers its messages inside the seal.
+- **Two numbers, two jobs:** the relay numbers what it holds, to order delivery and acknowledgement
+  (*Send*, *Read*, *Acknowledge*). The sealed number, which the relay cannot forge, is the one a device
+  checks for rule 10: it refuses a number at or below the last it applied, and treats a gap as a drop
+  (rule 12).
 - **Voice recordings and other files** are sealed the same way, with their id bound, and travel beside
   the messages, which refer to them by id.
 - **On the device,** keys are kept where only the herder's own account on that device can read them, and
   are not synced to other devices.
+
+### The bytes
+
+One worked version of the seal, which a second implementation has checked against the test vectors in
+[`vectors/AH-13-relay-v1.json`](../vectors/AH-13-relay-v1.json):
+
+- **Claim code:** HKDF-SHA256 with the pairing id as salt, the pairing secret as input and the label
+  `agent-herder relay v1 claim` as info, 32 bytes.
+- **Direction keys:** HKDF-SHA256 with the pairing secret as salt, the X25519 shared secret as input, and
+  as info the label `agent-herder relay v1 keys` followed by the pairing id, the host's public key and
+  the screen's public key: 64 bytes, the first 32 for host to screen, the next 32 for screen to host.
+- **Envelope:** a header, then the 12-byte nonce, then the ciphertext with its 16-byte tag. The
+  associated data is the pairing id followed by the header. Every header starts with the version (`1`),
+  the kind and the direction (`1` host to screen, `2` screen to host), then:
+  - kind `1`, the *hello* (screen to host): the screen's 32-byte public key;
+  - kind `2`, a message: its sealed number, an unsigned 64-bit integer, big-endian;
+  - kind `3`, a file: its 16-byte id.
 
 ### What is inside a message
 
@@ -148,6 +169,8 @@ with its own device secret; the relay keeps only a hash of it.
 - **Read** the messages after a number, a page at a time, with what the relay dropped unread (rule 12).
 - **Listen:** hold one connection open, over which the relay passes each new message as it arrives
   (rule 13).
+- **Limits:** what the relay allows (sizes, how long it keeps a message and a pairing, how long a claim
+  code lasts) and the address to listen on, so the code the herder scans carries a single address.
 - **Acknowledge** up to a number; the relay then deletes those messages.
 - **Put, get and delete** a sealed file.
 - **Register for wakes** (the screen), where its platform has them (rules 20 and 21).
@@ -162,8 +185,6 @@ devices that do not share an account, and nobody but the herder's own devices ca
 
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
-- The byte-exact labels for HKDF, the header's layout and test vectors: these come with a reference
-  relay, which this spec does not have yet.
 - Should a relay run by someone else be able to ask the app maker's wake service to wake a screen, by
   proving it is paired with it, so that a self-hosted relay can wake the maker's app without learning
   more than "wake this screen"?
@@ -173,6 +194,10 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.17: the bytes of the seal, with test vectors, its labels named for the spec; two numbers, two
+  jobs (the relay's orders delivery, the sealed one guards rule 10); a relay that asks for a sign-in
+  lets only the person who opened a pairing claim it (rule 2); the relay names its listening address
+  in its limits.
 - v0.14: a card's review page travels with it, pictures included (AH-4 rule 16).
 - v0.12: an answer or a talk carries the words typed and a recording together when the herder made both;
   the recording travels as itself, and the host writes its words (AH-3 rules 24 and 25).
