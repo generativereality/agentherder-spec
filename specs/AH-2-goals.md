@@ -37,16 +37,19 @@ against it.
    moves it, and who takes that step: a stream, a person, or *nobody*, each goal shown whole and
    opening its own page with one tap (rule 67). ([desktop](../mockups/goals-view-desktop.svg),
    [phone](../mockups/goals-view-phone.svg))
-9. A goal's state MUST be one of *demoable* (it can be shown in production now), *moving*, *waiting on
+9. A goal's state MUST be one of *demoable* (its scope for this period can be shown in production now), *moving*, *waiting on
    you* (a card is open for it, AH-3), *blocked* (with who or what it waits on) or *not checked*. A
    demoable goal stays *demoable* even when it still has next steps: the state says what can be shown
    today, not whether work remains.
-10. States MUST be measured, not inferred. Each is read from production and from the goal's streams at
+10. Green MUST mean *demoable* and nothing else: no other state is drawn green, and every screen that
+    shows lights says what each colour means. States MUST be measured, not inferred. Each is read from production and from the goal's streams at
     the time it is shown. Merged is not deployed, deployed is not switched on, and switched on is not
     the demo showing it. A state that could not be checked MUST show as *not checked*, never as
     *demoable*.
 11. The view MUST say when every goal in it was last checked. Changing one goal does not move that time;
-    only a check of all of them does. When something happens that several goals depend on (a release, a
+    only a check of all of them does. When the next check is overdue (past due by more than a check takes), the view MUST say so, and who
+    was to run it: a goal that reads *not checked yet* long after a check was due is a fault to show,
+    not a state to wait out. When something happens that several goals depend on (a release, a
     merge, a reply), every goal that depends on it MUST be checked again, not only the one the news
     came in on.
 12. Cards waiting on the herder MUST sit at the top of the view, or in *Your turn* beside it (rule 46),
@@ -102,7 +105,8 @@ A commitment is still a goal, and every rule above applies to it.
 23. A next step that only offers ("say if you want me to…"), names an answer the herder has already
     given, or says that nobody is on it, MUST count as a gap (rules 13 and 17), the same as *nobody*.
 24. A goal that is not *demoable* MUST have, at the end of every check, either a stream working its
-    next step that day or a card waiting on the herder. One with neither is a gap, even when no card
+    next step that day or a card waiting on the herder. Every goal of the period SHOULD have at least one
+    session on it, by default one per goal, which measures it and keeps its slide (AH-15) up to date. One with neither is a gap, even when no card
     is open and nothing appears to be waiting on the herder.
 25. Work handed to the herder during the period (rule 14) SHOULD be resolved within a working day and
     MUST be resolved within the period: done, dropped or rescoped. The one exception is a postponement
@@ -194,8 +198,8 @@ is one person across all of them.
 
 ### People
 
-44. The app SHOULD offer a view of the period by person: each person's goals across themes, with their
-    lights, so an owner who carries too much stands out.
+44. The app MAY offer a view of the period by person: each person's goals across hats (rule 68), with
+    their lights, so an owner who carries too much stands out.
 45. A goal held up by another team or an outside sign-off MUST say so on its row (*outside*), with who
     chases it and since when. While someone chases it, waiting outside is not a gap and its light SHOULD
     say *outside* rather than red; a card waiting on the herder still lights it orange. With nobody
@@ -251,7 +255,8 @@ question is the only loud thing on it.
 
 ### This week and the Roadmap
 
-54. The goals view (*This week*) SHOULD show one block per assignment, in the switch's order, an
+54. The goals view (*This week*) is the period's demo deck (AH-15 rule 17); its status slide is the
+    overview this rule describes. It SHOULD show one block per assignment, in the switch's order, an
     assignment with no goal this period included; each goal one row, shown whole: its light, its title
     never cut short, the fact today, its next step and who takes it (**you** on a step that waits on
     the herder, *no agent on it* when nothing moves it, or what it waits on outside), how many cards
@@ -361,6 +366,26 @@ everything else (AH-8 rule 12); no goal carries buttons of its own for it.
     MUST be left out, never filled in by the app. ([phone](../mockups/goal-page-phone.svg),
     [desktop](../mockups/goals-view-desktop.svg))
 
+### Hats
+
+Within one assignment, one position, the herder may play several roles: a team's product manager who
+also does leadership work, an engineer who also mentors. These are hats. Assignments stay apart, one per
+job or client (rules 26 to 31); hats share one.
+
+68. An assignment MAY hold **hats**. A hat has a name, its own goals and its own sources and places, and
+    shares the assignment's coordinator, its period and the levels above it (AH-16). A goal with no hat
+    belongs to the first one.
+69. The app MUST let the herder narrow This week, Your turn and Why to one hat, or show all of them,
+    the way the switch narrows to one assignment (rule 30).
+70. Same position, same employer and the same levels above: a hat. A different client or employer, or
+    a line of confidence the team itself must not cross: an assignment, however small.
+71. A hat's sessions read and write its own places, and are briefed from them.
+72. A hat MAY be private. What is read from a private hat's places MUST NOT go into the team's place
+    (rule 59), nor into a brief, card, pull request, message or slide that reaches a session or a person
+    outside that hat, nor into a deck for an audience (AH-15 rule 10). Its work runs in sessions of that
+    hat only. The coordinator holding it in its own context is the herder's own session, and what it
+    writes out is what this rule governs.
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
@@ -388,6 +413,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.18: hats within one assignment (rules 68 to 72); demoable means this period's scope in production,
+  and only demoable is green (9, 10); an overdue check is shown, with who was to run it (11); a session on
+  every goal (24); This week is the deck (54, AH-15); the view by person is optional, across hats (44).
 - v0.16: the demo deck is drafted with the period's plan and comes on its card (rules 21, 42, 43);
   This week may show as the deck's status slide (54); the proof fills the goal's slide, and the app
   presents the deck, and showing to another audience is a deliverable of its own (57); a goal's page

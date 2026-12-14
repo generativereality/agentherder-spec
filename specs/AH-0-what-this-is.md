@@ -29,6 +29,21 @@ from the app, and the next period's deck is drafted, carrying what didn't land. 
 prepares any meeting, slides or material the herder asks for: what will be shown is drafted first,
 filled with proof up to the deadline, then presented or sent once the herder says yes (AH-15).
 
+## The screens
+
+An app that adopts these specs is a handful of screens around one loop: the period's goals, shown as the
+deck that will be demoed (AH-15), what waits on the herder, and what came of what they said. Their order
+says what to do first. A suggested menu, not a rule:
+
+- **This week** (AH-2, AH-15), first: the status slide, then a slide per goal.
+- **Your turn** (AH-2, AH-3): every card waiting on the herder.
+- **Follow-up** (AH-5): what came of everything the herder said.
+- **Why** (AH-16): what each goal, card and session serves.
+- **Activity** (AH-1, AH-11): the herd at work, and what came in.
+- Settings out of the way, and anything still being tried (a Roadmap, say) under its own heading.
+
+The talk control is on every one of them (AH-8).
+
 ## Words
 
 - **Herder:** the person running the herd. Every spec is written from their side.
@@ -64,6 +79,13 @@ filled with proof up to the deadline, then presented or sent once the herder say
   meeting, slides or material sent. It is prepared as a deck (AH-15).
 - **Demo deck:** the state of the period's goals, shown as slides: a status slide, then one slide per goal with what will
   be shown and its proof (AH-15).
+- **Hat:** a role the herder plays within one assignment, with its own goals and sources, sharing the
+  assignment's coordinator, period and levels (AH-2).
+- **Follow-up:** everything the herder said to the herd, with each step taken on it and whether it is
+  done (AH-5).
+- **Why:** the view of what every goal, card and session serves, up to the levels the team's own
+  documents name (AH-16).
+- **Activity:** every session at a glance, and the herd's work as it happens (AH-1).
 - **Picture:** what the app shows of the goals, the roadmap and their state: the herd's understanding,
   which the herder corrects by talking with it open (AH-2).
 
@@ -90,6 +112,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-13 | [The relay](AH-13-the-relay.md) | draft |
 | AH-14 | [Something's off, and Tell us](AH-14-something-off-and-tell-us.md) | draft |
 | AH-15 | [The demo, and every deliverable](AH-15-the-demo.md) | draft |
+| AH-16 | [Why](AH-16-why.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
 a screen and where, not how it should look.
@@ -131,6 +154,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.18: the screens, and the words *hat*, *Follow-up*, *Why* and *Activity*; AH-16 in the table.
 - v0.16: the period starts with its demo, and the same loop prepares any deliverable; the words
   *deliverable* and *demo deck*; AH-15 in the table.
 - v0.14: the word *review page* says what one holds and that it opens from the card.

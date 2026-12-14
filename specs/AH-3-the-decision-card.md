@@ -33,7 +33,8 @@ A card is one question from one session to the herder. It has:
 ## Rules
 
 1. One card per decision. A session MUST NOT send a card that only announces or explains another
-   card.
+   card. A card's review page MUST be about that card's question (AH-4), not a document that only
+   bears on it.
 2. A card MUST state outcomes, not intentions: "deployed, test passed" or "not done: refused because
    …", never "I'm deploying it now".
 3. Every card MUST offer an answer in the herder's own words, typed and spoken (AH-8 rules 7 to 9),
@@ -112,7 +113,6 @@ A card is one question from one session to the herder. It has:
     not a decision and MUST NOT be a card: it is a watch on the goal (AH-10 rules 21 to 26), and a card
     comes only with the answer or at the nudge time. A card asking the herder to read a source for the
     coordinator, or to say what it says, MUST NOT be sent (AH-11 rule 16).
-
 ### The answer box
 
 ([mock-up](../mockups/talk-box.svg))
@@ -160,6 +160,18 @@ job, after the answer has gone.
     A recording kept in a box but not yet sent SHOULD survive the box closing and the app quitting, until
     it is sent or discarded.
 
+### Steps the herd takes
+
+27. A card MUST NOT ask the herder to carry out a step the herd can take itself, such as pressing a
+    button, merging, marking something ready or sending. It asks whether the herd may take it (AH-7
+    rule 7), and the herd takes it on a yes.
+
+### Taking a card back
+
+28. A session MAY withdraw a card nobody needs answered any more, for example one a newer card
+    replaces, saying why. It leaves Your turn, keeps its number, and shows in Follow-up as withdrawn,
+    with why (AH-5 rule 6). An answered card cannot be withdrawn.
+
 ## Adopting AH-3
 
 means your app shows cards with these parts and keeps these rules. How you store, sync or notify is
@@ -175,6 +187,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.18: a card's review page is about its question (rule 1); a card never asks the herder to take a
+  step the herd can take (27); withdrawing a card nobody needs answered (28).
 - v0.15: the note is Markdown, shown formatted, its links opening in the browser; a pull request, a
   ticket or a tool's page is not a review page; an answer's files are named by where the coordinator
   reads them on the host (rule 25).

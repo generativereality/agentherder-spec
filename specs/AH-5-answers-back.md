@@ -23,11 +23,21 @@ believes it is handled. And a herder who answered needs to see what came of it, 
    count as reported.
 5. If the answer cannot be carried out as given, the stream MUST say so on a new card with what it
    can do instead, and MUST NOT carry out something else in its place.
-6. The herder SHOULD be able to see, for any card, what was answered, when, and what came of it.
+6. The herder MUST be able to follow up everything they said to the herd (*Follow-up*): every answer,
+   every card sent back and everything said with the talk control (AH-8), for at least the current
+   period, each with every step taken on it since: who took it up, what they did or passed it to, and
+   when, and whether it is still being handled or done, with what came of it (a card, a brief to a
+   stream, a message, a change, nothing needed and why).
 7. When the herder says no, or sends a card back, the reason SHOULD be kept where the stream reads it
    before its next piece of similar work, so the same correction is never needed twice. A card sent
    back with *Something's off?* carries its reasons, each with what to do, and the coordinator passes
    them on whole (AH-14 rules 9 to 13).
+8. Every session that takes up the herder's words MUST record its step where Follow-up reads it, as it
+   takes it, and mark it done when it is. Something the herder said with no step recorded for a while
+   MUST show as *taken up, no step since*, never as handled.
+9. Delivery MUST be shown as it is, at each stage, including where it stops: being written down,
+   waiting until the session can take it, delivered, taken up; and, when it doesn't go, why, and that
+   it is kept. The app MUST NOT say *sent* or *delivered* before it is, on any screen.
 
 ## Adopting AH-5
 
@@ -43,6 +53,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.18: Follow-up, everything the herder said with each step and whether it is still handled or done
+  (rule 6); every session records its step (8); delivery shown as it is (9).
 - v0.13: a card sent back with *Something's off?* goes like any answer, with its reasons and what to
   do for each, passed on whole (rule 7, AH-14).
 - v0.12: a spoken answer travels as its recording and gets its words on the host (rule 2, AH-3 rules
