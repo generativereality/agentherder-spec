@@ -81,7 +81,8 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     deliverable again and has every light and every frame updated (AH-10 rule 27). A slide MUST NOT
     show a state older than that check.
 12. A deck that is presented: the app MUST be able to present it full screen, in order, from the desktop.
-    A slide MUST NOT show cards, sessions, who takes a step or why a stream is stuck (AH-2 rule 57). A
+    Presenting MUST keep the talk control and any recording going (AH-8 rule 12), so the herder can
+    talk about a slide while showing it. A slide MUST NOT show cards, sessions, who takes a step or why a stream is stuck (AH-2 rule 57). A
     goal that didn't land shows as carried, or as having no proof yet. A deliverable that is sent: a
     session makes the material from the deck (a document, a PDF, a mail) as ordinary work and asks the
     herder before it goes to anyone. The app sends nothing to anyone.
@@ -100,12 +101,18 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     (rule 3).
 16. Each assignment has its own demo deck, drafted and filled by its coordinator, kept beside the
     period's goals of that assignment. Its status slide MUST show every goal of the period with its light
-    and one line, in This week's order (AH-2 rule 54), grouped: the goals of the period's plan, the goals
-    that wait on something outside (AH-2 rule 45), then the work handed to the herder during the period
-    (AH-2 rule 14). Standing goals (AH-2 rule 40) sit with the plan's goals.
-17. The goals view MUST be able to show the demo deck: the status slide as its overview, and each goal's
-    slide at the top of the goal's page (AH-2 rule 67), with the working parts (streams, cards, the next
-    step) below it, never on the slide. ([desktop](../mockups/demo-status-slide-desktop.svg),
+    and one line, in This week's order (AH-2 rule 54), grouped: the goals of the period's plan, the standing
+    goals (AH-2 rule 40), the goals that are blocked, then the work handed to the herder during the
+    period (AH-2 rule 14). A goal held up outside stays in the plan's or the handed group, marked on its
+    own row (AH-2 rule 45), and never in *blocked* while someone chases it: nearly every goal waits on
+    someone, so waiting outside is not a group.
+17. The goals view (*This week*) MUST be the demo deck: the status slide is the screen, and below it each
+    goal's slide in order, to scroll through. Selecting a goal on the status slide goes to its slide.
+    Under each slide, as a presenter's notes, are what to say about it (the slide's own notes) and the
+    working parts: the fact now, the next step and who
+    takes it, what it waits on, the sessions on it, its open cards (answerable there, as in Your turn),
+    and when it was last checked and by whom. They are never on the slide. The talk control talks about
+    the slide on screen. A goal's page (AH-2 rule 67) opens with the same slide. ([desktop](../mockups/demo-status-slide-desktop.svg),
     [goal's page, phone](../mockups/goal-page-phone.svg))
 18. The phone MUST show the same deck (AH-8 rule 18): the status slide as This week's overview and each
     goal's slide small at the top of its page. Presenting full screen (rule 12) is on the desktop.
@@ -151,6 +158,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.18: This week is the deck, its slides scrolled with presenter's notes under each (rule 17);
+  the status slide's groups are the plan, standing, blocked and handed, with no group for waiting
+  outside (16); presenting keeps the talk control (12).
 - v0.16: first draft: one loop for anything shown by a deadline (rules 1 to 13): drafted first, one
   Markdown file per slide, the vague goal asked on the card that brings the deck, filled at every check,
   checked in the hour before, presented or sent; its main application, the period's demo, one deck per

@@ -49,6 +49,19 @@ round. A herder looks at the whole herd and decides; the moving along is done by
 12. Streams MAY run in different places and under different accounts (AH-12). The herd is still one:
     every stream MUST show in the same views with the same states, wherever it runs.
 
+### Activity
+
+13. The app SHOULD offer *Activity*, every session at a glance, as rule 1 asks: one box per session,
+    the most recently active first, each with what it last said, when it last did something and how
+    many steps it took in the last hour (which tells a busy session from one that only talks), how much
+    of its context it has used,
+    the cards it has waiting on the herder, a loop if it runs one, text typed into it and not sent, and
+    whether it is *suspended* (asleep until a message wakes it). Opening a box shows what it said and
+    was told lately, formatted, newest last.
+14. Activity SHOULD also show the same activity as one running feed across all sessions, as it
+    happens, and what came in to the herder (AH-11 rule 19).
+15. Activity is for seeing the herd at work. What needs the herder still comes as cards in Your turn.
+
 ## Adopting AH-1
 
 means your app shows the herd as streams with these states, keeps hands-on streams out of the
@@ -64,6 +77,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.18: Activity, every session at a glance and as it happens, suspended sessions shown as such
+  (rules 13 to 15).
 - v0.6: sessions already running are found and placed under the goal that names them, never guessed
   (rule 11); streams may run in different places and accounts, and are still one herd (rule 12).
 

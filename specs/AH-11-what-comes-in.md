@@ -80,6 +80,14 @@ the sources the coordinator reads.
     coordinator raise one card for that fix, saying exactly what to allow and where. Never a card for
     what the source says.
 
+### What came in, shown
+
+19. The app SHOULD show every message to the herder the coordinator read (each direct message, each
+    mention, each email that concerns them): when it came, from whom, one line of it in their words, a
+    link to open it, and what happened to it: who took it up, and whether it became a card, a watch, a
+    brief to a stream, a reply, or nothing needed and why. One not taken up yet MUST show as waiting,
+    with how long, and the view MUST say when each source was last read.
+
 ## Adopting AH-11
 
 means your coordinator reads the sources the herder names, turns every question for the herder into a
@@ -98,6 +106,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.18: every message read for the herder shown with who took it up and what came of it (rule 19).
 - v0.8: a card keeps its source with it instead of showing it as a line (rule 15); a source that can't be
   read shows on its goals and is never a card asking the herder to read it, and the coordinator keeps
   the way in that worked (rules 16 to 18).
