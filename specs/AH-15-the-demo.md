@@ -88,7 +88,7 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     herder before it goes to anyone. The app sends nothing to anyone.
 13. After the deadline the deck MUST be kept as the deliverable's record, as it was shown or sent. The
     herder's rulings on a deck (its order, its groups, what a slide shows or must not show) MUST be kept
-    where the herd reads them, and applied to every later deck of the same kind.
+    as rulings (AH-17), and applied to every later deck of the same kind.
 
 ### The period's demo
 
@@ -158,6 +158,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.20: the herder's rulings on a deck are kept as rulings (rule 13, AH-17).
 - v0.18: This week is the deck, its slides scrolled with presenter's notes under each (rule 17);
   the status slide's groups are the plan, standing, blocked and handed, with no group for waiting
   outside (16); presenting keeps the talk control (12).

@@ -4,7 +4,8 @@
 
 **Why.** Asking about everything floods the herder; asking about nothing lets a session merge, send or
 spend what the herder never saw. Standing approvals are how the herder decides once, narrowly, so the
-same question is not asked fifty times.
+same question is not asked fifty times. A standing approval is one kind of ruling (AH-17), kept and
+shown with the others.
 
 ## The default
 
@@ -45,6 +46,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.20: a standing approval is one kind of ruling (AH-17).
 - v0.2: a refused step becomes a card asking for that step, never a command for the herder to run (rule
   7); open questions.
 - v0.1: first draft.
