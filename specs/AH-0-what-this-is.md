@@ -87,7 +87,7 @@ The talk control is on every one of them (AH-8).
   documents name (AH-16).
 - **Activity:** every session at a glance, and the herd's work as it happens (AH-1).
 - **Ruling:** something the herder said about how the herd works from now on, kept in their own
-  words where every session reads it (AH-17).
+  words where every session reads it (AH-18).
 - **Picture:** what the app shows of the goals, the roadmap and their state: the herd's understanding,
   which the herder corrects by talking with it open (AH-2).
 
@@ -115,7 +115,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-14 | [Something's off, and Tell us](AH-14-something-off-and-tell-us.md) | draft |
 | AH-15 | [The demo, and every deliverable](AH-15-the-demo.md) | draft |
 | AH-16 | [Why](AH-16-why.md) | draft |
-| AH-17 | [Rulings](AH-17-rulings.md) | draft |
+| AH-18 | [Rulings](AH-18-rulings.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
 a screen and where, not how it should look.
@@ -131,7 +131,7 @@ list of changes at the end. A spec's id never changes and is never reused.
 You adopt a spec by saying which specs your app follows, at which version, for example *"follows AH-3
 and AH-5 of the Agent Herder open spec v0.1"*. That is a promise to keep every MUST in those specs.
 How you store, sync, notify or draw anything is yours. Instructions your app gives its sessions
-SHOULD name the version they follow (AH-17 rule 12). You may adopt one spec or all of them.
+SHOULD name the version they follow (AH-18 rule 12). You may adopt one spec or all of them.
 
 ## Contributing
 
@@ -158,7 +158,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.20: adds AH-17 *Rulings* and the word *ruling*; an app's instructions to its sessions name
+- v0.21: adds AH-18 *Rulings* and the word *ruling*; an app's instructions to its sessions name
   the version they follow.
 - v0.18: the screens, and the words *hat*, *Follow-up*, *Why* and *Activity*; AH-16 in the table.
 - v0.16: the period starts with its demo, and the same loop prepares any deliverable; the words

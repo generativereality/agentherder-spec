@@ -1,6 +1,6 @@
-# AH-17 Rulings
+# AH-18 Rulings
 
-**Status:** draft · **Since:** v0.20
+**Status:** draft · **Since:** v0.21
 
 **Why.** The herder corrects the herd all day: *"never ask me to press a button"*, *"that kind of
 message goes in this channel"*, *"if you can't work out the next step, ask me"*. A correction kept only
@@ -55,7 +55,7 @@ card's question is not a ruling, unless the herder says it holds beyond that car
 12. Instructions an app gives its sessions (a skill, a prompt, a guide) SHOULD name the version of this
     spec they follow, and change when the app adopts a new version.
 
-## Adopting AH-17
+## Adopting AH-18
 
 means every correction the herder gives is kept in their own words where every session reads it, and
 the herder sees every one in one place and can withdraw it.
@@ -71,4 +71,4 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.20: first draft.
+- v0.21: first draft.

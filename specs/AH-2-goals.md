@@ -393,7 +393,7 @@ job or client (rules 26 to 31); hats share one.
 
 73. When no stream is working a goal's next step, the coordinator MUST brief one to take it at that
     check, without waiting for the herder to name it. Only when the next step cannot be worked out from
-    the goal, its why (AH-16) and the herder's rulings (AH-17) does it ask the herder, on a card asking
+    the goal, its why (AH-16) and the herder's rulings (AH-18) does it ask the herder, on a card asking
     what the next step is.
 74. A stream on a goal SHOULD run its own loop on a clock: take the goal's next step, record it (AH-5
     rule 8), and put a card to the herder when it is blocked or its next step is unclear.
@@ -425,7 +425,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.20: a goal nobody moves gets a stream briefed at once, and a card only when its next step
+- v0.21: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 73); each stream runs its own loop (74).
 - v0.18: hats within one assignment (rules 68 to 72); demoable means this period's scope in production,
   and only demoable is green (9, 10); an overdue check is shown, with who was to run it (11); a session on

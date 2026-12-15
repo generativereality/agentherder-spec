@@ -63,7 +63,7 @@ again and every gap closed or turned into a card.
     as off, at night or at weekends, and SHOULD queue what it would have sent for the next working
     hour.
 16. When the herder rules on how the coordinator should work ("never do that again", "always check
-    this"), the ruling MUST be kept as AH-17 says and read by every check, with the herder's words and
+    this"), the ruling MUST be kept as AH-18 says and read by every check, with the herder's words and
     the date, so the next check keeps it after any restart or loss of context.
 
 ### Several assignments
@@ -132,7 +132,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.20: a ruling on how the coordinator works is kept as a ruling (rule 16, AH-17).
+- v0.21: a ruling on how the coordinator works is kept as a ruling (rule 16, AH-18).
 - v0.16: the check fills the proof frames of the demo deck and of every deliverable's deck, and a check
   runs in the hour before each deadline (rule 27, AH-15); the plan for the next period comes with its deck (rule 20).
 - v0.8: watches (rules 21 to 26): a question a source can answer is watched at every check, shows as one
