@@ -113,6 +113,7 @@ A card is one question from one session to the herder. It has:
     not a decision and MUST NOT be a card: it is a watch on the goal (AH-10 rules 21 to 26), and a card
     comes only with the answer or at the nudge time. A card asking the herder to read a source for the
     coordinator, or to say what it says, MUST NOT be sent (AH-11 rule 16).
+
 ### The answer box
 
 ([mock-up](../mockups/talk-box.svg))
@@ -164,13 +165,14 @@ job, after the answer has gone.
 
 27. A card MUST NOT ask the herder to carry out a step the herd can take itself, such as pressing a
     button, merging, marking something ready or sending. It asks whether the herd may take it (AH-7
-    rule 7), and the herd takes it on a yes.
+    rule 7), and the herd takes it on a yes. Signing in and paying stay the herder's (AH-7 rule 7).
 
 ### Taking a card back
 
 28. A session MAY withdraw a card nobody needs answered any more, for example one a newer card
     replaces, saying why. It leaves Your turn, keeps its number, and shows in Follow-up as withdrawn,
-    with why (AH-5 rule 6). An answered card cannot be withdrawn.
+    with why (AH-5 rule 6). The card records when and why it was withdrawn, and by which session. An
+    answered card cannot be withdrawn.
 
 ## Adopting AH-3
 

@@ -103,8 +103,9 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     period's goals of that assignment. Its status slide MUST show every goal of the period with its light
     and one line, in This week's order (AH-2 rule 54), grouped: the goals of the period's plan, the standing
     goals (AH-2 rule 40), the goals that are blocked, then the work handed to the herder during the
-    period (AH-2 rule 14). A goal held up outside stays in its group, marked on its own row (AH-2 rule
-    45): nearly every goal waits on someone, so waiting outside is not a group.
+    period (AH-2 rule 14). A goal held up outside stays in the plan's or the handed group, marked on its
+    own row (AH-2 rule 45), and never in *blocked* while someone chases it: nearly every goal waits on
+    someone, so waiting outside is not a group.
 17. The goals view (*This week*) MUST be the demo deck: the status slide is the screen, and below it each
     goal's slide in order, to scroll through. Selecting a goal on the status slide goes to its slide.
     Under each slide, as a presenter's notes, are what to say about it (the slide's own notes) and the

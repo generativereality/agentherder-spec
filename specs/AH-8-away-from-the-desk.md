@@ -79,7 +79,8 @@ control on every screen, always there, that sends what they say with what they w
 ## The same on every screen
 
 18. The phone and the desktop MUST show the same views with the same grouping and order: Your turn by
-    assignment and goal (AH-2 rules 46 to 53), This week, Follow-up, Why, Activity and the talk control. A wider
+    assignment and goal (AH-2 rules 46 to 53), This week, Follow-up, Why,
+    Activity, the Roadmap where the app offers one, and the talk control. A wider
     screen MAY show more at once, side by side, but nothing is only on the phone or only on the desktop
     except what a device cannot do.
 19. The card the herder has open MUST stay open while the screen updates around it: new, answered or

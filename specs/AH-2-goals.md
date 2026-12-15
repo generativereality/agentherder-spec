@@ -41,13 +41,15 @@ against it.
    you* (a card is open for it, AH-3), *blocked* (with who or what it waits on) or *not checked*. A
    demoable goal stays *demoable* even when it still has next steps: the state says what can be shown
    today, not whether work remains.
-10. Green MUST mean *demoable* and nothing else: no other state is drawn green, and every screen that
-    shows lights says what each colour means. States MUST be measured, not inferred. Each is read from production and from the goal's streams at
+10. Green MUST mean *demoable* and nothing else: a goal of the period is green only when it is demoable,
+    a standing goal only when a check this period found it holds (rule 41), an ending line only when it is
+    inked (rule 38). A goal that is moving but not demoable yet MUST NOT be green; the app gives it a colour
+    of its own. Every screen that shows lights says what each colour means. States MUST be measured, not inferred. Each is read from production and from the goal's streams at
     the time it is shown. Merged is not deployed, deployed is not switched on, and switched on is not
     the demo showing it. A state that could not be checked MUST show as *not checked*, never as
     *demoable*.
 11. The view MUST say when every goal in it was last checked. Changing one goal does not move that time;
-    only a check of all of them does. When the next check is overdue (past due by more than a check takes), the view MUST say so, and who
+    only a check of all of them does. When the next check is overdue (no check logged within 30 minutes of when it was due, or the herder's own grace), the view MUST say so, and who
     was to run it: a goal that reads *not checked yet* long after a check was due is a fault to show,
     not a state to wait out. When something happens that several goals depend on (a release, a
     merge, a reply), every goal that depends on it MUST be checked again, not only the one the news
@@ -105,9 +107,10 @@ A commitment is still a goal, and every rule above applies to it.
 23. A next step that only offers ("say if you want me to…"), names an answer the herder has already
     given, or says that nobody is on it, MUST count as a gap (rules 13 and 17), the same as *nobody*.
 24. A goal that is not *demoable* MUST have, at the end of every check, either a stream working its
-    next step that day or a card waiting on the herder. Every goal of the period SHOULD have at least one
-    session on it, by default one per goal, which measures it and keeps its slide (AH-15) up to date. One with neither is a gap, even when no card
-    is open and nothing appears to be waiting on the herder.
+    next step that day or a card waiting on the herder. One with neither is a gap, even when no card is
+    open and nothing appears to be waiting on the herder. Every goal of the period SHOULD also have a
+    session on it, by default one per goal, which measures it and keeps its slide (AH-15) up to date; the
+    coordinator MAY be that session for goals small enough.
 25. Work handed to the herder during the period (rule 14) SHOULD be resolved within a working day and
     MUST be resolved within the period: done, dropped or rescoped. The one exception is a postponement
     with its reason, written where the work itself lives so that whoever handed it over can read it.
