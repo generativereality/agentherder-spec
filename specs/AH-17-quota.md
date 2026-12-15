@@ -30,8 +30,9 @@ when the window resets.
 
 ### Warning in time
 
-3. The app MUST warn the herder before a plan reaches a limit, early enough to act on: at about
-   seventy per cent of a window, or sooner when use climbs fast. The warning MUST say the reset time and
+3. The app MUST warn the herder before a plan reaches a limit, early enough to act on: at the share of
+   a window the herder set for that plan (about seventy per cent until they set one), or sooner when use
+   climbs fast. The herder MUST be able to set that share for each plan and window. The warning MUST say the reset time and
    when, at the current rate, the limit will be reached, so the herder can choose between waiting and
    moving work. A warning is a card (AH-8 rule 3) only when there is a choice to make.
 4. When every plan is near its limit, the app MUST say that nothing can be moved, with the earliest
@@ -74,9 +75,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - What can a handoff before compacting make a session do, and should it replace a watcher that sends
   compact on its own?
-- Should a warning's threshold be the herder's to set per plan?
 
 ## Changes
 
-- v0.20: first draft, from a herd that ran several plans for a week and hit a short window's limit with
+- v0.20: first draft; the warning's share is the herder's to set per plan (rule 3), from a herd that ran several plans for a week and hit a short window's limit with
   every session paused.
