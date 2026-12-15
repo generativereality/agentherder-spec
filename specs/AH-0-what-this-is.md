@@ -115,6 +115,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-14 | [Something's off, and Tell us](AH-14-something-off-and-tell-us.md) | draft |
 | AH-15 | [The demo, and every deliverable](AH-15-the-demo.md) | draft |
 | AH-16 | [Why](AH-16-why.md) | draft |
+| AH-17 | [Quota](AH-17-quota.md) | draft |
 | AH-18 | [Rulings](AH-18-rulings.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
@@ -160,6 +161,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - v0.21: adds AH-18 *Rulings* and the word *ruling*; an app's instructions to its sessions name
   the version they follow.
+- v0.20: AH-17 Quota in the table.
 - v0.18: the screens, and the words *hat*, *Follow-up*, *Why* and *Activity*; AH-16 in the table.
 - v0.16: the period starts with its demo, and the same loop prepares any deliverable; the words
   *deliverable* and *demo deck*; AH-15 in the table.
