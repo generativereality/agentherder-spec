@@ -8,7 +8,7 @@ screen, without opening the code.
 
 ## What a review page is
 
-A document a session writes for one decision, in Markdown, kept with the herd's files beside its card.
+A document a session writes for one decision, in Markdown, kept with the sessions' files beside its card.
 It opens with the decision and the recommendation, then gives the herder just enough to agree or
 disagree. The live things it rests on (a pull request, the running site, a dashboard) are links inside
 it, never the page itself. ([mock-up](../mockups/review-page.svg))
@@ -57,7 +57,7 @@ answers there.
     the facts and numbers, the source's own words quoted with where they came from, screenshots or
     pictures of what is judged. A link takes the herder further; it is never the only way to see the
     evidence.
-13. The page MUST say what each answer the card offers leads to: what the herd does next on it, what it
+13. The page MUST say what each answer the card offers leads to: what the agents do next on it, what it
     costs, and what cannot be undone.
 14. The page SHOULD hold only what bears on the decision. Logs, full diffs, raw research and earlier
     versions go last, under their own heading, or behind links, so the decision never depends on

@@ -1,10 +1,10 @@
-# AH-1 The herd
+# AH-1 Your agents
 
 **Status:** draft · **Since:** v0.1
 
 **Why.** Past a handful of sessions, a herder who goes from one session to the next, reading and
 nudging each one, becomes the slowest part of the system: the work moves only as fast as they go
-round. A herder looks at the whole herd and decides; the moving along is done by something else.
+round. A herder looks at all of their agents at once and decides; the moving along is done by something else.
 
 ## The parts
 
@@ -43,10 +43,10 @@ round. A herder looks at the whole herd and decides; the moving along is done by
     checks have stopped running (AH-10) MUST show as *stopped*, not as *working*. A coordinator the
     herder talks to directly is waiting on the herder when it is quiet, and that quiet MUST NOT be
     treated as a fault.
-11. The app MUST find the sessions already running, in every place the herd runs (AH-12), and show
+11. The app MUST find the sessions already running, in every place the agents run (AH-12), and show
     each under the goal that names it. A session no goal names MUST show apart, with how many there
     are, never guessed onto the nearest goal.
-12. Streams MAY run in different places and under different accounts (AH-12). The herd is still one:
+12. Streams MAY run in different places and under different accounts (AH-12). They are still one set of agents:
     every stream MUST show in the same views with the same states, wherever it runs.
 
 ### Activity
@@ -62,7 +62,7 @@ round. A herder looks at the whole herd and decides; the moving along is done by
     while it was at work and not read yet.
 14. Activity SHOULD also show the same activity as one running feed across all sessions, as it
     happens, and what came in to the herder (AH-11 rule 19).
-15. Activity is for seeing the herd at work. What needs the herder still comes as cards in Your turn.
+15. Activity is for seeing the agents at work. What needs the herder still comes as cards in Your turn.
 16. Context used MUST be read from the session's latest step and measured against the window of the
     model that session runs. A figure from before the session last compacted or moved MUST show as
     stale, never as current.
@@ -71,7 +71,7 @@ round. A herder looks at the whole herd and decides; the moving along is done by
 
 ## Adopting AH-1
 
-means your app shows the herd as streams with these states, keeps hands-on streams out of the
+means your app shows your agents as streams with these states, keeps hands-on streams out of the
 coordinator's hands, and lets the coordinator ask rather than decide.
 
 ## Open questions
@@ -84,6 +84,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.21: the title is *Your agents*, was *The herd*; wording only.
 - v0.20: Activity shows each session's folder, plan and goals, told against queued, the sources read
   (rules 13, 17); context used is measured against the session's own model and marked when stale
   (rule 16).

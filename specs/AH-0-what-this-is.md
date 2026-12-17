@@ -2,28 +2,28 @@
 
 **Status:** draft · **Since:** v0.1
 
-The Agent Herder open spec describes what an app for running a herd of AI coding agents does for the
-person running it: what they see, what they decide, and how the agents come to them. It holds the UX
+The Agent Herder open spec describes what an app for keeping track of your goals and running AI coding
+agents towards them does for the person running it: what they see, what they decide, and how the agents come to them. It holds the UX
 and the method. It holds no source code and says nothing about how to build it. Anyone may build an
 app that follows it, adopt part of it in an app they already have, or propose a change to it.
 
-## What the app shows is the herd's picture
+## What the app shows is the agents' picture
 
 The goals, the roadmap and the status an app following these specs shows are not the herder's plan as
-the herder holds it. They are what the herd understood: the context its sessions have, written by them
-and mirrored back. A large part of herding is keeping that picture true: saying *no, you misunderstood
-this, the goals this week are these*, and telling the herd when things change, until the picture
+the herder holds it. They are what the agents understood: the context its sessions have, written by them
+and mirrored back. A large part of the herder's work is keeping that picture true: saying *no, you misunderstood
+this, the goals this week are these*, and telling the agents when things change, until the picture
 matches what is real and the sessions can do their work accurately. So a goal's page and the roadmap
 say whose picture they are, who wrote them and when they were last checked. The herder corrects them
-the way they say everything else: by talking, with the goal or chapter open, and the herd rewrites it
-and says what changed. Nobody confirms goals one by one; the herd asks only when it is unsure (AH-2
+the way they say everything else: by talking, with the goal or chapter open, and the agents rewrite it
+and say what changed. Nobody confirms goals one by one; the agents ask only when it is unsure (AH-2
 rules 63 to 67).
 
 ## The period starts with its demo
 
 A period's goals are drafted as the demo that will end it: a status slide with every goal, and one
 slide per goal saying what will be shown in production. The deck is how the goals' state is shown, so
-the herd's loop runs through the goals and the deck together. All through the period the herd works to fill
+the agents' loop runs through the goals and the deck together. All through the period the agents work to fill
 those slides with real proof, and the empty ones are the gaps. At the end the herder presents the deck
 from the app, and the next period's deck is drafted, carrying what didn't land. The same loop
 prepares any meeting, slides or material the herder asks for: what will be shown is drafted first,
@@ -39,14 +39,14 @@ says what to do first. A suggested menu, not a rule:
 - **Your turn** (AH-2, AH-3): every card waiting on the herder.
 - **Follow-up** (AH-5): what came of everything the herder said.
 - **Why** (AH-16): what each goal, card and session serves.
-- **Activity** (AH-1, AH-11): the herd at work, and what came in.
+- **Activity** (AH-1, AH-11): your agents at work, and what came in.
 - Settings out of the way, and anything still being tried (a Roadmap, say) under its own heading.
 
 The talk control is on every one of them (AH-8).
 
 ## Words
 
-- **Herder:** the person running the herd. Every spec is written from their side.
+- **Herder:** the person keeping track of their goals and running AI coding agents towards them. Every spec is written from their side.
 - **Session:** one AI coding agent at work, with its own copy of the files.
 - **Work stream:** one line of work towards a goal, carried by one session at a time.
 - **Coordinator:** the session that drives the others in one assignment (AH-1, AH-2).
@@ -59,19 +59,19 @@ The talk control is on every one of them (AH-8).
 - **Review page:** what a session writes when a card's note is not enough to decide well: the
   recommendation, the evidence, the alternatives and what each answer leads to, opened from the card
   (AH-4).
-- **Check:** one pass by the coordinator over the herd and its goals, run on a clock (AH-10).
+- **Check:** one pass by the coordinator over the sessions and their goals, run on a clock (AH-10).
 - **Commitment:** a goal the herder promised others, as part of a plan their team agreed (AH-2).
-- **Source:** a place outside the herd where work for the herder arrives, such as meetings or the team
+- **Source:** a place outside the sessions where work for the herder arrives, such as meetings or the team
   chat (AH-11).
-- **Host:** the machine the herd runs on, the herder's own desktop or one in the cloud. The herder's
-  phone and other screens reach the herd through it.
+- **Host:** the machine the sessions run on, the herder's own desktop or one in the cloud. The herder's
+  phone and other screens reach the sessions through it.
 - **Session host:** where on the host a session runs: in the app itself, or a tab or session host the
   herder already uses (AH-12).
 - **Account:** the account with the AI provider a session runs under (AH-12).
 - **Your turn:** the one place the herder answers: everything that waits on them, by assignment and
   goal (AH-2).
-- **Talk control:** the one control on every screen for speaking to the herd (AH-8).
-- **Something's off:** the link on every card that sends it back to the herd with the herder's reasons
+- **Talk control:** the one control on every screen for speaking to the agents (AH-8).
+- **Something's off:** the link on every card that sends it back to the agents with the herder's reasons
   (AH-14).
 - **Maker:** whoever builds and ships the app the herder uses. *Tell us* on every screen reaches them
   with a problem report (AH-14).
@@ -81,12 +81,12 @@ The talk control is on every one of them (AH-8).
   be shown and its proof (AH-15).
 - **Hat:** a role the herder plays within one assignment, with its own goals and sources, sharing the
   assignment's coordinator, period and levels (AH-2).
-- **Follow-up:** everything the herder said to the herd, with each step taken on it and whether it is
+- **Follow-up:** everything the herder said to the agents, with each step taken on it and whether it is
   done (AH-5).
 - **Why:** the view of what every goal, card and session serves, up to the levels the team's own
   documents name (AH-16).
-- **Activity:** every session at a glance, and the herd's work as it happens (AH-1).
-- **Picture:** what the app shows of the goals, the roadmap and their state: the herd's understanding,
+- **Activity:** every session at a glance, and the agents' work as it happens (AH-1).
+- **Picture:** what the app shows of the goals, the roadmap and their state: the agents' understanding,
   which the herder corrects by talking with it open (AH-2).
 
 The words MUST, MUST NOT, SHOULD and MAY are used as in RFC 2119: a MUST is what adopting a spec
@@ -97,7 +97,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | Id | Spec | Status |
 |---|---|---|
 | AH-0 | [What this is](AH-0-what-this-is.md) | draft |
-| AH-1 | [The herd](AH-1-the-herd.md) | draft |
+| AH-1 | [Your agents](AH-1-your-agents.md) | draft |
 | AH-2 | [Goals](AH-2-goals.md) | draft |
 | AH-3 | [The decision card](AH-3-the-decision-card.md) | draft |
 | AH-4 | [The review page](AH-4-the-review-page.md) | draft |
@@ -108,7 +108,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-9 | [Nightly runs](AH-9-nightly-runs.md) | draft |
 | AH-10 | [The check](AH-10-the-check.md) | draft |
 | AH-11 | [What comes in](AH-11-what-comes-in.md) | draft |
-| AH-12 | [Where the herd runs](AH-12-where-the-herd-runs.md) | draft |
+| AH-12 | [Where your agents run](AH-12-where-your-agents-run.md) | draft |
 | AH-13 | [The relay](AH-13-the-relay.md) | draft |
 | AH-14 | [Something's off, and Tell us](AH-14-something-off-and-tell-us.md) | draft |
 | AH-15 | [The demo, and every deliverable](AH-15-the-demo.md) | draft |
@@ -150,11 +150,14 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   should specs be split smaller?
 - Is a self-check per spec worth having (a list a builder can test their app against), and should apps
   that adopt the spec be listed somewhere?
-- Can several herders share one herd, and what changes when they do (whose card is it, who may set
+- Can several herders share one set of agents, and what changes when they do (whose card is it, who may set
   goals)?
 
 ## Changes
 
+- v0.21: "the herd" is gone from the spec's wording: the sessions, the agents or the coordinator
+  are named instead, *picture* is the agents' picture, AH-1 is *Your agents* and AH-12 *Where your agents
+  run* (Fred, 17 Dec 2026). No rule changes.
 - v0.20: AH-17 Quota in the table.
 - v0.18: the screens, and the words *hat*, *Follow-up*, *Why* and *Activity*; AH-16 in the table.
 - v0.16: the period starts with its demo, and the same loop prepares any deliverable; the words

@@ -4,8 +4,8 @@
 
 **Why.** Work stalls when the herder is not there to look. A session finishes a step and stops to
 report, a question waits in a session nobody is reading, a colleague's reply sits unseen overnight.
-The coordinator keeps the herd moving by checking on a clock, and what one check does decides whether
-the herd keeps moving or only looks busy.
+The coordinator keeps the agents moving by checking on a clock, and what one check does decides whether
+the agents keep moving or only look busy.
 
 ## What a check is
 
@@ -124,7 +124,7 @@ asking the herder, and never interrupts a working stream or decides what only th
 
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
-- When the herd is large, should one check cover every stream, or should streams be split between two
+- When there are many sessions, should one check cover every stream, or should streams be split between two
   coordinators that watch each other's liveness rather than each other's work? With one coordinator
   per assignment (rule 17), should they also watch each other's liveness?
 - How does a check tell a stream that stopped to report (and only needs "carry on") from one that

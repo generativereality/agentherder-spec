@@ -133,7 +133,7 @@ is one person across all of them.
 30. The app MUST let the herder narrow its views to one assignment, and show all of them together
     (*All*). A switch at the top SHOULD show each assignment's light, its period length and how many
     cards wait on the herder for it.
-31. What the herder says to the herd MUST go to the coordinator of the one assignment in view, and to
+31. What the herder says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
     15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
 
@@ -269,7 +269,7 @@ question is the only loud thing on it.
     One sans for all of it, the title the only larger text, no boxed or bold words but the title, and
     the herder's colour only on **you**. This week MAY also be shown as the demo deck's status slide
     (AH-15 rules 16 and 17). A tap on the row opens the goal's page (rule
-    67). The lines the herd writes under a goal (the fact, the next step, a watch's line, the proof)
+    67). The lines the agents write under a goal (the fact, the next step, a watch's line, the proof)
     are Markdown, shown formatted like a card's note (AH-3). A banner MUST say how many next steps
     nobody takes (rule 17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
     in its block MUST be kept with the goal, where it lives (rule 1), and kept when the goal is
@@ -286,7 +286,7 @@ question is the only loud thing on it.
 
 57. Each goal SHOULD hold its proof: where it shows in production, and a screenshot or a link. A goal
     has *landed* when it is demoable and has a proof. The demo (rule 21) plays the goals that landed,
-    then lists the rest as carried or with no proof yet. The proof is the herd's evidence, and it fills
+    then lists the rest as carried or with no proof yet. The proof is the agents' evidence, and it fills
     the goal's slide in the period's demo deck (AH-15 rule 8). The app shows each proof on its slide
     and presents the deck; it sends nothing to anyone. When the work needs showing to another audience
     (a client, the whole company, a recording), that is a deliverable of its own, prepared the same way
@@ -298,7 +298,7 @@ question is the only loud thing on it.
 
 A herder who works in a team does not plan alone: the team already plans somewhere, in files of its own
 (a weekly plan with each person's goals, a roadmap, objectives, sprint notes), in a synced folder or a
-repository. The herd reads that place; it never writes there. What the herd understood from it is its
+repository. The agents read that place; they never write there. What the agents understood from it is their
 picture (rule 63), kept in the herder's own place (rule 1), and each part of it says the line it was
 read from. No invite is needed, and the first on a team does the same as everyone after.
 
@@ -309,18 +309,18 @@ read from. No invite is needed, and the first on a team does the same as everyon
 59. The team's place MUST be read only. The app and every session MUST NOT create, change, move or
     link anything there, and MUST NOT require a folder or a file of the app's own in it. A copied
     repository is brought up to date by the app regularly, only where that needs no merge; the app MUST
-    NOT commit, push or merge there. The herd's goals, assignments, chapters, proof and the herder's
+    NOT commit, push or merge there. The agents' goals, assignments, chapters, proof and the herder's
     own records stay in the herder's own place (rule 1).
 60. The app MUST find which files the team plans in by what is in them (weeks or sprints, goals,
     objectives, a roadmap, next steps), not by fixed names, and ask the herder once, as one ordinary
     card (AH-3), naming those files: *Your team plans in these files: … Read your week's goals from
     here?* The answer is kept as where the team plans; any other answer goes to the personal session,
     which keeps the files the herder named. Every check MUST read those files again, so what a
-    teammate changes there reaches the herd by the next check.
+    teammate changes there reaches the agents by the next check.
 61. Every goal, chapter or assignment taken from the team's files MUST say the line it was read from
     (the file, and whose or which section: *read from plan.md, Mia, week 50*), kept with it, and
-    the herd's picture line SHOULD show it (rule 63).
-62. When the herder corrects something read from the team's files (rule 64), the herd MUST put its
+    the agents' picture line SHOULD show it (rule 63).
+62. When the herder corrects something read from the team's files (rule 64), the agents MUST put their
     own picture right and SHOULD offer the matching change to the team's file as one card: the file,
     and the change in the file's own format, for the herder to commit with their own tools. The app
     MUST NOT write it. Assignments read from a team's place run in the app until the herder picks a
@@ -328,16 +328,16 @@ read from. No invite is needed, and the first on a team does the same as everyon
 
 ### Correcting the picture
 
-The goals, the Roadmap and every state on them are written by the herd: they are what its sessions
+The goals, the Roadmap and every state on them are written by the agents: they are what the sessions
 understood, not what the herder holds in their head (AH-0). The herder's main way to steer is to say
 where that picture is wrong. They say it by talking, with the goal or chapter open, the way they say
 everything else (AH-8 rule 12); no goal carries buttons of its own for it.
 ([goal's page](../mockups/goal-page-phone.svg), [correcting by talking](../mockups/goal-page-talking-phone.svg))
 
 63. A goal's page (rule 67), and each chapter on the Roadmap, MUST show one quiet line: that it is the
-    herd's picture, who wrote it, and when it was last checked (*The herd's picture · written by the
+    agents' picture, who wrote it, and when it was last checked (*The agents' picture · written by the
     coordinator · checked 10:48 today*), or that it has not been checked yet. The app MUST NOT present
-    the herd's picture as the herder's own words, and MUST NOT ask the herder to confirm goals or
+    the agents' picture as the herder's own words, and MUST NOT ask the herder to confirm goals or
     chapters one by one: no *Looks right* or *That's not right* under a goal or a chapter.
 64. With a goal's page or a chapter open, the talk control MUST say it is about that goal or chapter
     (*Hold or tap to talk about Sign-up mails reach new users*), and what the herder says goes to the
@@ -348,7 +348,7 @@ everything else (AH-8 rule 12); no goal carries buttons of its own for it.
     what changed, on the goal. When it cannot tell what the herder means, it asks one card. A
     correction is the herder changing their own goal (rule 3), so it needs no further card to be agreed,
     and nothing asks the herder to check the rewrite: if it is still wrong, they talk again.
-65. The herd asks about a goal only when it is unsure the goal still holds, for example when the
+65. The agents ask about a goal only when they are unsure the goal still holds, for example when the
     team's plan and the goals disagree, or a goal has lost its reason. It asks one ordinary card in Your
     turn, under that goal (*Is "Reports page loads in 2 s" still this week's goal?*), with what it saw.
     It MUST NOT raise a card asking whether all the goals are right, nor ask about a goal it has no
@@ -393,8 +393,8 @@ job or client (rules 26 to 31); hats share one.
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
 against them in production, and opens on them: each goal with its measured state, its next step and who
-takes it, each opening its own page, shown as the herd's picture that the herder corrects by talking
-with the goal open, and asked about only when the herd is unsure.
+takes it, each opening its own page, shown as the agents' picture that the herder corrects by talking
+with the goal open, and asked about only when the agents are unsure.
 
 ## Open questions
 
@@ -411,7 +411,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 - What would an invite to a team carry that pointing at the team's folder or repository does not
   (rules 58 to 62)? Should teammates share anything beyond the team's own files (who took which
   stream), and where, without writing into the team's place?
-- When the herd is unsure about several goals at once (rule 65), should it still ask one card per goal,
+- When the agents are unsure about several goals at once (rule 65), should they still ask one card per goal,
   or one card for the period?
 
 ## Changes

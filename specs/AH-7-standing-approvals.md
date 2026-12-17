@@ -39,7 +39,7 @@ narrow standing approval for it, and shows the herder every such approval and wh
 
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
-- How far should one approval reach: one session, one stream, every session in the herd?
+- How far should one approval reach: one session, one stream, every session the herder runs?
 - What may a session do in a service the herder is signed in to, and how does the herder see what it did
   there?
 

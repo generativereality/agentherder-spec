@@ -4,7 +4,7 @@
 
 **Why.** The herder is the first to see when something is wrong, and there are two kinds of wrong. A
 card can be off: the session misunderstood, the draft sounds like a machine wrote it, the question is
-the wrong one. That goes back to the herd, which must hear why, act on it and not need telling twice.
+the wrong one. That goes back to the agents, who must hear why, act on it and not need telling twice.
 Or the app itself is broken, and that goes to the people who make it. A herder who cannot say either
 in a few seconds, from wherever they are, stops saying it, and the same mistakes come back. So every
 card has one door back, *Something's off?*, and every screen has one line to the makers, *Tell us*.
@@ -45,7 +45,7 @@ Both take the herder's words the way every answer does: typed, spoken or with fi
    - **Not relevant to me**: the card is dropped and the reason remembered.
    - **Something's broken in the app**: the card goes back, and the report goes to the makers.
 4. An app MAY offer more reasons. Each MUST say what will happen, and each MUST come with its own
-   instruction to the herd (rule 9). Where a card cannot be set aside (AH-2 rule 36, the first run),
+   instruction to the agents (rule 9). Where a card cannot be set aside (AH-2 rule 36, the first run),
    *Not relevant to me* MAY be left out.
 5. The herder's own words in *What's off?* MUST be optional, and MUST be the answer box (AH-3 rules 19
    to 26): typed, spoken, or with files and pictures, a recording kept until it is sent and turned into
@@ -61,7 +61,7 @@ Both take the herder's words the way every answer does: typed, spoken or with fi
    reason picked, and whether it went to the makers. If it did not reach them, the receipt MUST say so
    and why. The send-back itself MUST NOT wait on the report, or fail because the report failed.
 
-### What the herd gets back
+### What the agents get back
 
 9. A send-back goes the way every answer goes (AH-5 rule 1): to the coordinator of the card's
    assignment, or, for a card of no assignment, to the session that asked. What goes MUST carry:
@@ -80,10 +80,10 @@ Both take the herder's words the way every answer does: typed, spoken or with fi
 12. For *Something's broken in the app*, the stream MUST NOT try to fix the app, and MUST NOT repeat
     the step that failed the same way. If the card only existed because of the failure, it drops it;
     otherwise it asks again on a new card once the step can work, or finds another way.
-13. What was off and what the stream will do differently SHOULD be written where the herd reads it
+13. What was off and what the stream will do differently SHOULD be written where the agents read it
     before similar work (AH-5 rule 7), in the herder's words, so the same send-back is never needed
     twice.
-14. A send-back from a phone or another screen MUST reach the host and the herd exactly as one sent at
+14. A send-back from a phone or another screen MUST reach the host and the agents exactly as one sent at
     the desk (AH-8 rule 5), through the platform's cloud or a relay (AH-13). A spoken one travels as its
     recording, and the host writes its words before the coordinator gets them (AH-3 rule 25).
 
@@ -116,7 +116,7 @@ Both take the herder's words the way every answer does: typed, spoken or with fi
     failure that matters.
 21. A report SHOULD carry, so the makers can find the fault without asking: the app's name, version and
     build; the device and its system; a recent slice of the app's log and of the host's; the app's
-    settings with every secret taken out; counts, not contents, of what the herd holds; and an
+    settings with every secret taken out; counts, not contents, of what the agents hold; and an
     anonymous id for the install.
 22. Details that say something about the herder's work (assignment names, what the sessions are doing,
     the coordinator's last check) MUST go only when the herder ticks *Include these details*, which is
@@ -195,7 +195,7 @@ reads what came in.
 
 ## Adopting AH-14
 
-means every card has a way back that tells the herd why and what to do, every screen has a way to the
+means every card has a way back that tells the agents why and what to do, every screen has a way to the
 makers, and every report reaches a person who reads it.
 
 ## Open questions
@@ -205,7 +205,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 - Should the reasons be one list for every app that follows the spec, so a herder moving between apps
   reads the same reasons, or is the list in rule 3 a floor each app builds on?
 - Should the herder see how often each reason came up, per assignment or per session, as a sign of
-  where the herd keeps going wrong?
+  where the agents keep going wrong?
 - When a herder's company runs its own tracker, should *Tell us* be able to file there instead of, or
   as well as, with the makers (AH-11 rule 11)?
 - A problem may lie with the coding agent a session runs, not the app. Should a report be able to go
