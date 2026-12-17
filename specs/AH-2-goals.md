@@ -274,7 +274,7 @@ question is the only loud thing on it.
     nobody takes (rule 17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
     in its block MUST be kept with the goal, where it lives (rule 1), and kept when the goal is
     rewritten (rule 64), so Your turn and This week show it in the same place.
-55. The chapters (rule 37) SHOULD show as a *Roadmap*: one lane per assignment, months across the top,
+55. The chapters (rule 37) MAY show as a *Roadmap*, under *Experimental* until it is useful (AH-19 rule 1): one lane per assignment, months across the top,
     today as a line, the current chapter as a solid bar and a drafted next chapter as a dashed one. A
     chapter whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
     goes to the assignment's coordinator. ([mock-up](../mockups/roadmap-desktop.svg))
@@ -416,6 +416,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.23: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.18: hats within one assignment (rules 68 to 72); demoable means this period's scope in production,
   and only demoable is green (9, 10); an overdue check is shown, with who was to run it (11); a session on
   every goal (24); This week is the deck (54, AH-15); the view by person is optional, across hats (44).

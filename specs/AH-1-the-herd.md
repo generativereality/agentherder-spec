@@ -51,7 +51,7 @@ round. A herder looks at the whole herd and decides; the moving along is done by
 
 ### Activity
 
-13. The app SHOULD offer *Activity*, every session at a glance, as rule 1 asks: one box per session,
+13. The app MUST offer *Activity* (AH-19 rule 11), every session at a glance, as rule 1 asks: one box per session,
     the most recently active first, each with what it last said, when it last did something and how
     many steps it took in the last hour (which tells a busy session from one that only talks), how much
     of its context it has used,
@@ -84,6 +84,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.23: every app has *Activity* (rule 13, AH-19).
 - v0.20: Activity shows each session's folder, plan and goals, told against queued, the sources read
   (rules 13, 17); context used is measured against the session's own model and marked when stale
   (rule 16).

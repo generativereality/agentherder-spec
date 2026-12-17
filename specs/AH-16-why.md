@@ -50,7 +50,7 @@ stop.
 
 ### The view
 
-9. The app SHOULD offer a *Why* view: one tree from the top level down through the period's goals to
+9. The app MUST offer a *Why* view (AH-19 rule 10): one tree from the top level down through the period's goals to
    their open cards and the sessions working on them. Selecting any card shows its whole chain up to the
    top.
 10. Every running session MUST show in Why. A session no goal names shows as unlinked, under its own
@@ -87,5 +87,6 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.23: every app has the *Why* view (rule 9, AH-19).
 - v0.18: first draft: where the levels come from (rules 1 to 5), the links (6 to 8), the view (9 to 13),
   several assignments and hats (14 and 15).

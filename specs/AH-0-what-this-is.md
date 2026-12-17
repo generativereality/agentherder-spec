@@ -33,14 +33,17 @@ filled with proof up to the deadline, then presented or sent once the herder say
 
 An app that adopts these specs is a handful of screens around one loop: the period's goals, shown as the
 deck that will be demoed (AH-15), what waits on the herder, and what came of what they said. Their order
-says what to do first. A suggested menu, not a rule:
+says what to do first, and AH-19 sets it:
 
-- **This week** (AH-2, AH-15), first: the status slide, then a slide per goal.
-- **Your turn** (AH-2, AH-3): every card waiting on the herder.
-- **Follow-up** (AH-5): what came of everything the herder said.
-- **Why** (AH-16): what each goal, card and session serves.
-- **Activity** (AH-1, AH-11): the herd at work, and what came in.
-- Settings out of the way, and anything still being tried (a Roadmap, say) under its own heading.
+- **Your week:** *This week* (AH-2, AH-15), the main screen: the week's overview, then a slide per
+  goal; *Today*, today's meetings and what is due; *Your turn* (AH-2, AH-3), every card waiting on the
+  herder; *Follow-up* (AH-5), what came of everything the herder said.
+- **Why we do it:** *Why* (AH-16), what each goal, card and session serves.
+- **Behind the scenes:** *Activity* (AH-1, AH-11), the herd at work, and what came in.
+- Settings at the bottom, and anything still being tried (a Roadmap, say) under *Experimental*.
+
+A herder who wears several hats picks one at the top of the menu, and a meeting followed live shows
+there too.
 
 The talk control is on every one of them (AH-8).
 
@@ -114,6 +117,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-15 | [The demo, and every deliverable](AH-15-the-demo.md) | draft |
 | AH-16 | [Why](AH-16-why.md) | draft |
 | AH-17 | [Quota](AH-17-quota.md) | draft |
+| AH-19 | [The screens](AH-19-the-screens.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
 a screen and where, not how it should look.
@@ -155,6 +159,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.23: the screens are the intended design, set by AH-19, no longer a suggested menu; AH-19 in the
+  table.
 - v0.20: AH-17 Quota in the table.
 - v0.18: the screens, and the words *hat*, *Follow-up*, *Why* and *Activity*; AH-16 in the table.
 - v0.16: the period starts with its demo, and the same loop prepares any deliverable; the words
