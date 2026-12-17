@@ -53,7 +53,8 @@ The talk control is on every one of them (AH-8).
 - **Session:** one AI coding agent at work, with its own copy of the files.
 - **Work stream:** one line of work towards a goal, carried by one session at a time.
 - **Coordinator:** the session that drives the others in one assignment (AH-1, AH-2).
-- **Assignment:** a job or a client the herder works for, with its own goals and coordinator (AH-2).
+- **Assignment:** a party that expects things of the herder: a job, a client, a company of their own,
+  or their own life and family, with its own goals and coordinator (AH-2).
 - **Personal session:** the one session above every assignment, which holds the herder's personal
   context and splits what they say across assignments (AH-2).
 - **Chapter:** several periods of one assignment, with ending lines in pencil until they are true
@@ -163,6 +164,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.27: an assignment can be the herder's own life and family (AH-2 rule 84).
 - v0.25: the screens are the intended design, set by AH-19, no longer a suggested menu; AH-19 in the
   table.
 - v0.23: adds AH-18 *Rulings* and the word *ruling*; an app's instructions to its sessions name
