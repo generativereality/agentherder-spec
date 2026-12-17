@@ -398,8 +398,8 @@ for a while. They are goals in the same model as the period's, with one more lin
 come back.
 
 73. Every goal MUST have a **rhythm**: `week` (the period's own goal; the default, so a period file
-    from before rhythms reads unchanged), `month`, `quarter`, `year`, `always`, or `until <date>` (kept
-    until that day, then over).
+    from before rhythms reads unchanged), `month`, `quarter`, `year`, `always`, `as it comes` (kept like
+    `always`, for what comes up when it comes up), or `until <date>` (kept until that day, then over).
 74. A goal that comes back (`week`, `month`, `quarter`, `year`) MUST say when each **round** is due
     inside its week, month, quarter or year (`due`: *Fri*, *10th*, *last*, *March*, *15 April*,
     *Q-end*); one that says nothing is due on the last day. It MAY say what each round is called
@@ -413,7 +413,7 @@ come back.
     due date, and MUST write it exactly once: it records the last round written beside the goal, and a
     period that already holds the round gets it no second time. From then on the coordinator checks it
     like any goal of the period (rules 4, 5, 10). Rounds are the app's to write, never a session's.
-77. An `always` goal, and an `until` goal before its day, MUST be measured at every full check in place,
+77. An `always` or `as it comes` goal, and an `until` goal before its day, MUST be measured at every full check in place,
     like a standing goal (rules 40, 41). An `until` goal past its day MUST NOT be shown or checked.
 78. A goal MAY name an **app** (`app`): another app on the same computer whose work it covers, such as a
     bookkeeping app for the books. That app's cards that name no goal MUST count under the goal, in This
@@ -421,7 +421,7 @@ come back.
 79. A goal MAY say where it came from (`from`): `ticked` on a list of what the herder wants help with,
     `said` by the herder, or `carried` from a period before (rule 42).
 80. The goals view SHOULD group goals by rhythm where it lists more than the period's own: *This week*,
-    *Every month*, *Every quarter*, *Every year*, *All the time*, *Until <date>*. A round written into
+    *Every month*, *Every quarter*, *Every year*, *All the time*, *As it comes*, *Until <date>*. A round written into
     the period carries its rhythm, so a period's row MAY say it comes back (*Every month*).
 
 The file, as the reference app writes it (`Notes/goals/standing.md`):
