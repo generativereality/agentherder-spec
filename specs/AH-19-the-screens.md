@@ -30,7 +30,8 @@ way every day, where they worked.
    to that hat's goals (AH-2 rule 69), and *This week* shows that hat's own deck (AH-15 rule 16). With
    one hat, no picker shows.
 4. A private hat (AH-2 rule 72) MUST be marked *(private)* in the picker, and its goals and deck appear
-   only on the herder's own screen.
+   only on the herder's own screen. Its deck reaches anyone else only by being pushed to the hat's own
+   private place (AH-2 rule 71), and only after the herder says yes on a card (AH-3), each time.
 
 ### Live
 
