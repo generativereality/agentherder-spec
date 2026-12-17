@@ -86,6 +86,8 @@ The talk control is on every one of them (AH-8).
 - **Why:** the view of what every goal, card and session serves, up to the levels the team's own
   documents name (AH-16).
 - **Activity:** every session at a glance, and the agents' work as it happens (AH-1).
+- **Ruling:** something the herder said about how the agents work from now on, kept in their own
+  words where every session reads it (AH-18).
 - **Picture:** what the app shows of the goals, the roadmap and their state: the agents' understanding,
   which the herder corrects by talking with it open (AH-2).
 
@@ -114,6 +116,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-15 | [The demo, and every deliverable](AH-15-the-demo.md) | draft |
 | AH-16 | [Why](AH-16-why.md) | draft |
 | AH-17 | [Quota](AH-17-quota.md) | draft |
+| AH-18 | [Rulings](AH-18-rulings.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
 a screen and where, not how it should look.
@@ -128,7 +131,8 @@ list of changes at the end. A spec's id never changes and is never reused.
 
 You adopt a spec by saying which specs your app follows, at which version, for example *"follows AH-3
 and AH-5 of the Agent Herder open spec v0.1"*. That is a promise to keep every MUST in those specs.
-How you store, sync, notify or draw anything is yours. You may adopt one spec or all of them.
+How you store, sync, notify or draw anything is yours. Instructions your app gives its sessions
+SHOULD name the version they follow (AH-18 rule 12). You may adopt one spec or all of them.
 
 ## Contributing
 
@@ -155,6 +159,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.23: adds AH-18 *Rulings* and the word *ruling*; an app's instructions to its sessions name
+  the version they follow.
 - v0.21: AH-2 one goals model: rhythms (week, month, quarter, year, always, until a date), rounds of a goal
   that comes back written into the period once, `app` and `from` (rules 73 to 80; Fred, 17 Dec 2026).
 - v0.21: "the herd" is gone from the spec's wording: the sessions, the agents or the coordinator

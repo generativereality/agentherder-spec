@@ -460,6 +460,15 @@ and the round it writes into the week's file in the week of 10 January:
 - from: standing
 ```
 
+### Moving without being asked
+
+81. When no stream is working a goal's next step, the coordinator MUST brief one to take it at that
+    check, without waiting for the herder to name it. Only when the next step cannot be worked out from
+    the goal, its why (AH-16) and the herder's rulings (AH-18) does it ask the herder, on a card asking
+    what the next step is.
+82. A stream on a goal SHOULD run its own loop on a clock: take the goal's next step, record it (AH-5
+    rule 8), and put a card to the herder when it is blocked or its next step is unclear.
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
@@ -487,6 +496,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
+  can't be worked out (rule 81); each stream runs its own loop (82).
 - v0.21: one goals model (rules 73 to 80): every goal has a rhythm (week, month, quarter, year,
   always, until a date); a goal that comes back says when each round is due, and the app writes each
   round into the period's goals once, which the coordinator then checks like any goal; a goal may name
