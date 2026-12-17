@@ -88,7 +88,7 @@ A card is one question from one session to the herder. It has:
     runs agents too. It MUST ask at most once a month, only about a month that has ended and in which
     the period's goals were checked, never before the herder has used the app for 30 days, never while
     the first run's card is open, and never for the same month twice. The card MUST say first that it
-    comes from the app's makers and is not about the herder's goals: among the herd's own cards, a
+    comes from the app's makers and is not about the herder's goals: among the sessions' own cards, a
     favour that reads like one of them is taken for a question about the work. The favour card serves
     no goal, blocks nothing, and sits after every card of the work. The app MUST keep
     what it asked, so the same favour is not asked again, and MUST let the herder switch the asking off;
@@ -98,7 +98,7 @@ A card is one question from one session to the herder. It has:
 
 16. *Something's off* (rule 3) MUST be on every card, and send the card back with the herder's reasons
     and words, the way every answer goes (AH-5 rule 1). The herder MAY send the same words to the app's makers
-    at the same time. What a tap opens, the reasons, and what the herd gets back are in
+    at the same time. What a tap opens, the reasons, and what the agents get back are in
     [AH-14](AH-14-something-off-and-tell-us.md) rules 1 to 16.
 17. The herder MUST be able to tell the app's makers about a problem with the app itself from every
     screen they use, the phone included (*Tell us*), typed or spoken. A spoken report goes as its
@@ -161,11 +161,11 @@ job, after the answer has gone.
     A recording kept in a box but not yet sent SHOULD survive the box closing and the app quitting, until
     it is sent or discarded.
 
-### Steps the herd takes
+### Steps the agents take
 
-27. A card MUST NOT ask the herder to carry out a step the herd can take itself, such as pressing a
-    button, merging, marking something ready or sending. It asks whether the herd may take it (AH-7
-    rule 7), and the herd takes it on a yes. Signing in and paying stay the herder's (AH-7 rule 7).
+27. A card MUST NOT ask the herder to carry out a step the agents can take themselves, such as pressing a
+    button, merging, marking something ready or sending. It asks whether the agents may take it (AH-7
+    rule 7), and they take it on a yes. Signing in and paying stay the herder's (AH-7 rule 7).
 
 ### Taking a card back
 

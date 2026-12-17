@@ -2,7 +2,7 @@
 
 **Status:** draft · **Since:** v0.1
 
-**Why.** The point of a herd is that it keeps moving while the herder is not watching. That only works
+**Why.** The point of running agents is that they keep moving while the herder is not watching. That only works
 if the herder can review and steer from wherever they are, which is usually a phone, in short moments.
 
 ## Rules
@@ -16,17 +16,17 @@ if the herder can review and steer from wherever they are, which is usually a ph
    and MUST be able to give a new instruction by voice (rules 7 to 9).
 3. Notifications MUST be for cards only: something that needs a decision. Progress, finished work and
    routine reports MUST NOT notify; they are there when the herder looks.
-4. The herd keeps running on the host (AH-0) while the herder is away. When the host cannot be
+4. The agents keep running on the host (AH-0) while the herder is away. When the host cannot be
    reached, the app MUST say so plainly, and MUST NOT show stale states as current. When the phone and
    the host are on different networks or accounts, a relay carries what passes between them
    ([AH-13](AH-13-the-relay.md)).
 5. An answer given away from the desk MUST be acted on exactly as an answer given at the desk (AH-5).
-6. The app MUST let the herder see the goals view (AH-2) and the whole herd (AH-1) from the phone,
+6. The app MUST let the herder see the goals view (AH-2) and every session (AH-1) from the phone,
    not only the open cards (rule 18).
 
 ## Voice
 
-7. Whatever the herder says to the herd, an answer to a card or a new instruction, is recorded on the
+7. Whatever the herder says to the agents, an answer to a card or a new instruction, is recorded on the
    device they speak into (a phone of any kind, a tablet, a watch) and the recording is sent to the
    host. The host turns it into text. The app MUST NOT rely on the device's own speech recognition:
    today, on phones, it is not accurate enough to act on. This rule is about today's phones, and a
@@ -40,9 +40,9 @@ if the herder can review and steer from wherever they are, which is usually a ph
    turned into text. Nothing is acted on until it has been. A recording MUST NOT be lost because the
    device or the host went offline on the way.
 
-## One herd, many screens
+## One set of agents, many screens
 
-10. The host holds the herd's state. Every screen the herder uses (a phone, a second phone, a tablet,
+10. The host holds the agents' state. Every screen the herder uses (a phone, a second phone, a tablet,
     the desktop) MUST show the same open cards, and a card answered on one MUST show as answered on all,
     so the same decision is never made twice.
 11. The herder MUST be able to send the coordinator a new instruction from the phone, spoken (and typed
@@ -50,7 +50,7 @@ if the herder can review and steer from wherever they are, which is usually a ph
 
 ## Talking from any screen
 
-The herder looks at the herd and says what they think about what they see. The talk line is how: one
+The herder looks at their agents and says what they think about what they see. The talk line is how: one
 control on every screen, always there, that sends what they say with what they were looking at.
 ([mock-up](../mockups/talk-box.svg))
 
@@ -98,7 +98,7 @@ control on every screen, always there, that sends what they say with what they w
 
 20. On a phone or tablet the app MUST ask for the device's own biometrics (or its passcode) every time
     it opens, and again whenever it comes back after leaving the screen. Someone holding an unlocked
-    device MUST NOT be able to read a card, answer one, or speak to the herd.
+    device MUST NOT be able to read a card, answer one, or speak to the agents.
 21. The app MUST show none of its content in the device's app switcher or recent-apps view.
 
 ## Adopting AH-8
@@ -111,7 +111,7 @@ needed.
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - When the host is the herder's own laptop and it sleeps, what should the phone show, and should the
-  herd move to a machine in the cloud on its own?
+  agents move to a machine in the cloud on its own?
 - Which devices' own speech recognition, if any, is good enough to rely on (rule 7), and how would an
   app know?
 - Should the herder be able to answer while both the phone and the host are offline, and how is that
@@ -119,7 +119,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.21: the host writes down speech in any language the herder speaks, mixed languages
+- v0.23: the host writes down speech in any language the herder speaks, mixed languages
   included, without translating it or dropping a part (rule 7).
 - v0.19: the phone is the same app (rule 18): every view, control and way of answering the desktop has;
   voice answers, new instructions, the goals view and the whole herd are MUSTs there too (rules 2, 6, 11).

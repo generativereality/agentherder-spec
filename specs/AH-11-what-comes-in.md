@@ -2,14 +2,14 @@
 
 **Status:** draft · **Since:** v0.5
 
-**Why.** Much of what moves a herder's goals does not start in the herd: a decision in a meeting, a
+**Why.** Much of what moves a herder's goals does not start with the agents: a decision in a meeting, a
 colleague's question in the team chat, a reply on a ticket, a bug someone reported. If the coordinator
 reads only the streams, the herder learns of these late or never, and a goal waits on an answer that
 arrived days ago.
 
 ## Sources
 
-A **source** is a place outside the herd where work for the herder arrives: meeting transcripts, the
+A **source** is a place outside the sessions where work for the herder arrives: meeting transcripts, the
 team chat, the issue tracker, other teams' tickets, a feedback form, an error log. The herder names
 the sources the coordinator reads.
 
