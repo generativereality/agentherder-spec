@@ -278,7 +278,8 @@ question is the only loud thing on it.
 55. The chapters (rule 37) SHOULD show as a *Roadmap*: one lane per assignment, months across the top,
     today as a line, the current chapter as a solid bar and a drafted next chapter as a dashed one. A
     chapter whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
-    goes to the assignment's coordinator. ([mock-up](../mockups/roadmap-desktop.svg))
+    goes to the assignment's coordinator. Goals that come back mark their rounds on it (rule 81).
+    ([mock-up](../mockups/roadmap-desktop.svg))
 56. File names, paths and citations the sessions write for each other MUST NOT show on a screen meant
     for the herder. They are for the agents. A card is named by its number, which opens it, never by
     its file name.
@@ -423,6 +424,11 @@ come back.
 80. The goals view SHOULD group goals by rhythm where it lists more than the period's own: *This week*,
     *Every month*, *Every quarter*, *Every year*, *All the time*, *As it comes*, *Until <date>*. A round written into
     the period carries its rhythm, so a period's row MAY say it comes back (*Every month*).
+81. The Roadmap (rule 55) SHOULD mark, on each assignment's lane, the due day of every upcoming round
+    of that assignment's goals that come back; a `week` goal shows as one repeating mark, not one per
+    week. Each mark is named as its round is named (rule 74), and a tap opens the goal's page (rule 67).
+    Between rounds, a goal that comes back shows nowhere else: no list of its own on This week or Your
+    turn, until its round is written into a period (rule 76) and shows there as an ordinary goal.
 
 The file, as the reference app writes it (`Notes/goals/standing.md`):
 
@@ -487,6 +493,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.22: the Roadmap marks the due day of each upcoming round of a goal that comes back, named as the
+  round is, a weekly goal as one repeating mark; a tap opens the goal's page, and between rounds the
+  goal shows nowhere else (rule 81, pointed to from 55).
 - v0.21: one goals model (rules 73 to 80): every goal has a rhythm (week, month, quarter, year,
   always, until a date); a goal that comes back says when each round is due, and the app writes each
   round into the period's goals once, which the coordinator then checks like any goal; a goal may name
