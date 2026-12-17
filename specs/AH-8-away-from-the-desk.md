@@ -30,7 +30,10 @@ if the herder can review and steer from wherever they are, which is usually a ph
    device they speak into (a phone of any kind, a tablet, a watch) and the recording is sent to the
    host. The host turns it into text. The app MUST NOT rely on the device's own speech recognition:
    today, on phones, it is not accurate enough to act on. This rule is about today's phones, and a
-   later version may relax it.
+   later version may relax it. The host MUST turn speech into text in whatever language the herder
+   speaks, without being told which, and keep each part in the language it was said, also when one
+   recording mixes languages. It MUST NOT translate the words, and MUST NOT drop a part it could not
+   place: what it cannot write down is shown as such, with the recording.
 8. The recording SHOULD reach no service other than the host, unless the herder chooses one for
    turning speech into text.
 9. While the host cannot be reached, the device MUST keep the recording and show it as waiting to be
@@ -78,9 +81,8 @@ control on every screen, always there, that sends what they say with what they w
 
 ## The same on every screen
 
-18. The phone and the desktop MUST show the same views with the same grouping and order: Your turn by
-    assignment and goal (AH-2 rules 46 to 53), This week, Follow-up, Why,
-    Activity, the Roadmap where the app offers one, and the talk control. A wider
+18. The phone and the desktop MUST show the same views with the same grouping and order, the menu of
+    AH-19 rule 1 (Your turn by assignment and goal, AH-2 rules 46 to 53), and the talk control. A wider
     screen MAY show more at once, side by side, but nothing is only on the phone or only on the desktop
     except what a device cannot do. A phone app is not a smaller app: it MUST offer every view, every
     control and every way of answering that the desktop offers: the talk control on every screen, a voice answer on every card, the review
@@ -116,6 +118,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.25: the same views are the menu of AH-19 (rule 18).
+- v0.23: the host writes down speech in any language the herder speaks, mixed languages
+  included, without translating it or dropping a part (rule 7).
 - v0.19: the phone is the same app (rule 18): every view, control and way of answering the desktop has;
   voice answers, new instructions, the goals view and the whole herd are MUSTs there too (rules 2, 6, 11).
 - v0.18: the views every screen shows include Follow-up, Why and Activity (rule 18).

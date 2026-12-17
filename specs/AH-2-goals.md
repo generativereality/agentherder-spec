@@ -275,10 +275,10 @@ question is the only loud thing on it.
     nobody takes (rule 17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
     in its block MUST be kept with the goal, where it lives (rule 1), and kept when the goal is
     rewritten (rule 64), so Your turn and This week show it in the same place.
-55. The chapters (rule 37) SHOULD show as a *Roadmap*: one lane per assignment, months across the top,
+55. The chapters (rule 37) MAY show as a *Roadmap*, under *Experimental* until it is useful (AH-19 rule 1): one lane per assignment, months across the top,
     today as a line, the current chapter as a solid bar and a drafted next chapter as a dashed one. A
     chapter whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
-    goes to the assignment's coordinator. Goals that come back mark their rounds on it (rule 81).
+    goes to the assignment's coordinator. Goals that come back mark their rounds on it (rule 83).
     ([mock-up](../mockups/roadmap-desktop.svg))
 56. File names, paths and citations the sessions write for each other MUST NOT show on a screen meant
     for the herder. They are for the agents. A card is named by its number, which opens it, never by
@@ -424,11 +424,6 @@ come back.
 80. The goals view SHOULD group goals by rhythm where it lists more than the period's own: *This week*,
     *Every month*, *Every quarter*, *Every year*, *All the time*, *As it comes*, *Until <date>*. A round written into
     the period carries its rhythm, so a period's row MAY say it comes back (*Every month*).
-81. The Roadmap (rule 55) SHOULD mark, on each assignment's lane, the due day of every upcoming round
-    of that assignment's goals that come back; a `week` goal shows as one repeating mark, not one per
-    week. Each mark is named as its round is named (rule 74), and a tap opens the goal's page (rule 67).
-    Between rounds, a goal that comes back shows nowhere else: no list of its own on This week or Your
-    turn, until its round is written into a period (rule 76) and shows there as an ordinary goal.
 
 The file, as the reference app writes it (`Notes/goals/standing.md`):
 
@@ -466,6 +461,23 @@ and the round it writes into the week's file in the week of 10 January:
 - from: standing
 ```
 
+### Moving without being asked
+
+81. When no stream is working a goal's next step, the coordinator MUST brief one to take it at that
+    check, without waiting for the herder to name it. Only when the next step cannot be worked out from
+    the goal, its why (AH-16) and the herder's rulings (AH-18) does it ask the herder, on a card asking
+    what the next step is.
+82. A stream on a goal SHOULD run its own loop on a clock: take the goal's next step, record it (AH-5
+    rule 8), and put a card to the herder when it is blocked or its next step is unclear.
+
+### Rounds on the Roadmap
+
+83. Where an app shows the Roadmap (rule 55), it SHOULD mark, on each assignment's lane, the due day of every upcoming round
+    of that assignment's goals that come back; a `week` goal shows as one repeating mark, not one per
+    week. Each mark is named as its round is named (rule 74), and a tap opens the goal's page (rule 67).
+    Between rounds, a goal that comes back shows nowhere else: no list of its own on This week or Your
+    turn, until its round is written into a period (rule 76) and shows there as an ordinary goal.
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
@@ -493,9 +505,12 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.22: the Roadmap marks the due day of each upcoming round of a goal that comes back, named as the
+- v0.26: the Roadmap marks the due day of each upcoming round of a goal that comes back, named as the
   round is, a weekly goal as one repeating mark; a tap opens the goal's page, and between rounds the
-  goal shows nowhere else (rule 81, pointed to from 55).
+  goal shows nowhere else (rule 83, pointed to from 55); the Roadmap itself stays optional (55).
+- v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
+- v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
+  can't be worked out (rule 81); each stream runs its own loop (82).
 - v0.21: one goals model (rules 73 to 80): every goal has a rhythm (week, month, quarter, year,
   always, until a date); a goal that comes back says when each round is due, and the app writes each
   round into the period's goals once, which the coordinator then checks like any goal; a goal may name

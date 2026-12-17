@@ -1,0 +1,36 @@
+{
+  "about": "Agent Herder open spec AH-13, A format that works, The bytes: test vectors. Hex unless the name says otherwise. Envelopes: header || nonce(12) || ChaCha20-Poly1305 ciphertext and tag(16), with aad = pairing id || header. Message header: version 1, kind 2, direction (1 host to screen, 2 screen to host), number u64 big-endian. Hello header: version 1, kind 1, direction 2, screen public key (32). File header: version 1, kind 3, direction, file id (16).",
+  "version": 1,
+  "labels": {
+    "claim_info_utf8": "agent-herder relay v1 claim",
+    "keys_info_utf8": "agent-herder relay v1 keys"
+  },
+  "inputs": {
+    "pairing_id": "000102030405060708090a0b0c0d0e0f",
+    "host_secret": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+    "pairing_secret": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+    "relay": "https://relay.example/",
+    "screen_secret": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+    "hello_nonce": "808182838485868788898a8b",
+    "hello_payload_utf8": "phone",
+    "message_nonce": "909192939495969798999a9b",
+    "message_plaintext_utf8": "a card",
+    "answer_nonce": "a0a1a2a3a4a5a6a7a8a9aaab",
+    "answer_plaintext_utf8": "yes",
+    "file_id": "b0b1b2b3b4b5b6b7b8b9babbbcbdbebf",
+    "file_nonce": "c0c1c2c3c4c5c6c7c8c9cacb",
+    "file_plaintext_utf8": "a recording"
+  },
+  "outputs": {
+    "host_public": "358072d6365880d1aeea329adf9121383851ed21a28e3b75e965d0d2cd166254",
+    "screen_public": "675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f",
+    "pairing_code_base64url": "AQABAgMEBQYHCAkKCwwNDg81gHLWNliA0a7qMprfkSE4OFHtIaKOO3XpZdDSzRZiVEBBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5faHR0cHM6Ly9yZWxheS5leGFtcGxlLw",
+    "claim_code": "98a0bd0d8799ded707bb57d3d9c428121b916e03f123e1c7d508d2c094acdff2",
+    "host_to_screen_key": "ffea865a99ebcf96d9f8ef2e587af5f11f8a3fd7de0029ff2c9b9f67cec0b525",
+    "screen_to_host_key": "cad367817deed97c4e94fecfe2321b4df6fd9bfb15dc7ae0d4d387e8c2a9c2ee",
+    "hello_envelope": "010102675dd574ed7789310b3d2e7681f3790b466c773b1521fecf36577958371ea52f808182838485868788898a8b912f1c53c21929d9bf7e3a3893608c49d523a12f2c",
+    "message_envelope": "0102010000000000000001909192939495969798999a9b2498832324f01bd3afa761d2b907d4851e1644789b98",
+    "answer_envelope": "0102020000000000000001a0a1a2a3a4a5a6a7a8a9aaabb3e4c2e2d9904d0794f4fe26454309ed1f1809",
+    "file_envelope": "010302b0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbc4c4fedd0fddf7156a3c1042c662ce213c0309408b98f0cac05bbe"
+  }
+}
