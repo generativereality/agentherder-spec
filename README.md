@@ -26,4 +26,4 @@ The specs behind the Agent Herder app, an app for keeping track of your goals an
 Plain wireframes of the screens the specs describe are in [mockups](mockups/), each linked from the
 rules it illustrates.
 
-Version v0.21, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
+Version v0.22, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
