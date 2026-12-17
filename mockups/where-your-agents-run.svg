@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1290" height="720" viewBox="0 0 1290 720" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
-  <title>Where the herd runs: the card, and the picker</title>
+  <title>Where your agents run: the card, and the picker</title>
   <rect width="1290" height="720" fill="#fff"/>
   <text x="20" y="26" font-size="14" font-weight="600" fill="#222" text-anchor="start">The card, once per assignment</text>
   <rect x="20" y="40" width="390" height="660" rx="36" fill="#fff" stroke="#444" stroke-width="2"/>
