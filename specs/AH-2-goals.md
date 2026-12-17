@@ -183,7 +183,8 @@ is one person across all of them.
 40. Beside the period's goals an assignment MAY hold **standing goals**: levels kept all the time, such
     as quality, how fast issues are answered, or cost. Each MUST name the loop or check that holds it.
 41. Standing goals MUST show in the goals view like a theme of the period, measured like any goal
-    (rule 10). A standing goal that is broken MUST light red.
+    (rule 10). A standing goal that is broken MUST light red. Goals that come back, and goals kept for a while,
+    are in the same model (rules 73 to 80).
 
 ### The plan for the next period
 
@@ -389,6 +390,76 @@ job or client (rules 26 to 31); hats share one.
     hat only. The coordinator holding it in its own context is the herder's own session, and what it
     writes out is what this rule governs.
 
+### Rhythms: goals that come back
+
+Some goals are not one period's. The books are ready for the accountant every month, the tax return is
+filed every year, the newsletter goes out every week, and some levels are kept all the time or only
+for a while. They are goals in the same model as the period's, with one more line: how often they
+come back.
+
+73. Every goal MUST have a **rhythm**: `week` (the period's own goal; the default, so a period file
+    from before rhythms reads unchanged), `month`, `quarter`, `year`, `always`, or `until <date>` (kept
+    until that day, then over).
+74. A goal that comes back (`week`, `month`, `quarter`, `year`) MUST say when each **round** is due
+    inside its week, month, quarter or year (`due`: *Fri*, *10th*, *last*, *March*, *15 April*,
+    *Q-end*); one that says nothing is due on the last day. It MAY say what each round is called
+    (*{last month}'s books are ready*); else a round is called by its period and the goal (*December:
+    the books are ready*).
+75. Goals that come back, and those kept `always` or `until` a date, MUST live in one plain-text file
+    beside the period's goals, read by every session like them (rule 1): one heading per goal, the
+    same lines as a period's goal, plus `rhythm`, `due` and the optional lines below.
+76. When the period that holds a round's due date has come, or the round is late, the app MUST write
+    that round into the period's goals as an ordinary goal, linked to the goal it came from and with its
+    due date, and MUST write it exactly once: it records the last round written beside the goal, and a
+    period that already holds the round gets it no second time. From then on the coordinator checks it
+    like any goal of the period (rules 4, 5, 10). Rounds are the app's to write, never a session's.
+77. An `always` goal, and an `until` goal before its day, MUST be measured at every full check in place,
+    like a standing goal (rules 40, 41). An `until` goal past its day MUST NOT be shown or checked.
+78. A goal MAY name an **app** (`app`): another app on the same computer whose work it covers, such as a
+    bookkeeping app for the books. That app's cards that name no goal MUST count under the goal, in This
+    week and in Your turn. The app that asked a card still acts on it (AH-5); naming it only places it.
+79. A goal MAY say where it came from (`from`): `ticked` on a list of what the herder wants help with,
+    `said` by the herder, or `carried` from a period before (rule 42).
+80. The goals view SHOULD group goals by rhythm where it lists more than the period's own: *This week*,
+    *Every month*, *Every quarter*, *Every year*, *All the time*, *Until <date>*. A round written into
+    the period carries its rhythm, so a period's row MAY say it comes back (*Every month*).
+
+The file, as the reference app writes it (`Notes/goals/standing.md`):
+
+```markdown
+## The books are ready for the accountant
+- id: books-ready
+- rhythm: month
+- due: 10th
+- round: {last month}'s books are ready
+- app: clerkai
+- assignment: Augmented Mind
+- from: ticked
+- last_round: 2026-12
+
+## The tax return is filed
+- rhythm: year
+- due: April 30
+- from: said
+
+## Make the world a better place
+- rhythm: always
+- from: ticked
+```
+
+and the round it writes into the week's file in the week of 10 January:
+
+```markdown
+## December's books are ready
+- id: books-ready-2027-01
+- rhythm: month
+- due: 2027-01-10
+- standing: books-ready
+- app: clerkai
+- assignment: Augmented Mind
+- from: standing
+```
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the herder changes, judges progress
@@ -416,6 +487,10 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.21: one goals model (rules 73 to 80): every goal has a rhythm (week, month, quarter, year,
+  always, until a date); a goal that comes back says when each round is due, and the app writes each
+  round into the period's goals once, which the coordinator then checks like any goal; a goal may name
+  the app whose cards it brings in, and where it came from. Standing goals point to it (rule 41).
 - v0.18: hats within one assignment (rules 68 to 72); demoable means this period's scope in production,
   and only demoable is green (9, 10); an overdue check is shown, with who was to run it (11); a session on
   every goal (24); This week is the deck (54, AH-15); the view by person is optional, across hats (44).

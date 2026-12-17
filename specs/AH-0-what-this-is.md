@@ -155,6 +155,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.21: AH-2 one goals model: rhythms (week, month, quarter, year, always, until a date), rounds of a goal
+  that comes back written into the period once, `app` and `from` (rules 73 to 80; Fred, 17 Dec 2026).
 - v0.21: "the herd" is gone from the spec's wording: the sessions, the agents or the coordinator
   are named instead, *picture* is the agents' picture, AH-1 is *Your agents* and AH-12 *Where your agents
   run* (Fred, 17 Dec 2026). No rule changes.
