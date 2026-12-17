@@ -275,7 +275,7 @@ question is the only loud thing on it.
     nobody takes (rule 17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
     in its block MUST be kept with the goal, where it lives (rule 1), and kept when the goal is
     rewritten (rule 64), so Your turn and This week show it in the same place.
-55. The chapters (rule 37) SHOULD show as a *Roadmap*: one lane per assignment, months across the top,
+55. The chapters (rule 37) MAY show as a *Roadmap*, under *Experimental* until it is useful (AH-19 rule 1): one lane per assignment, months across the top,
     today as a line, the current chapter as a solid bar and a drafted next chapter as a dashed one. A
     chapter whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
     goes to the assignment's coordinator. ([mock-up](../mockups/roadmap-desktop.svg))
@@ -496,6 +496,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 81); each stream runs its own loop (82).
 - v0.21: one goals model (rules 73 to 80): every goal has a rhythm (week, month, quarter, year,

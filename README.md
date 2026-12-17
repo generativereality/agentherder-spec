@@ -23,8 +23,9 @@ The specs behind the Agent Herder app, an app for keeping track of your goals an
 | AH-16 | [Why](specs/AH-16-why.md) |
 | AH-17 | [Quota](specs/AH-17-quota.md) |
 | AH-18 | [Rulings](specs/AH-18-rulings.md) |
+| AH-19 | [The screens](specs/AH-19-the-screens.md) |
 
 Plain wireframes of the screens the specs describe are in [mockups](mockups/), each linked from the
 rules it illustrates.
 
-Version v0.24, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
+Version v0.25, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
