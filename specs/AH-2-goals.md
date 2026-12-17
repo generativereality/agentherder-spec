@@ -118,12 +118,15 @@ A commitment is still a goal, and every rule above applies to it.
 
 ### Assignments
 
-Most herders work for more than one party: an employer and a side client, or several clients. Each is
-an **assignment**, with its own people expecting things, its own rhythm and its own goals. The herder
-is one person across all of them.
+An assignment is a party that expects things of the herder: an employer, a client, a company of their
+own, or their own life and family. Many herders have one: the job. Someone with three contracts has
+three; someone employed with a business on the side has two. Each **assignment** has its own people
+expecting things, its own rhythm and its own goals. The herder is one person across all of them.
+Roles within one assignment are hats (rules 68 to 72), not assignments.
 
 26. An assignment MUST have a name and say who expects what of the herder in it. It MUST have its own
-    period length (rule 15): a week by default, two weeks or a month where the work runs slower.
+    period length (rule 15): a week by default, two weeks or a month where the work runs slower. Only
+    the herder's own life MAY have none (rule 84).
 27. Every goal MUST belong to one assignment, named on the goal itself or by a heading over a group of
     goals. With one assignment, every goal belongs to it.
 28. Each assignment MUST have its own coordinator (AH-1), which acts only on that assignment's goals.
@@ -136,6 +139,15 @@ is one person across all of them.
 31. What the herder says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
     15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
+84. An assignment MAY be the herder's own **life**: themselves and their family, with no employer or
+    client. It MAY have no period length. Then it has no period plan, commitments or demo (rules 20 to
+    22, 42, 43); its goals are goals that come back or are kept (rules 40, 73 to 80), and each round is
+    written into the week that holds its due date (rule 76). It has its own coordinator like any
+    assignment (rule 28), which never plans the herder's time (rule 33). What is read from its places
+    MUST be kept like a private hat's (rule 72): none of it goes into an employer's or client's place,
+    brief, card, pull request or deck. The first run (rules 34 to 36) MUST NOT add one unless the
+    herder spoke of their life or ticked something of it; then it is one row of the playback card like
+    any other.
 
 ### The personal session
 
@@ -496,6 +508,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.27: an assignment is any party that expects things of the herder, their own life and family
+  included (rules 26, 84); life may have no period: its goals come back or are kept, its rounds land in
+  the week of their due date, and what is read for it stays out of work places like a private hat's.
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 81); each stream runs its own loop (82).
