@@ -4,7 +4,8 @@
 
 **Why.** Asking about everything floods the herder; asking about nothing lets a session merge, send or
 spend what the herder never saw. Standing approvals are how the herder decides once, narrowly, so the
-same question is not asked fifty times.
+same question is not asked fifty times. A standing approval is one kind of ruling (AH-18), kept and
+shown with the others.
 
 ## The default
 
@@ -39,12 +40,13 @@ narrow standing approval for it, and shows the herder every such approval and wh
 
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
-- How far should one approval reach: one session, one stream, every session in the herd?
+- How far should one approval reach: one session, one stream, every session the herder runs?
 - What may a session do in a service the herder is signed in to, and how does the herder see what it did
   there?
 
 ## Changes
 
+- v0.23: a standing approval is one kind of ruling (AH-18).
 - v0.2: a refused step becomes a card asking for that step, never a command for the herder to run (rule
   7); open questions.
 - v0.1: first draft.

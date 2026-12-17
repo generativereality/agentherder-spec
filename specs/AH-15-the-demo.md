@@ -5,12 +5,12 @@
 **Why.** Whenever something has to be shown by a deadline, it goes best the same way: first say what
 will be shown at the end, then work until each part of it can be shown for real, check it just before,
 and show it. The period's demo works like this, and so do a sales meeting, a client meeting, a meeting
-with colleagues, a set of slides or material sent to someone. A herd that first asks how the result will
-be shown finds the vague parts on the first day, not the last, and the deadline becomes showing what is
+with colleagues, a set of slides or material sent to someone. Agents that first ask how the result will
+be shown find the vague parts on the first day, not the last, and the deadline becomes showing what is
 already there, not a morning of preparing it.
 
 This chapter specifies that loop once (rules 1 to 13). Its main application is the period's demo, which
-drives the whole herd through every period (rules 14 to 20). The herder can also start it for any meeting
+drives every session through every period (rules 14 to 20). The herder can also start it for any meeting
 or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still holds.
 
 ## The loop
@@ -71,7 +71,7 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 9. Until the deadline, every check (AH-10) MUST compare each slide with what is real and have its frame
    filled or updated. A slide still empty, with no stream on its goal that day and no card waiting, is a
    gap (AH-2 rule 24).
-10. The herd MUST keep off every slide what the herder has said must not be shown to the audience (for
+10. The agents MUST keep off every slide what the herder has said must not be shown to the audience (for
     example prices, customer figures or personal data), and SHOULD use made-up data in a screenshot
     where real data would show it.
 
@@ -88,13 +88,13 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     herder before it goes to anyone. The app sends nothing to anyone.
 13. After the deadline the deck MUST be kept as the deliverable's record, as it was shown or sent. The
     herder's rulings on a deck (its order, its groups, what a slide shows or must not show) MUST be kept
-    where the herd reads them, and applied to every later deck of the same kind.
+    as rulings (AH-18), and applied to every later deck of the same kind.
 
 ### The period's demo
 
 14. Every period ends with its demo, a deliverable whose goals are the period's goals and whose audience
     is the herder and whoever they show it to. Its deadline is the period's end, unless the plan card
-    names a time or the team's planning the herd reads gives one (AH-2 rules 20 to 22).
+    names a time or the team's planning the agents read gives one (AH-2 rules 20 to 22).
 15. When a period's goals are drafted (AH-2 rule 42), the coordinator MUST have the period's demo deck
     drafted in the same pass (rule 2), and the deck MUST come on the plan card (AH-2 rule 43): *Use this
     plan and this demo for the next period?* A goal whose slide is vague is asked there, under the goal
@@ -122,10 +122,10 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 
 ### A meeting, slides, or anything else to show
 
-21. The herder MAY start the loop for any deliverable by saying so, wherever they talk to the herd:
+21. The herder MAY start the loop for any deliverable by saying so, wherever they talk to the agents:
     *prepare the client meeting on Thursday*, *slides for the board*, *the summary we send the client on
-    Friday*. The herd MUST NOT start one on its own; it MAY suggest one on a card it is already asking,
-    never on a card of its own.
+    Friday*. The agents MUST NOT start one on their own; they MAY suggest one on a card they are already asking,
+    never on a card of their own.
 22. The deliverable MUST come back on one card with its deck drafted (rules 2 to 4), asking only what
     the herder's words leave open: who it is for, the deadline, and what the audience should see, decide
     or take away.
@@ -141,7 +141,7 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 
 ## Adopting AH-15
 
-means your herd prepares anything you show the same way: before the work starts it drafts what will be
+means your agents prepare anything you show the same way: before the work starts it drafts what will be
 shown, through its coordinator; every check fills it with proof as goals land; your app shows it and
 presents it; what didn't land carries on. It runs every period as the demo, and on any meeting, slides
 or material you ask it to prepare.
@@ -158,6 +158,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.23: the herder's rulings on a deck are kept as rulings (rule 13, AH-18).
 - v0.18: This week is the deck, its slides scrolled with presenter's notes under each (rule 17);
   the status slide's groups are the plan, standing, blocked and handed, with no group for waiting
   outside (16); presenting keeps the talk control (12).
