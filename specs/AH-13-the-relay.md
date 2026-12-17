@@ -2,7 +2,7 @@
 
 **Status:** draft · **Since:** v0.7
 
-**Why.** The herd runs on the host (AH-0), and the herder decides from wherever they are, usually a
+**Why.** The agents run on the host (AH-0), and the herder decides from wherever they are, usually a
 phone (AH-8). The two are often on different networks, and often cannot share an account: a work
 laptop may not be allowed the herder's personal cloud account, and a company may forbid a VPN. Something
 has to carry the cards, the answers and the talk between them, without being able to read them, and
@@ -36,7 +36,7 @@ without asking either side to open a door it is not allowed to open. That someth
 4. From the host: the cards waiting for the herder (AH-3), the goals view (AH-2), whether the host is
    reachable and at work, and replies to talk. From the screen: answers (AH-5), talk, typed or spoken,
    with the screens seen (AH-8 rules 12 to 17), and that a reply was seen or undone.
-5. The same things MUST travel whatever the relay, so the herder sees the same herd on every screen
+5. The same things MUST travel whatever the relay, so the herder sees the same agents on every screen
    (AH-8 rules 10 and 18), whichever relay a pairing uses.
 
 ### The relay cannot read it
@@ -154,9 +154,9 @@ which is how a host sends its whole state again (rule 12).
 | Cards waiting | Host | one card | what AH-3 says a card shows: the question, the note, the answers offered, the review page with the pictures it shows (AH-4 rule 16), who asked, when, and whether it is answered |
 | Answers | Screen | one answer | the card it answers, the words typed, a voice recording's id, or both, attached files' ids, when (AH-5, AH-3 rule 24) |
 | Talk | Screen | one thing said | the words typed, a voice recording's id, or both, attached files' ids, the screens seen in order (AH-8 rule 14), when; or that a reply was seen, or undone |
-| Talk replies | Host | one reply | what the herd said back, and to which talk |
+| Talk replies | Host | one reply | what the agents said back, and to which talk |
 | Goals view | Host | the whole view | the goals view of AH-2 as one structured document, replaced whole when it changes |
-| Presence | Host | one line | that the host is reachable, when it last was, and whether the herd is at work |
+| Presence | Host | one line | that the host is reachable, when it last was, and whether the agents are at work |
 
 ### What the relay answers
 
@@ -178,7 +178,7 @@ with its own device secret; the relay keeps only a hash of it.
 
 ## Adopting AH-13
 
-means a herder can reach their herd from any screen, through a relay they choose, on networks and
+means a herder can reach their agents from any screen, through a relay they choose, on networks and
 devices that do not share an account, and nobody but the herder's own devices can read what passes.
 
 ## Open questions
@@ -194,7 +194,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.17: the bytes of the seal, with test vectors, its labels named for the spec; two numbers, two
+- v0.22: the bytes of the seal, with test vectors, its labels named for the spec; two numbers, two
   jobs (the relay's orders delivery, the sealed one guards rule 10); a relay that asks for a sign-in
   lets only the person who opened a pairing claim it (rule 2); the relay names its listening address
   in its limits.

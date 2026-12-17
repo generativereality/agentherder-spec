@@ -1,10 +1,10 @@
-# AH-1 The herd
+# AH-1 Your agents
 
 **Status:** draft · **Since:** v0.1
 
 **Why.** Past a handful of sessions, a herder who goes from one session to the next, reading and
 nudging each one, becomes the slowest part of the system: the work moves only as fast as they go
-round. A herder looks at the whole herd and decides; the moving along is done by something else.
+round. A herder looks at all of their agents at once and decides; the moving along is done by something else.
 
 ## The parts
 
@@ -43,15 +43,35 @@ round. A herder looks at the whole herd and decides; the moving along is done by
     checks have stopped running (AH-10) MUST show as *stopped*, not as *working*. A coordinator the
     herder talks to directly is waiting on the herder when it is quiet, and that quiet MUST NOT be
     treated as a fault.
-11. The app MUST find the sessions already running, in every place the herd runs (AH-12), and show
+11. The app MUST find the sessions already running, in every place the agents run (AH-12), and show
     each under the goal that names it. A session no goal names MUST show apart, with how many there
     are, never guessed onto the nearest goal.
-12. Streams MAY run in different places and under different accounts (AH-12). The herd is still one:
+12. Streams MAY run in different places and under different accounts (AH-12). They are still one set of agents:
     every stream MUST show in the same views with the same states, wherever it runs.
+
+### Activity
+
+13. The app SHOULD offer *Activity*, every session at a glance, as rule 1 asks: one box per session,
+    the most recently active first, each with what it last said, when it last did something and how
+    many steps it took in the last hour (which tells a busy session from one that only talks), how much
+    of its context it has used,
+    the cards it has waiting on the herder, a loop if it runs one, text typed into it and not sent,
+    whether it is *suspended* (asleep until a message wakes it), the folder it runs in, the plan it runs
+    on (AH-17) and the goals that name it. Opening a box shows what it said and was told lately,
+    formatted, newest last, and tells what it was *told* and took up from what is only *queued*: sent
+    while it was at work and not read yet.
+14. Activity SHOULD also show the same activity as one running feed across all sessions, as it
+    happens, and what came in to the herder (AH-11 rule 19).
+15. Activity is for seeing the agents at work. What needs the herder still comes as cards in Your turn.
+16. Context used MUST be read from the session's latest step and measured against the window of the
+    model that session runs. A figure from before the session last compacted or moved MUST show as
+    stale, never as current.
+17. Below the boxes, Activity SHOULD list the sources the coordinators read (AH-11), when each was
+    last read, and why a read failed.
 
 ## Adopting AH-1
 
-means your app shows the herd as streams with these states, keeps hands-on streams out of the
+means your app shows your agents as streams with these states, keeps hands-on streams out of the
 coordinator's hands, and lets the coordinator ask rather than decide.
 
 ## Open questions
@@ -64,6 +84,12 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.21: the title is *Your agents*, was *The herd*; wording only.
+- v0.20: Activity shows each session's folder, plan and goals, told against queued, the sources read
+  (rules 13, 17); context used is measured against the session's own model and marked when stale
+  (rule 16).
+- v0.18: Activity, every session at a glance and as it happens, suspended sessions shown as such
+  (rules 13 to 15).
 - v0.6: sessions already running are found and placed under the goal that names them, never guessed
   (rule 11); streams may run in different places and accounts, and are still one herd (rule 12).
 

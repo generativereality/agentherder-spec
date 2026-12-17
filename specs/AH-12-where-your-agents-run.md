@@ -1,10 +1,10 @@
-# AH-12 Where the herd runs
+# AH-12 Where your agents run
 
 **Status:** draft · **Since:** v0.6
 
 **Why.** Some herders have nothing installed but the app; others already run their sessions in a
 terminal tab manager or an app made for agents, and want to keep it. Some assignments must run under
-another account, a client's or a team's, so their work is paid for and seen there. A herd that can only
+another account, a client's or a team's, so their work is paid for and seen there. Agents that can only
 run in one place, under one account, loses both: the newcomer cannot start, and the engineer has to
 give up the setup they work in.
 
@@ -42,12 +42,12 @@ give up the setup they work in.
    assignment's coordinator runs in the app and that this is where it starts the assignment's work, and
    lists what was found here, with why a host is not ready in plain words, never a raw error or a
    command. Where the work runs now is the first answer; *Here in the app* is always an answer. With
-   nothing else on the computer there is no card, and everything runs in the app. ([mock-up](../mockups/where-the-herd-runs.svg))
+   nothing else on the computer there is no card, and everything runs in the app. ([mock-up](../mockups/where-your-agents-run.svg))
 6. The answer, tapped or in the herder's own words, MUST be written on the assignment, and the card is
    not raised again for it. An answer that names no one place is kept on the card and not acted on.
 7. Until the card is answered, the work runs where it ran before, so a herder whose tabs already ran in
-   a host sees no change; with nothing else installed, in the app. A herd that reads a team's planning (AH-2
-   rule 58) runs in the app until a place is picked.
+   a host sees no change; with nothing else installed, in the app. Agents that read a team's planning (AH-2
+   rule 58) run in the app until a place is picked.
 8. When the place chosen for an assignment is no longer on the computer, its work MUST run in the app,
    and the assignment's row MUST say so. A host that is installed but not open is opened by the app.
 9. A host that needs a small helper the app can install MAY be offered as soon as what it drives is on
@@ -60,7 +60,7 @@ give up the setup they work in.
 10. The app MUST reach a session by its name wherever it runs: tell it something, read its latest
     record, see whether it is at work, waiting or done. An answer to a card goes back to the session
     that asked (AH-5 rule 1) through the host that session runs in.
-11. The herd is one herd whatever its hosts: every stream MUST show in the same views, with the same
+11. The agents are one set whatever their hosts: every stream MUST show in the same views, with the same
     states (AH-1 rule 1), whether it runs in the app or in another host.
 12. What a coordinator is told about how to start and reach sessions MUST name only the hosts its
     assignment uses: in the app, only the app's own way of telling a session. It MUST NOT name hosts
@@ -86,7 +86,7 @@ give up the setup they work in.
 
 18. The app MUST show, for each assignment, where its work runs and under which account, beside the
     sources it reads (AH-11 rule 1). The herder MUST be able to change either there once the
-    assignment's card is answered, and the change MUST be written on the assignment. ([mock-up](../mockups/where-the-herd-runs.svg))
+    assignment's card is answered, and the change MUST be written on the assignment. ([mock-up](../mockups/where-your-agents-run.svg))
 
 ## Tools that fit
 

@@ -2,7 +2,7 @@
 
 **Status:** draft · **Since:** v0.1
 
-**Why.** A herd can work while the herder sleeps, and the morning should start with decisions, not with
+**Why.** Agents can work while the herder sleeps, and the morning should start with decisions, not with
 finding out what happened.
 
 ## What a nightly run is
