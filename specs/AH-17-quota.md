@@ -2,7 +2,7 @@
 
 **Status:** draft · **Since:** v0.20
 
-**Why.** Every session in a herd runs on a plan, and a plan has limits: so much use in a short window of
+**Why.** Every session runs on a plan, and a plan has limits: so much use in a short window of
 hours, so much in a longer window of days. A herder with one plan meets them less often than one with
 several, but both meet them, and when one is reached every session on that plan stops at once, often in
 the middle of the work that mattered that day. The herder can still choose: wait for the reset, move
@@ -25,7 +25,7 @@ when the window resets.
 
 1. The app MUST read each plan's use in each of its windows, and the time each window resets. Where the
    reset time cannot be read, it MUST say so, not guess it as fact.
-2. Activity (AH-1 rule 13) MUST show, for each session, the plan it runs on; and, once for the herd, each
+2. Activity (AH-1 rule 13) MUST show, for each session, the plan it runs on; and, once for all sessions, each
    plan's use per window with its reset time.
 
 ### Warning in time

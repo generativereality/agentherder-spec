@@ -4,8 +4,8 @@
 
 **Why.** Work stalls when the herder is not there to look. A session finishes a step and stops to
 report, a question waits in a session nobody is reading, a colleague's reply sits unseen overnight.
-The coordinator keeps the herd moving by checking on a clock, and what one check does decides whether
-the herd keeps moving or only looks busy.
+The coordinator keeps the agents moving by checking on a clock, and what one check does decides whether
+the agents keep moving or only look busy.
 
 ## What a check is
 
@@ -63,8 +63,8 @@ again and every gap closed or turned into a card.
     as off, at night or at weekends, and SHOULD queue what it would have sent for the next working
     hour.
 16. When the herder rules on how the coordinator should work ("never do that again", "always check
-    this"), the ruling MUST be written into the check's instruction, with the herder's words and the
-    date, so the next check keeps it after any restart or loss of context.
+    this"), the ruling MUST be kept as AH-18 says and read by every check, with the herder's words and
+    the date, so the next check keeps it after any restart or loss of context.
 
 ### Several assignments
 
@@ -124,7 +124,7 @@ asking the herder, and never interrupts a working stream or decides what only th
 
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
-- When the herd is large, should one check cover every stream, or should streams be split between two
+- When there are many sessions, should one check cover every stream, or should streams be split between two
   coordinators that watch each other's liveness rather than each other's work? With one coordinator
   per assignment (rule 17), should they also watch each other's liveness?
 - How does a check tell a stream that stopped to report (and only needs "carry on") from one that
@@ -132,6 +132,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.23: a ruling on how the coordinator works is kept as a ruling (rule 16, AH-18).
 - v0.16: the check fills the proof frames of the demo deck and of every deliverable's deck, and a check
   runs in the hour before each deadline (rule 27, AH-15); the plan for the next period comes with its deck (rule 20).
 - v0.8: watches (rules 21 to 26): a question a source can answer is watched at every check, shows as one

@@ -2,14 +2,14 @@
 
 **Status:** draft · **Since:** v0.5
 
-**Why.** Much of what moves a herder's goals does not start in the herd: a decision in a meeting, a
+**Why.** Much of what moves a herder's goals does not start with the agents: a decision in a meeting, a
 colleague's question in the team chat, a reply on a ticket, a bug someone reported. If the coordinator
 reads only the streams, the herder learns of these late or never, and a goal waits on an answer that
 arrived days ago.
 
 ## Sources
 
-A **source** is a place outside the herd where work for the herder arrives: meeting transcripts, the
+A **source** is a place outside the sessions where work for the herder arrives: meeting transcripts, the
 team chat, the issue tracker, other teams' tickets, a feedback form, an error log. The herder names
 the sources the coordinator reads.
 
@@ -88,6 +88,35 @@ the sources the coordinator reads.
     brief to a stream, a reply, or nothing needed and why. One not taken up yet MUST show as waiting,
     with how long, and the view MUST say when each source was last read.
 
+### Following a meeting live
+
+20. The coordinator SHOULD list each day's meetings at its first check with, for each, the goals it
+    concerns and which stream follows it: the stream whose goal it is, or the coordinator for a meeting
+    about the whole assignment. The herder MUST see the list in a view of its own, such as Today or a
+    calendar, never in place of This week (AH-2 rule 54), and be able to change who follows a meeting,
+    switch one off, or start one on the spot by talking.
+21. The app starts the follow at the meeting's start, on its clock as it starts checks (AH-10). Several
+    meetings MAY be followed at once, each by its own stream. A stream that cannot join says so as a
+    step on the meeting, and the herder is not asked to join it for the agents.
+22. A following stream MUST only listen: it MUST NOT speak, write in the meeting's chat, or act in the
+    meeting tool (rule 14).
+23. It MUST show to everyone in the meeting as present, under a name that says whose agent it is. An agent
+    MUST NOT listen hidden.
+24. It MUST follow only meetings the herder is invited to, only where the meeting allows recording or
+    transcription, and MUST leave when the meeting ends, when the herder stops it, or when anyone in the
+    meeting asks it to.
+25. A meeting with people from outside the herder's organisation SHOULD be followed only on the herder's
+    yes for that meeting, or a standing approval for that series (AH-7).
+26. While it listens, the stream acts with its own context as it would on a transcript afterwards (rules
+    7 to 9): it corrects its goal, briefs other streams, and raises a card only for what needs the
+    herder. Every step MUST name the meeting and the time in the transcript it came from.
+27. The herder MUST be able to see each meeting being followed as it happens, the words so far beside
+    the steps the agents took from them, and stop it from there.
+28. The transcript MUST be kept like any other meeting transcript the sessions read, and no longer. The
+    pass after the meeting (rule 7) still runs on the whole of it.
+29. A session MUST NOT send what it heard to anyone but the herder, except as an ordinary draft on a
+    card (AH-3 rule 10).
+
 ## Adopting AH-11
 
 means your coordinator reads the sources the herder names, turns every question for the herder into a
@@ -106,6 +135,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.24: following a meeting live (rules 20 to 29): the stream whose goal it is joins and only
+  listens, seen by everyone, where recording is allowed, and leaves when asked; several at once; the
+  herder sees each live, in a view of its own.
 - v0.18: every message read for the herder shown with who took it up and what came of it (rule 19).
 - v0.8: a card keeps its source with it instead of showing it as a line (rule 15); a source that can't be
   read shows on its goals and is never a card asking the herder to read it, and the coordinator keeps

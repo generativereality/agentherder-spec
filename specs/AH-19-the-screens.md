@@ -1,12 +1,12 @@
 # AH-19 The screens
 
-**Status:** draft · **Since:** v0.23
+**Status:** draft · **Since:** v0.25
 
 **Why.** The herder works backwards from the demo. The main screen is the week's demo overview: the
 plan, the standing goals, what is blocked, and whether each goal is demoable in production, with the
-herd drafting the slides the week will fill. Everything else on the menu is in the order of the loop
+agents drafting the slides the week will fill. Everything else on the menu is in the order of the loop
 around it: what waits on the herder, what came of what they said, then why the work is done, then the
-herd at work. These screens are the intended design, not a suggestion: they come from an app run that
+agents at work. These screens are the intended design, not a suggestion: they come from an app run that
 way every day, where they worked.
 
 ## Rules
@@ -35,7 +35,7 @@ way every day, where they worked.
 
 ### Live
 
-5. While a meeting the herd follows is in progress (AH-11), the menu MUST show it at the top as
+5. While a meeting an agent follows is in progress (AH-11), the menu MUST show it at the top as
    *● Live: <meeting>*, and opening it opens that meeting in *Today*.
 
 ### Your week
@@ -61,7 +61,7 @@ way every day, where they worked.
 ## Adopting AH-19
 
 means your app is laid out around the week's demo: the deck first, then today, what waits on the
-herder and what came of what they said; why the work is done and the herd at work after that; anything
+herder and what came of what they said; why the work is done and the agents at work after that; anything
 still being tried kept apart until it is useful.
 
 ## Open questions
@@ -72,4 +72,4 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.23: first draft, the screens of an app run this way every day, written in as the intended design.
+- v0.25: first draft, the screens of an app run this way every day, written in as the intended design.
