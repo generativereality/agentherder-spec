@@ -132,7 +132,8 @@ is one person across all of them.
     while it has no goals. It is never set by hand.
 30. The app MUST let the herder narrow its views to one assignment, and show all of them together
     (*All*). A switch at the top SHOULD show each assignment's light, its period length and how many
-    cards wait on the herder for it.
+    cards wait on the herder for it. An app that carries the herder's work among other things MAY put
+    its own navigation in the switch's place (AH-19 rule 12).
 31. What the herder says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
     15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
@@ -496,6 +497,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.28: an app that carries the herder's work among other things may put its own navigation in the
+  assignment switch's place (rule 30, AH-19 rule 12).
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 81); each stream runs its own loop (82).
