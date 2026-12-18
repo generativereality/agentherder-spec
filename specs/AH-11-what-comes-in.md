@@ -82,7 +82,8 @@ the sources the coordinator reads.
 
 ### What came in, shown
 
-19. The app SHOULD show every message to the herder the coordinator read (each direct message, each
+19. The app MUST show in Follow-up, in time order with what the herder said (AH-19 rule 9), every
+    message to the herder the coordinator read (each direct message, each
     mention, each email that concerns them): when it came, from whom, one line of it in their words, a
     link to open it, and what happened to it: who took it up, and whether it became a card, a watch, a
     brief to a stream, a reply, or nothing needed and why. One not taken up yet MUST show as waiting,
@@ -135,6 +136,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.29: what came in is shown in Follow-up, beside what the herder said (rule 19, AH-19 rule 9).
 - v0.24: following a meeting live (rules 20 to 29): the stream whose goal it is joins and only
   listens, seen by everyone, where recording is allowed, and leaves when asked; several at once; the
   herder sees each live, in a view of its own.
