@@ -37,9 +37,10 @@ says what to do first, and AH-19 sets it:
 
 - **Your week:** *This week* (AH-2, AH-15), the main screen: the week's overview, then a slide per
   goal; *Today*, today's meetings and what is due; *Your turn* (AH-2, AH-3), every card waiting on the
-  herder; *Follow-up* (AH-5), what came of everything the herder said.
+  herder; *Follow-up* (AH-5, AH-11), what came of everything the herder said and
+  everything that came in for them, in one list.
 - **Why we do it:** *Why* (AH-16), what each goal, card and session serves.
-- **Behind the scenes:** *Activity* (AH-1, AH-11), your agents at work, and what came in.
+- **Behind the scenes:** *Activity* (AH-1), your agents at work.
 - Settings at the bottom, and anything still being tried (a Roadmap, say) under *Experimental*.
 
 A herder who wears several hats picks one at the top of the menu, and a meeting followed live shows
@@ -84,8 +85,8 @@ The talk control is on every one of them (AH-8).
   be shown and its proof (AH-15).
 - **Hat:** a role the herder plays within one assignment, with its own goals and sources, sharing the
   assignment's coordinator, period and levels (AH-2).
-- **Follow-up:** everything the herder said to the agents, with each step taken on it and whether it is
-  done (AH-5).
+- **Follow-up:** everything the herder said to the agents and everything that came in for them from
+  other people, in time order, with each step taken on it and whether it is done (AH-5, AH-19).
 - **Why:** the view of what every goal, card and session serves, up to the levels the team's own
   documents name (AH-16).
 - **Activity:** every session at a glance, and the agents' work as it happens (AH-1).
@@ -163,6 +164,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.29: Follow-up holds what came in as well as what the herder said; Activity is the agents at work.
 - v0.25: the screens are the intended design, set by AH-19, no longer a suggested menu; AH-19 in the
   table.
 - v0.23: adds AH-18 *Rulings* and the word *ruling*; an app's instructions to its sessions name

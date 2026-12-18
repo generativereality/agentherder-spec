@@ -46,8 +46,10 @@ way every day, where they worked.
    (AH-2 rule 54, AH-15 rules 12, 16 and 17).
 7. *Today* shows today's meetings and what is due today.
 8. *Your turn* shows the cards waiting on the herder, in *This week*'s order (AH-2 rules 46 to 53).
-9. *Follow-up* shows everything the herder said or answered, with what came of it, until every one has
-   an action (AH-5 rules 6 and 8).
+9. *Follow-up* is one list, in the order things happened, of everything the herder said or answered
+   (AH-5 rules 6 and 8) and everything that came in for them from other people: a message, a mail, a
+   mention the agents read (AH-11 rule 19). Each shows what came of it, until every one has an action.
+   The phone's Follow-up is the same list (rule 2).
 
 ### Why we do it
 
@@ -56,7 +58,8 @@ way every day, where they worked.
 
 ### Behind the scenes
 
-11. *Activity* shows every session at a glance (AH-1 rules 13 to 15).
+11. *Activity* shows every session at a glance (AH-1 rules 13 to 15). What came in is in *Follow-up*
+    (rule 9), not here.
 
 ## Adopting AH-19
 
@@ -72,4 +75,6 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.29: Follow-up is one list in time order of what the herder said and what came in for them from
+  other people (rule 9); Activity is sessions only (11).
 - v0.25: first draft, the screens of an app run this way every day, written in as the intended design.

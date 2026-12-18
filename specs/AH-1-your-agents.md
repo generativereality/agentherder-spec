@@ -61,7 +61,7 @@ round. A herder looks at all of their agents at once and decides; the moving alo
     formatted, newest last, and tells what it was *told* and took up from what is only *queued*: sent
     while it was at work and not read yet.
 14. Activity SHOULD also show the same activity as one running feed across all sessions, as it
-    happens, and what came in to the herder (AH-11 rule 19).
+    happens. What came in to the herder is in Follow-up (AH-11 rule 19, AH-19 rule 9).
 15. Activity is for seeing the agents at work. What needs the herder still comes as cards in Your turn.
 16. Context used MUST be read from the session's latest step and measured against the window of the
     model that session runs. A figure from before the session last compacted or moved MUST show as
@@ -84,6 +84,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.29: what came in to the herder moves to Follow-up (rule 14).
 - v0.25: every app has *Activity* (rule 13, AH-19).
 - v0.21: the title is *Your agents*, was *The herd*; wording only.
 - v0.20: Activity shows each session's folder, plan and goals, told against queued, the sources read
