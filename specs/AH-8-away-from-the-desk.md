@@ -77,7 +77,9 @@ control on every screen, always there, that sends what they say with what they w
 17. On a screen with a keyboard the talk control MUST also take typed words, and they go the same way,
     alone or with a recording (AH-3 rules 19 and 24). On a phone it MAY take voice and files only: there
     it sits over the tabs, and a keyboard would cover what the herder is talking about. A card keeps its
-    own box for answering it (AH-3 rule 13), and that box always takes typed words.
+    own box for answering it (AH-3 rule 13), and that box always takes typed words. On every screen, the
+    phone included, the talk control shows the microphone's level while recording and never sends
+    silence as the herder's words (AH-3 rules 29 and 30).
 
 ## The same on every screen
 
@@ -118,6 +120,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.31: the talk control shows the input level and never sends silence, on the phone too (rule 17,
+  AH-3 rules 29 and 30).
 - v0.25: the same views are the menu of AH-19 (rule 18).
 - v0.23: the host writes down speech in any language the herder speaks, mixed languages
   included, without translating it or dropping a part (rule 7).
