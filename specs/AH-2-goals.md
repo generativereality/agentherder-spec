@@ -198,7 +198,27 @@ is one person across all of them.
     20). Until the herder uses it, a drafted goal is not a goal of the period: it has no light, raises
     no gap and no card names it. Using it MUST NOT replace or change a goal the herder already set for
     that period. A new draft replaces the open card; there is never more than one per assignment and
-    period.
+    period. A plan the team reviews as a change of its own follows rules 85 to 88 instead.
+
+### Going over to the next period, with a team
+
+A team that plans in files (rule 58) usually goes over to the next period together: it talks through
+what was done and what was not at its demo, the next plan is drafted from that, and the team reviews
+the draft and fixes its parts before it is confirmed, often on the first morning of the new period. Done
+or not is said by talking, never in a form (rule 7). The agents work from the draft until it is confirmed.
+
+85. After the period's demo, the app SHOULD offer the coordinator to draft the next period's plan from
+    what was said there (the meeting's transcript, AH-11): what was done, what carries over, what is
+    dropped and why. Where the team reviews its plan as a change (for a team on git, a pull request),
+    the draft goes there, as that change, once the herder says yes on a card (AH-3). The agents never
+    confirm it themselves; the team does.
+86. While the next period's plan is a draft, the app MUST show it beside the current one, marked *not
+    yet confirmed*, and say where the draft lives. Unlike a draft on the plan card (rule 43), its goals
+    can be worked on: a session MAY take a draft goal's next step.
+87. When the new period begins and its plan is still a draft, the app MUST show the draft as the
+    period, marked *not yet confirmed*, with the last confirmed plan one tap away (*as confirmed*).
+88. When the team confirms the plan (the change merges), the marking goes, and every check reads the
+    plan again from where it is confirmed (rule 60). A correction after that is another reviewed change.
 
 ### People
 
@@ -308,7 +328,8 @@ read from. No invite is needed, and the first on a team does the same as everyon
     repository, which the app copies to the computer. Any folder MUST be accepted; none is refused for
     lacking a layout of the app's.
 59. The team's place MUST be read only. The app and every session MUST NOT create, change, move or
-    link anything there, and MUST NOT require a folder or a file of the app's own in it. A copied
+    link anything there, and MUST NOT require a folder or a file of the app's own in it. The one
+    exception is the next period's plan, offered as a change for the team to review (rule 85). A copied
     repository is brought up to date by the app regularly, only where that needs no merge; the app MUST
     NOT commit, push or merge there. The agents' goals, assignments, chapters, proof and the herder's
     own records stay in the herder's own place (rule 1).
@@ -496,6 +517,10 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.32: going over to the next period with a team (rules 85 to 88): the next plan drafted from what
+  was said at the demo, offered as a change for the team to review on the herder's yes, shown and worked
+  on while *not yet confirmed*, read again once confirmed; the exception in rule 59, and rule 43 points
+  to it.
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 81); each stream runs its own loop (82).
