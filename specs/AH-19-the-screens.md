@@ -25,11 +25,11 @@ way every day, where they worked.
 
 ### Wearing
 
-3. When the herder wears more than one hat (AH-2 rule 68), a picker headed **Wearing** MUST sit at the
-   top of the menu, offering all hats or one. Picking a hat narrows *This week*, *Your turn* and *Why*
+3. When the herder wears more than one hat (AH-2 rule 68), the screen's one filter (AH-8 rule 22) MUST
+   have a section headed **Hats**, offering all hats or one. Picking a hat narrows *This week*, *Your turn* and *Why*
    to that hat's goals (AH-2 rule 69), and *This week* shows that hat's own deck (AH-15 rule 16). With
    one hat, no picker shows.
-4. A private hat (AH-2 rule 72) MUST be marked *(private)* in the picker, and its goals and deck appear
+4. A private hat (AH-2 rule 72) MUST be marked *(private)* in the Hats section, and its goals and deck appear
    only on the herder's own screen. Its deck reaches anyone else only by being pushed to the hat's own
    private place (AH-2 rule 71), and only after the herder says yes on a card (AH-3), each time.
 
@@ -72,4 +72,5 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.31: the Wearing picker is the Hats section of the one filter (rules 3 and 4, AH-8 rule 22).
 - v0.25: first draft, the screens of an app run this way every day, written in as the intended design.

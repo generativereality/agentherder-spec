@@ -44,7 +44,7 @@ against it.
 10. Green MUST mean *demoable* and nothing else: a goal of the period is green only when it is demoable,
     a standing goal only when a check this period found it holds (rule 41), an ending line only when it is
     inked (rule 38). A goal that is moving but not demoable yet MUST NOT be green; the app gives it a colour
-    of its own. Every screen that shows lights says what each colour means. States MUST be measured, not inferred. Each is read from production and from the goal's streams at
+    of its own. Every screen that shows lights says what each colour means, or shows it on one tap (an *ⓘ* beside the lights). States MUST be measured, not inferred. Each is read from production and from the goal's streams at
     the time it is shown. Merged is not deployed, deployed is not switched on, and switched on is not
     the demo showing it. A state that could not be checked MUST show as *not checked*, never as
     *demoable*.
@@ -131,8 +131,8 @@ is one person across all of them.
 29. An assignment's light MUST be taken from its goals: the reddest light among them, and no light
     while it has no goals. It is never set by hand.
 30. The app MUST let the herder narrow its views to one assignment, and show all of them together
-    (*All*). A switch at the top SHOULD show each assignment's light, its period length and how many
-    cards wait on the herder for it.
+    (*All*). The switch is the Assignments section of the screen's one filter (AH-8 rule 22): it SHOULD
+    show each assignment's light, its period length and how many cards wait on the herder for it.
 31. What the herder says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
     15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
@@ -232,10 +232,10 @@ question is the only loud thing on it.
     12), to read, talk about and answer right there. A goal's row narrows the page to that goal. The
     herder moves between cards by scrolling: a card MUST NOT show where it sits among the others
     (*2 of 5*) nor offer a *Next* button. ([mock-up](../mockups/assignment-page-phone.svg))
-50. A *Show every card* switch MUST sit at the bottom of the screen: on a phone fixed just above the
-    tab bar, on a wider screen at the bottom of the Your turn column. On, it shows every card whole, by
-    assignment then goal, in the order of rule 48, in one scroll. There is no other way to narrow Your
-    turn: no assignment picker and no *Only this*.
+50. A *Show every card* switch MUST sit in the screen's one filter (AH-8 rule 22), not fixed on the
+    screen. On, it shows every card whole, by assignment then goal, in the order of rule 48, in one
+    scroll. Your turn is narrowed by that filter (computers, assignments, hats) and in no other way: no
+    picker of its own and no *Only this*.
 51. A card MUST NOT be shown without its context, as a short row that cannot be answered where it
     stands; the overview's rows are a way to a card, not a list of cards. A card shows, in this order:
     its number and how long it has waited as one quiet line inside its top (*#17 · since Wed*); the
@@ -496,6 +496,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.31: the colours' meaning is said or shown on one tap (rule 10); the assignment switch and *Show
+  every card* live in the screen's one filter (rules 30 and 50, AH-8 rule 22).
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 81); each stream runs its own loop (82).

@@ -76,7 +76,7 @@ without asking either side to open a door it is not allowed to open. That someth
 17. The herder MUST be able to choose which relay a pairing uses: the platform's cloud, the app maker's
     relay, or one run by the herder or their company. What the herder shows or scans names the relay,
     and the screen MUST use the relay it names.
-18. Every screen MUST show which relay each pairing goes through.
+18. The pairing screen and Settings MUST show which relay each pairing goes through. Other screens need not.
 19. A relay MUST work over ordinary outgoing HTTPS from both sides: no open port on the host, and no VPN
     needed, though one may be used.
 
@@ -194,6 +194,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.31: the relay is named on the pairing screen and in Settings, not on every screen (rule 18).
 - v0.22: the bytes of the seal, with test vectors, its labels named for the spec; two numbers, two
   jobs (the relay's orders delivery, the sealed one guards rule 10); a relay that asks for a sign-in
   lets only the person who opened a pairing claim it (rule 2); the relay names its listening address

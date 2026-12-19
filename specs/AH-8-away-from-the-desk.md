@@ -100,6 +100,17 @@ control on every screen, always there, that sends what they say with what they w
     device MUST NOT be able to read a card, answer one, or speak to the agents.
 21. The app MUST show none of its content in the device's app switcher or recent-apps view.
 
+## Several computers
+
+22. With several computers, every screen MUST show all of them by default, and the herder MUST be able
+    to narrow any screen with one filter: a button at the top right of every screen, the screen's title
+    staying at its left. The filter has a section per kind: Computers, Assignments (AH-2 rule 30), Hats
+    when the herder wears more than one (AH-19 rule 3), and *Show every card* (AH-2 rule 50). While any
+    of it narrows the screen, the button MUST name what it shows (*Work laptop*, *1 of 2 computers · 2 of
+    3 assignments*). With every computer shown, a card or goal from a computer other than this one MUST
+    carry that computer's name, and the herder names each computer once. The same filter holds on every
+    screen; no screen has a narrowing control of its own.
+
 ## Adopting AH-8
 
 means a herder can do all of their deciding from a phone, and is interrupted only when a decision is
@@ -118,6 +129,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.31: with several computers, one filter on every screen, top right: computers, assignments, hats
+  and *Show every card*; a card from another computer carries its name (rule 22).
 - v0.25: the same views are the menu of AH-19 (rule 18).
 - v0.23: the host writes down speech in any language the herder speaks, mixed languages
   included, without translating it or dropping a part (rule 7).
