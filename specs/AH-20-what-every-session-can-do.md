@@ -39,7 +39,7 @@ gives them (AH-18 rule 12), and a team adds what is its own.
 3. A team MUST be able to add its own context to each ability in rule 1 without changing the app's
    instructions: one file per ability, in the team's own repository, that every session reads beside
    the app's instructions for that ability. Each file MUST name the version of the app's instructions
-   it was written for.
+   it was written for. A team adds its own standing loops the same way (AH-9 rule 13).
 4. Once a period, the coordinator MUST compare each team file's version with the app's instructions
    installed, and put one card to the herder (AH-3) when the app's instructions changed under a team
    file.
@@ -61,4 +61,4 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - v0.34: first draft: the abilities every session needs, each pointing to its rules (rule 1); keeping
   what it learned in files before compacting (2); a team's own context in files of its own, checked
-  against the app's instructions once a period (3, 4).
+  against the app's instructions once a period, and its own loops added there (3, 4).

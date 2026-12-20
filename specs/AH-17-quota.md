@@ -66,15 +66,14 @@ when the window resets.
 
 ### Pacing the loops
 
-12. A loop a session runs on a clock (AH-2 rule 82, AH-9 rule 7) SHOULD run only as often as what it
-    watches changes, not on one rate for every loop.
+12. A standing loop (AH-9 rule 10) SHOULD run only as often as what it watches changes, and wait on a
+    forwarded event rather than run on the clock wherever the app can forward one (AH-9 rule 12).
 13. When a plan will run short before its long window resets, the app MUST offer, as one card (AH-3),
     to thin the loops: fewer runs in working hours, and none at night or at weekends, except a run a goal
-    needs in that time, which is kept and named. Before a loop is thinned, its schedule MUST be written
-    down where it survives the session moving, and it MUST be restored from there when the window resets
-    or the herder says so.
-14. A session moved to another plan (rule 6) MUST keep its loops: they are written down before the move
-    and set again once it runs on the new plan.
+    needs in that time, which is kept and named. The app holds the loops (AH-9 rule 10), so it thins
+    them itself and restores them when the window resets or the herder says so.
+14. A session moved to another plan (rule 6) MUST keep its loops: the app sends their runs to it once it
+    runs on the new plan.
 15. The herder MUST hear that a plan will run short while there is still a choice (rule 3), never only
     once it has: a limit reached without a warning first is a fault the app reports.
 
@@ -92,8 +91,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.34: pacing the loops (rules 12 to 15): each loop as often as what it watches changes; loops
-  thinned on a card when a plan will run short, none at night or at weekends, written down and restored;
-  a moved session keeps its loops; a limit reached without a warning first is a fault.
+- v0.34: pacing the loops (rules 12 to 15): each loop as often as what it watches changes, on events
+  where it can; the app thins its loops on a card when a plan will run short, none at night or at
+  weekends, and restores them; a moved session keeps its loops; a limit reached without a warning first is a fault.
 - v0.20: first draft; the warning's share is the herder's to set per plan (rule 3), from a herd that ran several plans for a week and hit a short window's limit with
   every session paused.
