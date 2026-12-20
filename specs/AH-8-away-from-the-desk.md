@@ -58,6 +58,21 @@ control on every screen, always there, that sends what they say with what they w
     say what it is addressed to: *Hold or tap to talk about* the goal or chapter open (AH-2 rule 64),
     else the card, the assignment or the page (*This week · all assignments*). The screens stay usable while the herder talks: they can scroll, open an assignment or go to another view, and
     keep talking.
+    **This is the point of the talk control:** the herder starts talking, moves through the whole app and
+    talks about what they see on the way. So the talk control MUST NOT open a sheet, a modal, a pop-up
+    or another screen, neither to talk nor to type, and nothing it shows may cover the screens or stop
+    them being used. A tap or a hold on the control itself starts the recording, and the recording goes
+    on, with the tabs and every view usable, until the herder stops it there.
+    On a phone the talk control MUST be one of these two, in the same place on every screen, and the
+    tabs stay the navigation (AH-19 rule 1):
+    - **a mic button in the tab bar** (hold to talk, tap to start and tap again to stop); what is under
+      way (listening, the kept recording, the files) shows on one line between the screen and the tab
+      bar; or
+    - **a box directly above the tab bar**, the steering box: a press on it records, and it MAY take
+      typed words as well (rule 17), its placeholder saying what it talks about (*Type or talk about
+      Sign-up page is live*). It is part of the screen, never a sheet.
+    Either way, the views the tab bar leaves out (Menu) stay one tap away, in the tab bar or at the top of
+    every screen.
 13. The talk control is the answer box (AH-3 rules 19 to 26). The herder MUST be able to hold it to
     talk, or tap it to start and tap again to stop. Stopping keeps the recording; it does not send it.
     With a recording kept, the herder MUST be able to play it back, *Add more* (the new part joined onto
@@ -118,6 +133,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.35: the talk control never opens a sheet or a modal: the herder talks while moving through the
+  whole app; on a phone it is a mic in the tab bar or a box directly above it (rule 12).
 - v0.25: the same views are the menu of AH-19 (rule 18).
 - v0.23: the host writes down speech in any language the herder speaks, mixed languages
   included, without translating it or dropping a part (rule 7).
