@@ -198,7 +198,7 @@ is one person across all of them.
     20). Until the herder uses it, a drafted goal is not a goal of the period: it has no light, raises
     no gap and no card names it. Using it MUST NOT replace or change a goal the herder already set for
     that period. A new draft replaces the open card; there is never more than one per assignment and
-    period. A plan the team reviews as a change of its own follows rules 85 to 88 instead.
+    period. A plan the team reviews as a change of its own follows rules 85 to 90 instead.
 
 ### Going over to the next period, with a team
 
@@ -222,6 +222,13 @@ or not is said by talking, never in a form (rule 7). The agents work from the dr
     even while its plan is still a draft, still marked, with one step back to the period before.
 88. When the team confirms the plan (the change merges), the marking goes, and every check reads the
     plan again from where it is confirmed (rule 60). A correction after that is another reviewed change.
+89. Going over to the next period MUST be a standing goal every period carries (rule 40), held by the
+    coordinator's check. It is met when done or not has been said for each goal of the closing period
+    (rule 7), by talking at the demo or after it, and kept; the next plan's draft is where the team
+    reviews it (rule 85); and This week shows the next period from that draft (rules 86 and 87). What
+    the herder says later about the closing period updates the draft.
+90. Where the agents keep a period, they MUST record whether its plan is a draft or confirmed, and
+    where the draft is reviewed. Rules 86 to 88 read it from there.
 
 ### People
 
@@ -523,7 +530,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 - v0.32: going over to the next period with a team (rules 85 to 88): the next plan drafted from what
   was said at the demo, offered as a change for the team to review on the herder's yes, shown in This week
   as one more period to step to, marked *draft, not yet confirmed*, and worked on, read again once
-  confirmed; the exception in rule 59, and rule 43 points
+  confirmed; going over is itself a standing goal of every period (89), and each period records
+  whether its plan is a draft (90); the exception in rule 59, and rule 43 points
   to it.
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
