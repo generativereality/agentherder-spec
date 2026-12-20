@@ -198,20 +198,24 @@ is one person across all of them.
     20). Until the herder uses it, a drafted goal is not a goal of the period: it has no light, raises
     no gap and no card names it. Using it MUST NOT replace or change a goal the herder already set for
     that period. A new draft replaces the open card; there is never more than one per assignment and
-    period. A plan the team reviews as a change of its own follows rules 85 to 90 instead.
+    period. A plan the team reviews as a change of its own follows rules 85 to 91 instead.
 
 ### Going over to the next period, with a team
 
 A team that plans in files (rule 58) usually goes over to the next period together: it talks through
 what was done and what was not at its demo, the next plan is drafted from that, and the team reviews
 the draft and fixes its parts before it is confirmed, often on the first morning of the new period. Done
-or not is said by talking, never in a form (rule 7). The agents work from the draft until it is confirmed.
+or not comes from what was said there, never from a form (rule 7). The agents work from the draft until it is confirmed.
 
-85. After the period's demo, the app SHOULD offer the coordinator to draft the next period's plan from
-    what was said there (the meeting's transcript, AH-11): what was done, what carries over, what is
-    dropped and why. Where the team reviews its plan as a change (for a team on git, a pull request),
-    the draft goes there, as that change, once the herder says yes on a card (AH-3). The agents never
-    confirm it themselves; the team does.
+85. Closing a period MUST start the change to the next one, run by the coordinator or a session it
+    briefs for it, not begin by asking the herder what was done. That session reads what was said at
+    the period's demo (the meeting's transcript, AH-11) and asks about the transcript only if it cannot
+    find it. It looks for a draft of the next plan a teammate already made, and works from that one
+    rather than making a second. From the transcript it drafts the next period's plan, or brings that
+    draft up to date: what was done, what carries over, what is dropped and why. It asks the herder, on
+    cards (AH-3), only what the transcript leaves open. Where the team reviews its plan as a change (for
+    a team on git, a pull request), the draft goes there, as that change, once the herder says yes on a
+    card. The agents never confirm it themselves; the team does.
 86. *This week* MUST let the herder go back and forward through every period: past periods as they
     were confirmed, with how each goal ended; the current period; and the next period while its plan is
     a draft, marked *draft, not yet confirmed*, with a link to where the draft lives. There is no second
@@ -223,12 +227,18 @@ or not is said by talking, never in a form (rule 7). The agents work from the dr
 88. When the team confirms the plan (the change merges), the marking goes, and every check reads the
     plan again from where it is confirmed (rule 60). A correction after that is another reviewed change.
 89. Going over to the next period MUST be a standing goal every period carries (rule 40), held by the
-    coordinator's check. It is met when done or not has been said for each goal of the closing period
-    (rule 7), by talking at the demo or after it, and kept; the next plan's draft is where the team
+    coordinator's check. It is met when done or not is kept for each goal of the closing period (rule
+    7), read from the demo's transcript and what the herder said to fill its gaps; the next plan's draft is where the team
     reviews it (rule 85); and This week shows the next period from that draft (rules 86 and 87). What
     the herder says later about the closing period updates the draft.
 90. Where the agents keep a period, they MUST record whether its plan is a draft or confirmed, and
     where the draft is reviewed. Rules 86 to 88 read it from there.
+91. Closing a period in This week MUST show that change first: which session runs it and what it said
+    last, whether the demo's transcript was read or not found, the next plan's draft (the agents' own
+    or a teammate's) with where it is reviewed, and the questions waiting on the herder. Until a session
+    runs it, the view offers one thing, starting it, which goes to the coordinator as the herder's own
+    words. Done or not per goal comes after, as the transcript says, and is corrected by talking (rule
+    64), never with a control per goal.
 
 ### People
 
@@ -527,8 +537,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.32: going over to the next period with a team (rules 85 to 88): the next plan drafted from what
-  was said at the demo, offered as a change for the team to review on the herder's yes, shown in This week
+- v0.32: going over to the next period with a team (rules 85 to 91): closing a period starts the
+  change, run by a session that reads the demo's transcript, finds a teammate's draft and asks only what
+  the transcript leaves open (85), shown first when closing a period (91); the next plan offered as a change for the team to review on the herder's yes, shown in This week
   as one more period to step to, marked *draft, not yet confirmed*, and worked on, read again once
   confirmed; going over is itself a standing goal of every period (89), and each period records
   whether its plan is a draft (90); the exception in rule 59, and rule 43 points
