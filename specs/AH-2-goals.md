@@ -212,11 +212,14 @@ or not is said by talking, never in a form (rule 7). The agents work from the dr
     dropped and why. Where the team reviews its plan as a change (for a team on git, a pull request),
     the draft goes there, as that change, once the herder says yes on a card (AH-3). The agents never
     confirm it themselves; the team does.
-86. While the next period's plan is a draft, the app MUST show it beside the current one, marked *not
-    yet confirmed*, and say where the draft lives. Unlike a draft on the plan card (rule 43), its goals
-    can be worked on: a session MAY take a draft goal's next step.
-87. When the new period begins and its plan is still a draft, the app MUST show the draft as the
-    period, marked *not yet confirmed*, with the last confirmed plan one tap away (*as confirmed*).
+86. *This week* MUST let the herder go back and forward through every period: past periods as they
+    were confirmed, with how each goal ended; the current period; and the next period while its plan is
+    a draft, marked *draft, not yet confirmed*, with a link to where the draft lives. There is no second
+    view beside This week for it. Unlike a draft on the plan card (rule 43), a draft period's goals can
+    be worked on: a session MAY take a draft goal's next step. ([this week](../mockups/this-week-navigation-desktop.svg),
+    [a draft week](../mockups/this-week-draft-desktop.svg), [a past week](../mockups/this-week-past-desktop.svg))
+87. *This week* MUST open on the current period. Once the new period has begun, it opens on that period,
+    even while its plan is still a draft, still marked, with one step back to the period before.
 88. When the team confirms the plan (the change merges), the marking goes, and every check reads the
     plan again from where it is confirmed (rule 60). A correction after that is another reviewed change.
 
@@ -518,8 +521,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 ## Changes
 
 - v0.32: going over to the next period with a team (rules 85 to 88): the next plan drafted from what
-  was said at the demo, offered as a change for the team to review on the herder's yes, shown and worked
-  on while *not yet confirmed*, read again once confirmed; the exception in rule 59, and rule 43 points
+  was said at the demo, offered as a change for the team to review on the herder's yes, shown in This week
+  as one more period to step to, marked *draft, not yet confirmed*, and worked on, read again once
+  confirmed; the exception in rule 59, and rule 43 points
   to it.
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
