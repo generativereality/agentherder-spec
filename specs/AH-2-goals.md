@@ -202,20 +202,17 @@ is one person across all of them.
 
 ### Going over to the next period, with a team
 
-A team that plans in files (rule 58) usually goes over to the next period together: it talks through
-what was done and what was not at its demo, the next plan is drafted from that, and the team reviews
-the draft and fixes its parts before it is confirmed, often on the first morning of the new period. Done
-or not comes from what was said there, never from a form (rule 7). The agents work from the draft until it is confirmed.
+Every team goes over to its next period in its own way. For example, one talks through what was done at
+its demo, drafts the next plan from what was said, and reviews the draft as a change until it is
+confirmed. The app does not prescribe that process: it starts it, shows the plan while it is a draft,
+and lets the agents work from it until it is confirmed.
 
-85. Closing a period MUST start the change to the next one, run by the coordinator or a session it
-    briefs for it, not begin by asking the herder what was done. That session reads what was said at
-    the period's demo (the meeting's transcript, AH-11) and asks about the transcript only if it cannot
-    find it. It looks for a draft of the next plan a teammate already made, and works from that one
-    rather than making a second. From the transcript it drafts the next period's plan, or brings that
-    draft up to date: what was done, what carries over, what is dropped and why. It asks the herder, on
-    cards (AH-3), only what the transcript leaves open. Where the team reviews its plan as a change (for
-    a team on git, a pull request), the draft goes there, as that change, once the herder says yes on a
-    card. The agents never confirm it themselves; the team does.
+85. Closing a period MUST start the team's own way of going over to the next one, in a session run by
+    the coordinator or briefed by it, which follows the team's own instructions for it.
+    The spec does not describe that process. The herder is asked only on cards (AH-3), only for what the
+    process cannot find out itself, and at the end on one card when the next plan's draft is ready. Where
+    the team reviews its plan as a change (for a team on git, a pull request), the draft goes there once
+    the herder says yes on a card. The agents never confirm it themselves; the team does.
 86. *This week* MUST let the herder go back and forward through every period: past periods as they
     were confirmed, with how each goal ended; the current period; and the next period while its plan is
     a draft, marked *draft, not yet confirmed*, with a link to where the draft lives. There is no second
@@ -227,18 +224,12 @@ or not comes from what was said there, never from a form (rule 7). The agents wo
 88. When the team confirms the plan (the change merges), the marking goes, and every check reads the
     plan again from where it is confirmed (rule 60). A correction after that is another reviewed change.
 89. Going over to the next period MUST be a standing goal every period carries (rule 40), held by the
-    coordinator's check. It is met when done or not is kept for each goal of the closing period (rule
-    7), read from the demo's transcript and what the herder said to fill its gaps; the next plan's draft is where the team
-    reviews it (rule 85); and This week shows the next period from that draft (rules 86 and 87). What
-    the herder says later about the closing period updates the draft.
+    coordinator's check. It is met when the next plan's draft is ready where the team reviews it (rule
+    85) and This week shows the next period from that draft (rules 86 and 87).
 90. Where the agents keep a period, they MUST record whether its plan is a draft or confirmed, and
     where the draft is reviewed. Rules 86 to 88 read it from there.
-91. Closing a period in This week MUST show that change first: which session runs it and what it said
-    last, whether the demo's transcript was read or not found, the next plan's draft (the agents' own
-    or a teammate's) with where it is reviewed, and the questions waiting on the herder. Until a session
-    runs it, the view offers one thing, starting it, which goes to the coordinator as the herder's own
-    words. Done or not per goal comes after, as the transcript says, and is corrected by talking (rule
-    64), never with a control per goal.
+91. *This week* MUST offer one action that kicks off closing the period (rule 85). The app then says it
+    is kicked off, and when, and that a card comes when it is ready, and shows nothing more about it.
 
 ### People
 
@@ -537,13 +528,12 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.32: going over to the next period with a team (rules 85 to 91): closing a period starts the
-  change, run by a session that reads the demo's transcript, finds a teammate's draft and asks only what
-  the transcript leaves open (85), shown first when closing a period (91); the next plan offered as a change for the team to review on the herder's yes, shown in This week
-  as one more period to step to, marked *draft, not yet confirmed*, and worked on, read again once
-  confirmed; going over is itself a standing goal of every period (89), and each period records
-  whether its plan is a draft (90); the exception in rule 59, and rule 43 points
-  to it.
+- v0.32: going over to the next period (rules 85 to 91): one action in This week kicks off the team's
+  own process for it, and a card comes when the next plan's draft is ready (85, 91); the draft offered as
+  a change for the team to review on the herder's yes, shown in This week as one more period to step to,
+  marked *draft, not yet confirmed*, and worked on, read again once confirmed (86 to 88); going over is
+  itself a standing goal of every period (89), and each period records whether its plan is a draft (90);
+  the exception in rule 59, and rule 43 points to it.
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 81); each stream runs its own loop (82).
