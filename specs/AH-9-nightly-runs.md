@@ -44,11 +44,12 @@ looking for things that have not happened, and stop without a word when a sessio
     12), its instruction or where that is (rule 9), and its last and next run. A standing loop keeps
     rules 1 to 9 like any scheduled run.
 11. The clock MUST be the app's. At a loop's time the app sends its session one short line, the loop's
-    name and where its instruction is, and the session does the work. The app sends only to a session
-    that is idle with nothing typed in it (AH-10 rule 10); otherwise the run is marked *skipped, busy*
-    and tried at the next tick. A session MUST NOT keep a clock of its own for a standing loop; a short
-    watch inside one task stays its own (rule 7). A loop that reaches people keeps the herder's quiet
-    hours (AH-10 rule 15).
+    name and where its instruction is, and the session does the work. A session at work still gets the
+    line: it waits, queued, until the turn ends, so it never interrupts the work (AH-10 rule 10). At most
+    one line waits per loop; a loop that is behind adds nothing more. Only text typed in the session's
+    box, by the herder or anyone, holds a line back, and it is tried again at the loop's next time. A
+    session MUST NOT keep a clock of its own for a standing loop; a short watch inside one task stays
+    its own (rule 7). A loop that reaches people keeps the herder's quiet hours (AH-10 rule 15).
 12. Events MUST be forwarded, not polled. The app watches, with no model in the watching, for the events
     a loop waits on, and when one happens sends one line to that loop's session, the coordinator's
     unless the loop names another. It MUST watch what it sees itself: the herder's answers and talk
@@ -67,6 +68,10 @@ looking for things that have not happened, and stop without a word when a sessio
     herder as a card (AH-3).
 15. A loop MUST show as gone the moment its session stops, restarts or moves, until it has a session
     again (rule 8).
+16. A loop whose line is not taken up within three of its times, or within an hour, whichever comes
+    first, is **stuck**. The app MUST show it as stuck, with its session and since when (AH-1 rule 18),
+    and send the coordinator an event (rule 12), which wakes the session, briefs another, or puts a card
+    to the herder (rule 14).
 
 ## Adopting AH-9
 
@@ -82,8 +87,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.34: standing loops (rules 10 to 15): the app holds every loop and its clock and sends the
-  session one line at its time; events are forwarded by watchers with no model in them, not polled; the
+- v0.34: standing loops (rules 10 to 16): the app holds every loop and its clock and sends the
+  session one line at its time, queued while it is at work, one waiting per loop; a loop not taken up
+  within three of its times or an hour is stuck, shown and handed to the coordinator (16); events are forwarded by watchers with no model in them, not polled; the
   loops every app holds, and a team's own; the coordinator makes sure each ran; a loop without a
   session shows as gone.
 - v0.5: a schedule outlives its session or shows as gone (rule 8); a run's instruction is kept apart

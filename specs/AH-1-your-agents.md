@@ -68,9 +68,9 @@ round. A herder looks at all of their agents at once and decides; the moving alo
     stale, never as current.
 17. Below the boxes, Activity SHOULD list the sources the coordinators read (AH-11), when each was
     last read, and why a read failed.
-18. Activity MUST show the standing loops (AH-9 rules 10 to 15): each with its session, the goal it
-    holds, its times and events, its last and next run, a skipped or missed run shown as such, and a loop
-    with no session as gone. The herder MUST be able to change a loop's time or instruction or turn it
+18. Activity MUST show the standing loops (AH-9 rules 10 to 16): each with its session, the goal it
+    holds, its times and events, its last and next run, a line waiting for a session at work, a loop that is
+    stuck with since when (AH-9 rule 16), and a loop with no session as gone. The herder MUST be able to change a loop's time or instruction or turn it
     off, by talking or in its row, and slow every loop at once (AH-17 rule 13).
 
 ## Adopting AH-1
