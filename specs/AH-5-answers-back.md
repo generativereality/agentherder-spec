@@ -25,7 +25,7 @@ believes it is handled. And a herder who answered needs to see what came of it, 
    can do instead, and MUST NOT carry out something else in its place.
 6. The herder MUST be able to follow up everything they said to the agents (*Follow-up*): every answer,
    every card sent back and everything said with the talk control (AH-8), for at least the current
-   period, each with every step taken on it since: who took it up, what they did or passed it to, and
+   cycle, each with every step taken on it since: who took it up, what they did or passed it to, and
    when, and whether it is still being handled or done, with what came of it (a card, a brief to a
    stream, a message, a change, nothing needed and why).
 7. When the herder says no, or sends a card back, the reason SHOULD be kept where the stream reads it

@@ -54,7 +54,7 @@ the sources the coordinator reads.
 
 12. Replies on tickets the herder raised with other teams MUST be read like messages, since a
     ticket's own notifications often say only that something changed.
-13. Issues handed to the herder are work handed over in the period (AH-2 rules 14 and 25).
+13. Issues handed to the herder are work handed over in the cycle (AH-2 rules 14 and 25).
 
 ### Sources the app watches
 

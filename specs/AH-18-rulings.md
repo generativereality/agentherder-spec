@@ -64,7 +64,7 @@ the herder sees every one in one place and can withdraw it.
 
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
-- Should a ruling be looked at again after a while, for example at the end of each chapter, or only
+- Should a ruling be looked at again after a while, for example at the end of each phase, or only
   when the herder brings it up?
 - How do herders who work together share rulings, a team's way of working, without sharing what is
   private to each herder?

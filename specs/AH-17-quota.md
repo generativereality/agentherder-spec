@@ -13,7 +13,7 @@ when the window resets.
 
 - **Plan:** what a session's use is counted against: a subscription or an account. A herder may have
   one or several.
-- **Window:** a period a plan's use is counted over, short (hours) or long (days), each with its own
+- **Window:** a cycle a plan's use is counted over, short (hours) or long (days), each with its own
   limit and its own reset time.
 - **Use:** how much of a window's limit is spent, as a share.
 - **Compacting:** a session replacing its long history with a summary, so each step costs less.

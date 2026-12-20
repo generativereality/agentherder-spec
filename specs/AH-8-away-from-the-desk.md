@@ -55,7 +55,7 @@ control on every screen, always there, that sends what they say with what they w
 ([mock-up](../mockups/talk-box.svg))
 
 12. Every screen MUST have one talk control, always in view and never covering the cards, and it MUST
-    say what it is addressed to: *Hold or tap to talk about* the goal or chapter open (AH-2 rule 64),
+    say what it is addressed to: *Hold or tap to talk about* the goal or phase open (AH-2 rule 64),
     else the card, the assignment or the page (*This week · all assignments*). The screens stay usable while the herder talks: they can scroll, open an assignment or go to another view, and
     keep talking.
 13. The talk control is the answer box (AH-3 rules 19 to 26). The herder MUST be able to hold it to
@@ -65,10 +65,10 @@ control on every screen, always there, that sends what they say with what they w
     send it. Cancelling while recording more throws away only the new part.
 14. What goes MUST be the one recording, the files attached, and every screen seen from the first
     press to the send, each once, named in one line (*Your turn · Website · cards 17, 15 → Roadmap ·
-    Website · Chapter 2*), so that "this one" and "that chapter" mean something to whoever reads it.
+    Website · Phase 2*), so that "this one" and "that phase" mean something to whoever reads it.
 15. Where it goes MUST be decided on the host, from the screens seen: when they show exactly one
     assignment, its coordinator; when they show several, or none (the overview, settings), the
-    personal session (AH-2 rule 32). With a goal's page or a chapter open, that goal or chapter is
+    personal session (AH-2 rule 32). With a goal's page or a phase open, that goal or phase is
     what was on screen, so the words go to its assignment's coordinator (AH-2 rule 64); no button
     addresses the control.
 16. What the herder said MUST go as it was said: the app does not split it, rewrite it or show it back

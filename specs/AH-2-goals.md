@@ -7,42 +7,42 @@ A goal that can't be checked turns every review into an argument about progress.
 
 ## What a goal is
 
-A goal is one line of what should be true at the end of the period, written so it can be checked by
-looking at production: **can it be demoed, yes or no.** The herder sets how long a period is: a week, a
+A goal is one line of what should be true at the end of the cycle, written so it can be checked by
+looking at production: **can it be demoed, yes or no.** The herder sets how long a cycle is: a week, a
 sprint, a cycle. "Sign-up mails reach new users" is a goal; "work on mail" is not.
 
 ## Rules
 
-1. Goals MUST live where every session reads them, in plain text, before the period starts.
+1. Goals MUST live where every session reads them, in plain text, before the cycle starts.
 2. Each goal MUST be checkable as yes or no in production. A goal that can't be MUST be rewritten
-   before a stream is started for it. A goal MAY say when it is due, as a date within its period; a
-   goal that doesn't is due at the period's end. A goal that landed shows no due date.
+   before a stream is started for it. A goal MAY say when it is due, as a date within its cycle; a
+   goal that doesn't is due at the cycle's end. A goal that landed shows no due date.
 3. Only the herder sets, changes or drops a goal. A session MAY propose a change, as a card (AH-3).
 4. A goal is done only when it can be demoed in production. Merged, built or "ready" is not done.
 5. The coordinator MUST compare each stream with its goal at every check, and for each goal not yet
    done, name the next step that gets it closer, and which stream takes it.
 6. The context sessions need to work without asking (how the code is laid out, how to test, what not
    to touch) SHOULD sit beside the goals, so a new session starts from it, not from the herder.
-7. At the end of the period, the app SHOULD show each goal as done or not, with what is left.
+7. At the end of the cycle, the app SHOULD show each goal as done or not, with what is left.
 
 ## The goals view
 
 The herder steers by goals, not by sessions. The first thing they see answers one question: will this
-period's goals be demoable, and what does each one need now? Every card, stream and report is read
+cycle's goals be demoable, and what does each one need now? Every card, stream and report is read
 against it.
 
-8. The app's first view MUST be the current period's goals. It MAY open on *Your turn* (rule 46),
+8. The app's first view MUST be the current cycle's goals. It MAY open on *Your turn* (rule 46),
    which shows what waits on the herder under its assignments and goals, with the goals view one tap
    away. In the goals view each goal shows its state, the fact today in one line, the one next step that
    moves it, and who takes that step: a stream, a person, or *nobody*, each goal shown whole and
    opening its own page with one tap (rule 67). ([desktop](../mockups/goals-view-desktop.svg),
    [phone](../mockups/goals-view-phone.svg))
-9. A goal's state MUST be one of *demoable* (its scope for this period can be shown in production now), *moving*, *waiting on
+9. A goal's state MUST be one of *demoable* (its scope for this cycle can be shown in production now), *moving*, *waiting on
    you* (a card is open for it, AH-3), *blocked* (with who or what it waits on) or *not checked*. A
    demoable goal stays *demoable* even when it still has next steps: the state says what can be shown
    today, not whether work remains.
-10. Green MUST mean *demoable* and nothing else: a goal of the period is green only when it is demoable,
-    a standing goal only when a check this period found it holds (rule 41), an ending line only when it is
+10. Green MUST mean *demoable* and nothing else: a goal of the cycle is green only when it is demoable,
+    a standing goal only when a check this cycle found it holds (rule 41), an ending line only when it is
     inked (rule 38). A goal that is moving but not demoable yet MUST NOT be green; the app gives it a colour
     of its own. Every screen that shows lights says what each colour means. States MUST be measured, not inferred. Each is read from production and from the goal's streams at
     the time it is shown. Merged is not deployed, deployed is not switched on, and switched on is not
@@ -55,39 +55,39 @@ against it.
     merge, a reply), every goal that depends on it MUST be checked again, not only the one the news
     came in on.
 12. Cards waiting on the herder MUST sit at the top of the view, or in *Your turn* beside it (rule 46),
-    each with the goal it serves, so the herder answers first what holds the period up.
+    each with the goal it serves, so the herder answers first what holds the cycle up.
 13. A next step taken by *nobody* is a gap. The coordinator MUST close it before its next check ends,
     by sending the step to a stream or by asking the herder on a card.
-14. Work handed to the herder during the period, such as an issue a colleague assigns, SHOULD appear in
+14. Work handed to the herder during the cycle, such as an issue a colleague assigns, SHOULD appear in
     the view beside the goals, with the same state, next step and who. The view is everything the
-    herder answers for in the period, not only what was planned when it started.
+    herder answers for in the cycle, not only what was planned when it started.
 
 ### Decided by the first build
 
-15. Each period has a key the herder can read (`2026-W48` for a week). Until the herder picks a
-    length, a period is a week. The herder MAY start a period by hand, for example at a sprint's
-    planning meeting. Periods SHOULD follow one another with no gaps, but a break between them, such as
+15. Each cycle has a key the herder can read (`2026-W48` for a week). Until the herder picks a
+    length, a cycle is a week. The herder MAY start a cycle by hand, for example at a sprint's
+    planning meeting. Cycles SHOULD follow one another with no gaps, but a break between them, such as
     a holiday, is allowed.
 16. *Who* takes a next step MUST be one of: a named stream, a named person, the herder, or *nobody*. A
     goal with no one written down counts as *nobody*.
 17. A goal is a gap (rule 13) when *nobody* takes its next step, unless it is demoable and has no next
     step left, or it is *waiting on you*: then its next step is the herder's answer, on a card that
-    already exists. The view MUST show how many gaps the period has.
+    already exists. The view MUST show how many gaps the cycle has.
 18. The state shown is worked out at the time it is shown, in this order:
-    - recorded as *demoable* by a check during the current period: *demoable*;
+    - recorded as *demoable* by a check during the current cycle: *demoable*;
     - a card is open that names the goal: *waiting on you*, even if the goal has not been checked yet,
       since the open card is itself measured when the view is shown;
-    - not checked during the current period: *not checked*;
+    - not checked during the current cycle: *not checked*;
     - otherwise the state the last check recorded.
     *Waiting on you* is never recorded by a check; it is read only from the open cards. What a blocked
     goal waits on is kept beside the state, not inside it.
-19. Cards that serve no goal of the current period MUST still show in the view, below the goals, in
-    three groups: a goal from another period, a card that says it serves no goal, and a card that does
+19. Cards that serve no goal of the current cycle MUST still show in the view, below the goals, in
+    three groups: a goal from another cycle, a card that says it serves no goal, and a card that does
     not say.
 
 ### Commitments
 
-A herder who works in a team does not set all of their goals alone. At the start of a period the team
+A herder who works in a team does not set all of their goals alone. At the start of a cycle the team
 agrees a plan, and the herder's part of it is a set of **commitments**: goals they promised to others.
 A commitment is still a goal, and every rule above applies to it.
 
@@ -95,11 +95,11 @@ A commitment is still a goal, and every rule above applies to it.
     came from, and MUST read it again from there when the team changes it, rather than keep its own
     copy. Rule 3 holds for the goals the herder sets alone; a commitment changes where the team
     changes it.
-21. Each commitment MUST say what will be shown at the period's demo, and it is fulfilled only when
-    that can be shown in production by then (rule 4). The demo is how the period ends, and how it
-    starts: each commitment's slide is drafted with the period's plan and filled with its proof as it
+21. Each commitment MUST say what will be shown at the cycle's demo, and it is fulfilled only when
+    that can be shown in production by then (rule 4). The demo is how the cycle ends, and how it
+    starts: each commitment's slide is drafted with the cycle's plan and filled with its proof as it
     lands (AH-15).
-22. A commitment not fulfilled at the end of the period MUST be carried into the next one or dropped
+22. A commitment not fulfilled at the end of the cycle MUST be carried into the next one or dropped
     with its reason, never left out of the next plan silently.
 
 ### Gaps that look like progress
@@ -108,11 +108,11 @@ A commitment is still a goal, and every rule above applies to it.
     given, or says that nobody is on it, MUST count as a gap (rules 13 and 17), the same as *nobody*.
 24. A goal that is not *demoable* MUST have, at the end of every check, either a stream working its
     next step that day or a card waiting on the herder. One with neither is a gap, even when no card is
-    open and nothing appears to be waiting on the herder. Every goal of the period SHOULD also have a
+    open and nothing appears to be waiting on the herder. Every goal of the cycle SHOULD also have a
     session on it, by default one per goal, which measures it and keeps its slide (AH-15) up to date; the
     coordinator MAY be that session for goals small enough.
-25. Work handed to the herder during the period (rule 14) SHOULD be resolved within a working day and
-    MUST be resolved within the period: done, dropped or rescoped. The one exception is a postponement
+25. Work handed to the herder during the cycle (rule 14) SHOULD be resolved within a working day and
+    MUST be resolved within the cycle: done, dropped or rescoped. The one exception is a postponement
     with its reason, written where the work itself lives so that whoever handed it over can read it.
     An item older than a working day with none of these is a gap.
 
@@ -123,7 +123,7 @@ an **assignment**, with its own people expecting things, its own rhythm and its 
 is one person across all of them.
 
 26. An assignment MUST have a name and say who expects what of the herder in it. It MUST have its own
-    period length (rule 15): a week by default, two weeks or a month where the work runs slower.
+    cycle length (rule 15): a week by default, two weeks or a month where the work runs slower.
 27. Every goal MUST belong to one assignment, named on the goal itself or by a heading over a group of
     goals. With one assignment, every goal belongs to it.
 28. Each assignment MUST have its own coordinator (AH-1), which acts only on that assignment's goals.
@@ -131,7 +131,7 @@ is one person across all of them.
 29. An assignment's light MUST be taken from its goals: the reddest light among them, and no light
     while it has no goals. It is never set by hand.
 30. The app MUST let the herder narrow its views to one assignment, and show all of them together
-    (*All*). A switch at the top SHOULD show each assignment's light, its period length and how many
+    (*All*). A switch at the top SHOULD show each assignment's light, its cycle length and how many
     cards wait on the herder for it.
 31. What the herder says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
@@ -158,7 +158,7 @@ is one person across all of them.
 35. The answer MUST go to the personal session. Before it writes or asks anything, it MUST look at what
     is already on the computer: the sessions running, the folders they work in, and those folders'
     recent history. Then it writes the personal context, one record per assignment, the current
-    chapter's ending lines (rule 37) and the period's goals, and asks only what a look could not answer.
+    phase's ending lines (rule 37) and the cycle's goals, and asks only what a look could not answer.
 36. The app MUST play back what was understood as one ordinary card (AH-3): *Are these your three
     assignments?*, with one short row per assignment in its note (what it is, how often it plans and
     where, where its work comes in), what it is unsure of marked, and *Yes, start them* as its answer.
@@ -168,41 +168,41 @@ is one person across all of them.
     as each coordinator's own cards, one at a time. Then the app MUST show the sessions it found, each
     under the goal it works on, and those on no goal apart. Nothing is moved or restarted to do this.
 
-### Chapters
+### Phases
 
-37. An assignment MAY have **chapters**: stretches of several periods, each with **ending lines**, what
-    will be true at its end. An assignment that plans in no chapters has none, and nothing is missing.
+37. An assignment MAY have **phases**: stretches of several cycles, each with **ending lines**, what
+    will be true at its end. An assignment that plans in no phases has none, and nothing is missing.
 38. An ending line MUST show as *in pencil* until it is true in production (rule 4), and then as
     *inked*. Only a check that measured it inks a line.
-39. A chapter's end date holds; when the work will not fit, scope is cut, and each cut line is kept with
-    its reason. Near a chapter's end the coordinator SHOULD draft the next chapter's ending lines in
+39. A phase's end date holds; when the work will not fit, scope is cut, and each cut line is kept with
+    its reason. Near a phase's end the coordinator SHOULD draft the next phase's ending lines in
     pencil, for the herder or their team to agree.
 
 ### Standing goals
 
-40. Beside the period's goals an assignment MAY hold **standing goals**: levels kept all the time, such
+40. Beside the cycle's goals an assignment MAY hold **standing goals**: levels kept all the time, such
     as quality, how fast issues are answered, or cost. Each MUST name the loop or check that holds it.
-41. Standing goals MUST show in the goals view like a theme of the period, measured like any goal
+41. Standing goals MUST show in the goals view like a theme of the cycle, measured like any goal
     (rule 10). A standing goal that is broken MUST light red. Goals that come back, and goals kept for a while,
     are in the same model (rules 73 to 80).
 
-### The plan for the next period
+### The plan for the next cycle
 
-42. Near a period's end the coordinator SHOULD draft the next period's goals in pencil: what will not
-    be done this period, the chapter's open lines, and new asks. Each drafted goal MUST say where it
-    came from: *carried*, *chapter line* or *new ask*. The period's demo deck is drafted in the same
+42. Near a cycle's end the coordinator SHOULD draft the next cycle's goals in pencil: what will not
+    be done this cycle, the phase's open lines, and new asks. Each drafted goal MUST say where it
+    came from: *carried*, *phase line* or *new ask*. The cycle's demo deck is drafted in the same
     pass (AH-15 rule 15).
 43. The draft MUST come to the herder as one card, with its demo deck (AH-15 rule 15): use this plan
-    and this demo for the next period? A change is said
+    and this demo for the next cycle? A change is said
     on that card, not edited in a form. A commitment still changes where the team changes it (rule
-    20). Until the herder uses it, a drafted goal is not a goal of the period: it has no light, raises
+    20). Until the herder uses it, a drafted goal is not a goal of the cycle: it has no light, raises
     no gap and no card names it. Using it MUST NOT replace or change a goal the herder already set for
-    that period. A new draft replaces the open card; there is never more than one per assignment and
-    period.
+    that cycle. A new draft replaces the open card; there is never more than one per assignment and
+    cycle.
 
 ### People
 
-44. The app MAY offer a view of the period by person: each person's goals across hats (rule 68), with
+44. The app MAY offer a view of the cycle by person: each person's goals across hats (rule 68), with
     their lights, so an owner who carries too much stands out.
 45. A goal held up by another team or an outside sign-off MUST say so on its row (*outside*), with who
     chases it and since when. While someone chases it, waiting outside is not a gap and its light SHOULD
@@ -253,15 +253,15 @@ question is the only loud thing on it.
     when it truly needs them, as a question with real answers. Work shared with the herder is written
     as *we* (*Shall we prepare Friday's session together now?*); work the session already did says so
     (*I've prepared Friday's session. Go through it now?*). A step and a card are written in plain
-    words for the herder: no period keys (*W51*), no notes the session wrote to itself (*carry into*,
+    words for the herder: no cycle keys (*W51*), no notes the session wrote to itself (*carry into*,
     *per the invite*), and days as days.
 53. The count on Your turn MUST count everything waiting, whatever the screen is narrowed to.
 
 ### This week and the Roadmap
 
-54. The goals view (*This week*) is the period's demo deck (AH-15 rule 17); its status slide is the
+54. The goals view (*This week*) is the cycle's demo deck (AH-15 rule 17); its status slide is the
     overview this rule describes. It SHOULD show one block per assignment, in the switch's order, an
-    assignment with no goal this period included; each goal one row, shown whole: its light, its title
+    assignment with no goal this cycle included; each goal one row, shown whole: its light, its title
     never cut short, the fact today, its next step and who takes it (**you** on a step that waits on
     the herder, *no agent on it* when nothing moves it, or what it waits on outside), how many cards
     wait on it, and whether it has a proof (rule 57). The row MUST say it is a goal and when it is due
@@ -275,9 +275,9 @@ question is the only loud thing on it.
     nobody takes (rule 17). Blocks stand side by side, three at most, then wrap downwards, never sideways. A goal's place
     in its block MUST be kept with the goal, where it lives (rule 1), and kept when the goal is
     rewritten (rule 64), so Your turn and This week show it in the same place.
-55. The chapters (rule 37) MAY show as a *Roadmap*, under *Experimental* until it is useful (AH-19 rule 1): one lane per assignment, months across the top,
-    today as a line, the current chapter as a solid bar and a drafted next chapter as a dashed one. A
-    chapter whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
+55. The phases (rule 37) MAY show as a *Roadmap*, under *Experimental* until it is useful (AH-19 rule 1): one lane per assignment, months across the top,
+    today as a line, the current phase as a solid bar and a drafted next phase as a dashed one. A
+    phase whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
     goes to the assignment's coordinator. ([mock-up](../mockups/roadmap-desktop.svg))
 56. File names, paths and citations the sessions write for each other MUST NOT show on a screen meant
     for the herder. They are for the agents. A card is named by its number, which opens it, never by
@@ -288,7 +288,7 @@ question is the only loud thing on it.
 57. Each goal SHOULD hold its proof: where it shows in production, and a screenshot or a link. A goal
     has *landed* when it is demoable and has a proof. The demo (rule 21) plays the goals that landed,
     then lists the rest as carried or with no proof yet. The proof is the agents' evidence, and it fills
-    the goal's slide in the period's demo deck (AH-15 rule 8). The app shows each proof on its slide
+    the goal's slide in the cycle's demo deck (AH-15 rule 8). The app shows each proof on its slide
     and presents the deck; it sends nothing to anyone. When the work needs showing to another audience
     (a client, the whole company, a recording), that is a deliverable of its own, prepared the same way
     and taking its slides from the deck (AH-15 rules 21 to 24); nothing goes to anyone before the herder
@@ -310,7 +310,7 @@ read from. No invite is needed, and the first on a team does the same as everyon
 59. The team's place MUST be read only. The app and every session MUST NOT create, change, move or
     link anything there, and MUST NOT require a folder or a file of the app's own in it. A copied
     repository is brought up to date by the app regularly, only where that needs no merge; the app MUST
-    NOT commit, push or merge there. The agents' goals, assignments, chapters, proof and the herder's
+    NOT commit, push or merge there. The agents' goals, assignments, phases, proof and the herder's
     own records stay in the herder's own place (rule 1).
 60. The app MUST find which files the team plans in by what is in them (weeks or sprints, goals,
     objectives, a roadmap, next steps), not by fixed names, and ask the herder once, as one ordinary
@@ -318,7 +318,7 @@ read from. No invite is needed, and the first on a team does the same as everyon
     here?* The answer is kept as where the team plans; any other answer goes to the personal session,
     which keeps the files the herder named. Every check MUST read those files again, so what a
     teammate changes there reaches the agents by the next check.
-61. Every goal, chapter or assignment taken from the team's files MUST say the line it was read from
+61. Every goal, phase or assignment taken from the team's files MUST say the line it was read from
     (the file, and whose or which section: *read from plan.md, Mia, week 50*), kept with it, and
     the agents' picture line SHOULD show it (rule 63).
 62. When the herder corrects something read from the team's files (rule 64), the agents MUST put their
@@ -331,20 +331,20 @@ read from. No invite is needed, and the first on a team does the same as everyon
 
 The goals, the Roadmap and every state on them are written by the agents: they are what the sessions
 understood, not what the herder holds in their head (AH-0). The herder's main way to steer is to say
-where that picture is wrong. They say it by talking, with the goal or chapter open, the way they say
+where that picture is wrong. They say it by talking, with the goal or phase open, the way they say
 everything else (AH-8 rule 12); no goal carries buttons of its own for it.
 ([goal's page](../mockups/goal-page-phone.svg), [correcting by talking](../mockups/goal-page-talking-phone.svg))
 
-63. A goal's page (rule 67), and each chapter on the Roadmap, MUST show one quiet line: that it is the
+63. A goal's page (rule 67), and each phase on the Roadmap, MUST show one quiet line: that it is the
     agents' picture, who wrote it, and when it was last checked (*The agents' picture · written by the
     coordinator · checked 10:48 today*), or that it has not been checked yet. The app MUST NOT present
     the agents' picture as the herder's own words, and MUST NOT ask the herder to confirm goals or
-    chapters one by one: no *Looks right* or *That's not right* under a goal or a chapter.
-64. With a goal's page or a chapter open, the talk control MUST say it is about that goal or chapter
+    phases one by one: no *Looks right* or *That's not right* under a goal or a phase.
+64. With a goal's page or a phase open, the talk control MUST say it is about that goal or phase
     (*Hold or tap to talk about Sign-up mails reach new users*), and what the herder says goes to the
-    coordinator of that goal's assignment (rule 31), with that goal or chapter as what was on screen,
+    coordinator of that goal's assignment (rule 31), with that goal or phase as what was on screen,
     whatever else the herder looked at while talking (AH-8 rule 15). The coordinator MUST take the
-    herder's words as how it really is: rewrite the goal or chapter to match where it lives (rule 1),
+    herder's words as how it really is: rewrite the goal or phase to match where it lives (rule 1),
     put right what rested on the old picture (next steps, streams, open cards, ending lines), and say
     what changed, on the goal. When it cannot tell what the herder means, it asks one card. A
     correction is the herder changing their own goal (rule 3), so it needs no further card to be agreed,
@@ -354,7 +354,7 @@ everything else (AH-8 rule 12); no goal carries buttons of its own for it.
     turn, under that goal (*Is "Reports page loads in 2 s" still this week's goal?*), with what it saw.
     It MUST NOT raise a card asking whether all the goals are right, nor ask about a goal it has no
     doubt about. ([mock-up](../mockups/your-turn-goal-question-phone.svg))
-66. Who wrote a goal or a chapter MUST be kept with it: the coordinator, the herder, the personal
+66. Who wrote a goal or a phase MUST be kept with it: the coordinator, the herder, the personal
     session or a named session. With nothing kept, the line leaves the writer out; the app never
     guesses one.
 
@@ -363,10 +363,10 @@ everything else (AH-8 rule 12); no goal carries buttons of its own for it.
 67. Every goal MUST open its own page with one tap, on every screen (AH-8 rule 18). The page opens
     with the goal's slide (AH-15 rule 17), or a deliverable's with its overview slide (AH-15 rule 23),
     and shows, under it, its state and assignment and the quiet line (rule 63): what done looks
-    like; why it matters this period; its state now as measured, and when it was checked (rule 10);
+    like; why it matters this cycle; its state now as measured, and when it was checked (rule 10);
     the next step and who takes it; the streams on it, each of which opens as AH-12 rule 3 says; its open cards,
-    each of which can be opened to answer it; its proof (rule 57); and where it came from (the period's
-    plan, carried over, a chapter's line or a new ask). A section the goal's files say nothing about
+    each of which can be opened to answer it; its proof (rule 57); and where it came from (the cycle's
+    plan, carried over, a phase's line or a new ask). A section the goal's files say nothing about
     MUST be left out, never filled in by the app. ([phone](../mockups/goal-page-phone.svg),
     [desktop](../mockups/goals-view-desktop.svg))
 
@@ -377,7 +377,7 @@ also does leadership work, an engineer who also mentors. These are hats. Assignm
 job or client (rules 26 to 31); hats share one.
 
 68. An assignment MAY hold **hats**. A hat has a name, its own goals and its own sources and places, and
-    shares the assignment's coordinator, its period and the levels above it (AH-16). A goal with no hat
+    shares the assignment's coordinator, its cycle and the levels above it (AH-16). A goal with no hat
     belongs to the first one.
 69. The app MUST let the herder narrow This week, Your turn and Why to one hat, or show all of them,
     the way the switch narrows to one assignment (rule 30).
@@ -392,37 +392,37 @@ job or client (rules 26 to 31); hats share one.
 
 ### Rhythms: goals that come back
 
-Some goals are not one period's. The books are ready for the accountant every month, the tax return is
+Some goals are not one cycle's. The books are ready for the accountant every month, the tax return is
 filed every year, the newsletter goes out every week, and some levels are kept all the time or only
-for a while. They are goals in the same model as the period's, with one more line: how often they
+for a while. They are goals in the same model as the cycle's, with one more line: how often they
 come back.
 
-73. Every goal MUST have a **rhythm**: `week` (the period's own goal; the default, so a period file
+73. Every goal MUST have a **rhythm**: `week` (the cycle's own goal; the default, so a cycle file
     from before rhythms reads unchanged), `month`, `quarter`, `year`, `always`, `as it comes` (kept like
     `always`, for what comes up when it comes up), or `until <date>` (kept until that day, then over).
 74. A goal that comes back (`week`, `month`, `quarter`, `year`) MUST say when each **round** is due
     inside its week, month, quarter or year (`due`: *Fri*, *10th*, *last*, *March*, *15 April*,
     *Q-end*); one that says nothing is due on the last day. It MAY say what each round is called
-    (*{last month}'s books are ready*); else a round is called by its period and the goal (*December:
+    (*{last month}'s books are ready*); else a round is called by its cycle and the goal (*December:
     the books are ready*).
 75. Goals that come back, and those kept `always` or `until` a date, MUST live in one plain-text file
-    beside the period's goals, read by every session like them (rule 1): one heading per goal, the
-    same lines as a period's goal, plus `rhythm`, `due` and the optional lines below.
-76. When the period that holds a round's due date has come, or the round is late, the app MUST write
-    that round into the period's goals as an ordinary goal, linked to the goal it came from and with its
+    beside the cycle's goals, read by every session like them (rule 1): one heading per goal, the
+    same lines as a cycle's goal, plus `rhythm`, `due` and the optional lines below.
+76. When the cycle that holds a round's due date has come, or the round is late, the app MUST write
+    that round into the cycle's goals as an ordinary goal, linked to the goal it came from and with its
     due date, and MUST write it exactly once: it records the last round written beside the goal, and a
-    period that already holds the round gets it no second time. From then on the coordinator checks it
-    like any goal of the period (rules 4, 5, 10). Rounds are the app's to write, never a session's.
+    cycle that already holds the round gets it no second time. From then on the coordinator checks it
+    like any goal of the cycle (rules 4, 5, 10). Rounds are the app's to write, never a session's.
 77. An `always` or `as it comes` goal, and an `until` goal before its day, MUST be measured at every full check in place,
     like a standing goal (rules 40, 41). An `until` goal past its day MUST NOT be shown or checked.
 78. A goal MAY name an **app** (`app`): another app on the same computer whose work it covers, such as a
     bookkeeping app for the books. That app's cards that name no goal MUST count under the goal, in This
     week and in Your turn. The app that asked a card still acts on it (AH-5); naming it only places it.
 79. A goal MAY say where it came from (`from`): `ticked` on a list of what the herder wants help with,
-    `said` by the herder, or `carried` from a period before (rule 42).
-80. The goals view SHOULD group goals by rhythm where it lists more than the period's own: *This week*,
+    `said` by the herder, or `carried` from a cycle before (rule 42).
+80. The goals view SHOULD group goals by rhythm where it lists more than the cycle's own: *This week*,
     *Every month*, *Every quarter*, *Every year*, *All the time*, *As it comes*, *Until <date>*. A round written into
-    the period carries its rhythm, so a period's row MAY say it comes back (*Every month*).
+    the cycle carries its rhythm, so a cycle's row MAY say it comes back (*Every month*).
 
 The file, as the reference app writes it (`Notes/goals/standing.md`):
 
@@ -480,11 +480,11 @@ with the goal open, and asked about only when the agents are unsure.
 
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
-- Is a week the right period for every kind of work, and how do goals that span several periods break
+- Is a week the right cycle for every kind of work, and how do goals that span several cycles break
   down?
 - When several herders share a team, should each see the others' goals, and who may move a goal from
   one herder to another?
-- Should an assignment's chapters follow the team's own phases when the team has them, and how is a
+- Should an assignment's phases follow the team's own phases when the team has them, and how is a
   phase that starts with a vote shown before the vote is in?
 - Is a working day the right clock for handed-over work (rule 25) everywhere, or should the herder set
   it per source?
@@ -492,10 +492,12 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   (rules 58 to 62)? Should teammates share anything beyond the team's own files (who took which
   stream), and where, without writing into the team's place?
 - When the agents are unsure about several goals at once (rule 65), should they still ask one card per goal,
-  or one card for the period?
+  or one card for the cycle?
 
 ## Changes
 
+- v0.33: *cycle* for the repeating stretch (was *period*), *phase* for a step of the roadmap (was
+  *chapter*), in every rule.
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 81); each stream runs its own loop (82).

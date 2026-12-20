@@ -4,7 +4,7 @@
   <text x="20" y="28" font-size="14" font-weight="600" fill="#222" text-anchor="start">1. Idle: one control in the tab bar, on every screen</text>
   <rect x="20" y="40" width="390" height="400" rx="24" fill="#fff" stroke="#444" stroke-width="2"/>
   <rect x="36" y="60" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
-  <text x="50" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Chapter 2</text>
+  <text x="50" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Phase 2</text>
   <rect x="36" y="132" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
   <line x1="21" y1="344" x2="409" y2="344" stroke="#bbb" stroke-width="1"/>
   <rect x="49.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
@@ -24,7 +24,7 @@
   <text x="440" y="28" font-size="14" font-weight="600" fill="#222" text-anchor="start">2. Recording: tapped (or held); the screens stay usable</text>
   <rect x="440" y="40" width="390" height="400" rx="24" fill="#fff" stroke="#444" stroke-width="2"/>
   <rect x="456" y="60" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
-  <text x="470" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Chapter 2</text>
+  <text x="470" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Phase 2</text>
   <rect x="456" y="132" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
   <rect x="448" y="298" width="374" height="40" rx="20" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
   <circle cx="468" cy="318" r="5" fill="#444" stroke="#444" stroke-width="1"/>
@@ -53,7 +53,7 @@
   <text x="654" y="323" font-size="11" font-weight="normal" fill="#777" text-anchor="start">This screen</text>
   <path d="M744 322 L744 312 Q744 308 748 308 Q752 308 752 312 L752 323 Q752 327 748 327 Q744 327 744 323" stroke="#444" stroke-width="1.5" fill="none"/>
   <text x="792" y="324" font-size="16" font-weight="normal" fill="#777" text-anchor="middle">✕</text>
-  <text x="456" y="286" font-size="10" font-weight="normal" fill="#777" text-anchor="start">Seen: Your turn · Website · #17 → Roadmap · Website · Chapter 2</text>
+  <text x="456" y="286" font-size="10" font-weight="normal" fill="#777" text-anchor="start">Seen: Your turn · Website · #17 → Roadmap · Website · Phase 2</text>
   <line x1="441" y1="344" x2="829" y2="344" stroke="#bbb" stroke-width="1"/>
   <rect x="469.0" y="360" width="20" height="16" rx="4" fill="#fff" stroke="#444" stroke-width="1"/>
   <text x="479.0" y="396" font-size="11" font-weight="normal" fill="#777" text-anchor="middle">Your turn</text>
@@ -71,7 +71,7 @@
   <text x="860" y="28" font-size="14" font-weight="600" fill="#222" text-anchor="start">3. Stopped: the recording is kept, not sent</text>
   <rect x="860" y="40" width="390" height="400" rx="24" fill="#fff" stroke="#444" stroke-width="2"/>
   <rect x="876" y="60" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
-  <text x="890" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Chapter 2</text>
+  <text x="890" y="96" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Roadmap · Website · Phase 2</text>
   <rect x="876" y="132" width="358" height="60" rx="10" fill="#f2f2f2" stroke="#bbb" stroke-width="1"/>
   <rect x="868" y="254" width="140" height="30" rx="15" fill="#fff" stroke="#bbb" stroke-width="1"/>
   <text x="880" y="274" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Attached: This screen</text>
