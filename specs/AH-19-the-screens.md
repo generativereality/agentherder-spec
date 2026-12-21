@@ -61,6 +61,18 @@ way every day, where they worked.
 11. *Activity* shows every session at a glance (AH-1 rules 13 to 15). What came in is in *Follow-up*
     (rule 9), not here.
 
+### Inside another app
+
+12. An app that carries the person's work among other things (a host app: a household app with a
+    *Your work* part, say) MAY replace the assignment switch (AH-2 rule 30) with its own navigation,
+    such as a sidebar or a phone menu, when that navigation offers *All* and each assignment, with the
+    assignment's light and how many cards wait on the person for it.
+13. Inside one assignment, a host app MAY show these screens as tabs across the top instead of a menu,
+    in the order of rule 1, with *Present* on *This week*. The hats picker (rule 3) then MAY sit at the
+    top right, and shows only when that assignment has more than one hat. Everything else here holds:
+    the same screens on the phone and the desktop (rule 2), the talk control on every screen, and what
+    the person says going to the coordinator of the assignment in view (AH-2 rule 31).
+
 ## Adopting AH-19
 
 means your app is laid out around the week's demo: the deck first, then today, what waits on the
@@ -75,6 +87,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.45: inside another app (rules 12 and 13): a host app may replace the assignment switch with its
+  own navigation, and show the screens as tabs inside an assignment.
 - v0.42: Follow-up is one list in time order of what the person said and what came in for them from
   other people (rule 9); Activity is sessions only (11).
 - v0.25: first draft, the screens of an app run this way every day, written in as the intended design.

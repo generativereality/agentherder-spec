@@ -136,7 +136,8 @@ Roles within one assignment are hats (rules 68 to 72), not assignments.
     while it has no goals. It is never set by hand.
 30. The app MUST let the person narrow its views to one assignment, and show all of them together
     (*All*). A switch at the top SHOULD show each assignment's light, its cycle length and how many
-    cards wait on the person for it.
+    cards wait on the person for it. An app that carries the person's work among other things MAY put
+    its own navigation in the switch's place (AH-19 rule 12).
 31. What the person says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
     15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
@@ -562,6 +563,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.45: an app that carries the person's work among other things may put its own navigation in the
+  assignment switch's place (rule 30, AH-19 rule 12).
 - v0.44: an assignment is any party that expects things of the person, their own life and family
   included (rules 26, 84); life may have no cycle: its goals come back or are kept, its rounds land in
   the week of their due date, and what is read for it stays out of work places like a private hat's.
