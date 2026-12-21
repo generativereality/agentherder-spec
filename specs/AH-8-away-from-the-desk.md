@@ -133,7 +133,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.35: the talk control never opens a sheet or a modal: the herder talks while moving through the
+- v0.38: the talk control never opens a sheet or a modal: the herder talks while moving through the
   whole app; on a phone it is a mic in the tab bar or a box directly above it (rule 12).
 - v0.25: the same views are the menu of AH-19 (rule 18).
 - v0.23: the host writes down speech in any language the herder speaks, mixed languages
