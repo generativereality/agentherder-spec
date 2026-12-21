@@ -32,7 +32,7 @@
   <text x="216" y="366" font-size="18" font-weight="600" fill="#222" text-anchor="start">Pricing page shows the yearly plan</text>
   <text x="720" y="366" font-size="15" font-weight="normal" fill="#777" text-anchor="start">live, checkout tested with a test card</text>
   <circle cx="192" cy="397" r="9" fill="#444"/>
-  <text x="216" y="402" font-size="18" font-weight="600" fill="#222" text-anchor="start">Course chapter 3 has its quiz</text>
+  <text x="216" y="402" font-size="18" font-weight="600" fill="#222" text-anchor="start">Course phase 3 has its quiz</text>
   <text x="720" y="402" font-size="15" font-weight="normal" fill="#777" text-anchor="start">live, 12 people took it</text>
   <circle cx="192" cy="433" r="9" fill="#fff" stroke="#444" stroke-width="1.5"/><path d="M183 433 A9 9 0 0 0 201 433 Z" fill="#444"/>
   <text x="216" y="438" font-size="18" font-weight="600" fill="#222" text-anchor="start">Phone app on the store</text>
