@@ -24,6 +24,10 @@ The specs behind the Agent Herder app, an app for keeping track of your goals an
 | AH-17 | [Quota](specs/AH-17-quota.md) |
 | AH-18 | [Rulings](specs/AH-18-rulings.md) |
 | AH-19 | [The screens](specs/AH-19-the-screens.md) |
+| AH-20 | [What every session can do](specs/AH-20-what-every-session-can-do.md) |
+
+One set of skills that follows these specs, for Claude Code, is the `agentherder` plugin in
+[generativereality/plugins](https://github.com/generativereality/plugins).
 
 Plain wireframes of the screens the specs describe are in [mockups](mockups/), each linked from the
 rules it illustrates.

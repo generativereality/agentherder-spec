@@ -68,6 +68,10 @@ round. A herder looks at all of their agents at once and decides; the moving alo
     stale, never as current.
 17. Below the boxes, Activity SHOULD list the sources the coordinators read (AH-11), when each was
     last read, and why a read failed.
+18. Activity MUST show the standing loops (AH-9 rules 10 to 16): each with its session, the goal it
+    holds, its times and events, its last and next run, a line waiting for a session at work, a loop that is
+    stuck with since when (AH-9 rule 16), and a loop with no session as gone. The herder MUST be able to change a loop's time or instruction or turn it
+    off, by talking or in its row, and slow every loop at once (AH-17 rule 13).
 
 ## Adopting AH-1
 
@@ -84,6 +88,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.34: Activity shows the standing loops, and the herder changes or turns one off there (rule 18).
 - v0.25: every app has *Activity* (rule 13, AH-19).
 - v0.21: the title is *Your agents*, was *The herd*; wording only.
 - v0.20: Activity shows each session's folder, plan and goals, told against queued, the sources read

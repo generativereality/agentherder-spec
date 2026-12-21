@@ -3,8 +3,8 @@
 **Status:** draft · **Since:** v0.18
 
 **Why.** Agents can be busy all week on work nobody would choose if they saw what it serves. The goals
-view says whether the period's goals will be demoable; it does not say why those goals and not others.
-The levels above them (what the company, the unit, the team's initiatives and its current chapter want)
+view says whether the cycle's goals will be demoable; it does not say why those goals and not others.
+The levels above them (what the company, the unit, the team's initiatives and its current phase want)
 are already written down by the team, for people. When the agents read them and link every goal, card
 and session up to them, the herder can see in one place why each piece of work exists, and which work
 has no why at all. That is where steering starts: a session with no why is a thing to talk about, or to
@@ -12,18 +12,18 @@ stop.
 
 ## Words
 
-- **Levels:** what the work serves, above the period's goals, as the team names them: for example the
-  company's priorities, a business unit's, the team's initiatives, the current chapter's lines and the
-  team's own goals for the period. The names and the number of levels are the team's, not the app's.
+- **Levels:** what the work serves, above the cycle's goals, as the team names them: for example the
+  company's priorities, a business unit's, the team's initiatives, the current phase's lines and the
+  team's own goals for the cycle. The names and the number of levels are the team's, not the app's.
 - **Serves:** the link from one thing to the one level above it that it is for.
-- **Unlinked:** a goal of the period, or a running session, that serves nothing.
+- **Unlinked:** a goal of the cycle, or a running session, that serves nothing.
 
 ## Rules
 
 ### Where the levels come from
 
 1. The levels MUST be read from the team's own documents, in the team's place (AH-2 rules 58 to 61),
-   the way the period's goals are: the coordinator finds them by what is in them, and needs no file of
+   the way the cycle's goals are: the coordinator finds them by what is in them, and needs no file of
    the app's own there. What it read is the agents' picture of the levels, kept in the herder's own place
    (AH-2 rule 1) beside the goals, and each level in it MUST say the line it was read from: the
    document, the section and the version read.
@@ -39,8 +39,8 @@ stop.
 
 ### The links
 
-6. Every goal of the period MUST say what it serves, one level up. So does every level, up to the top.
-   The coordinator writes the links when it drafts the period's goals (AH-2 rule 42), and every check
+6. Every goal of the cycle MUST say what it serves, one level up. So does every level, up to the top.
+   The coordinator writes the links when it drafts the cycle's goals (AH-2 rule 42), and every check
    (AH-10) finds the goals and levels that serve nothing, or name what is not there.
 7. Cards serve their goal (AH-3 rule 7) and sessions serve the goals that name them (AH-1 rule 11); they
    need no link of their own.
@@ -50,7 +50,7 @@ stop.
 
 ### The view
 
-9. The app MUST offer a *Why* view (AH-19 rule 10): one tree from the top level down through the period's goals to
+9. The app MUST offer a *Why* view (AH-19 rule 10): one tree from the top level down through the cycle's goals to
    their open cards and the sessions working on them. Selecting any card shows its whole chain up to the
    top.
 10. Every running session MUST show in Why. A session no goal names shows as unlinked, under its own
