@@ -3,19 +3,19 @@
 **Status:** draft · **Since:** v0.1
 
 **Why.** A line in a chat is enough for "merge" or "send", and not for a decision that needs context
-to make at a high level. The review page is what lets the herder decide such things quickly, on any
+to make at a high level. The review page is what lets the person decide such things quickly, on any
 screen, without opening the code.
 
 ## What a review page is
 
 A document a session writes for one decision, in Markdown, kept with the sessions' files beside its card.
-It opens with the decision and the recommendation, then gives the herder just enough to agree or
+It opens with the decision and the recommendation, then gives the person just enough to agree or
 disagree. The live things it rests on (a pull request, the running site, a dashboard) are links inside
 it, never the page itself. ([mock-up](../mockups/review-page.svg))
 
 It is the session's work as much as the work it asks about. A card says what is asked; the review page
 holds everything needed to answer it well: the recommendation, the evidence and context behind it, the
-alternatives, and what each answer leads to. The herder opens it from the card, wherever they are, and
+alternatives, and what each answer leads to. The person opens it from the card, wherever they are, and
 answers there.
 
 ## Rules
@@ -25,13 +25,13 @@ answers there.
 2. The page MUST open with what is being decided and the recommended answer, in a few lines.
 3. It MUST say what was done, what was checked and how (a test that ran, a screenshot, a link to the
    live thing), and what was *not* done. A claim the session did not check MUST be marked as unchecked.
-4. When there are options, each MUST be whole: something the herder can pick as it stands, never parts
+4. When there are options, each MUST be whole: something the person can pick as it stands, never parts
    to assemble. The recommended one comes first, then two or three real alternatives.
 5. Each option SHOULD say what it costs (money, time, what it rules out).
 6. The page MUST read well on a phone: narrow screens, images small enough to load on a mobile
    connection, every link full and tappable.
-7. The page MUST NOT need the herder to run anything, sign in to a tool or read code to decide.
-8. The herder MUST be able to answer the card from the page itself, with the card's answers and the
+7. The page MUST NOT need the person to run anything, sign in to a tool or read code to decide.
+8. The person MUST be able to answer the card from the page itself, with the card's answers and the
    card's own box (AH-3 rule 13), and *Something's off?*, which takes a passage selected on the page
    with it, quoted (AH-14 rules 1 and 5). The page MUST stay open while the screen behind it updates
    (AH-8 rule 19).
@@ -41,10 +41,10 @@ answers there.
 9. When a decision needs more than the card's note to be taken well, the session MUST write a review
    page before it asks, and the card MUST carry it. That is at least: approving a plan, a draft, a
    message or a page for others, or a piece of finished work; choosing between options; a choice built
-   on a comparison or a table; and anything the herder would otherwise have to go and look at
+   on a comparison or a table; and anything the person would otherwise have to go and look at
    somewhere else (a pull request, a branch, a file, a filled-in form, a live site) in order to judge.
 10. A link to a pull request, a branch, a file or a folder is not a review page. The page MUST carry
-    what the herder needs from it (what changed, the text, the screenshot), with the link beside it for
+    what the person needs from it (what changed, the text, the screenshot), with the link beside it for
     anyone who wants to go further.
 11. A card that asks such a decision without a review page is a defect, like a card without its
     question. An app SHOULD refuse such a card when it is asked, saying what is missing, for example
@@ -55,7 +55,7 @@ answers there.
 
 12. Beyond rules 2 to 5, the page MUST hold the context the decision rests on, not only point to it:
     the facts and numbers, the source's own words quoted with where they came from, screenshots or
-    pictures of what is judged. A link takes the herder further; it is never the only way to see the
+    pictures of what is judged. A link takes the person further; it is never the only way to see the
     evidence.
 13. The page MUST say what each answer the card offers leads to: what the agents do next on it, what it
     costs, and what cannot be undone.
@@ -70,7 +70,7 @@ answers there.
     is shown (a sheet or modal over the card, a view inside the app, its own window, or a web page) is
     the app's choice. It MUST NOT need a browser sign-in, a file path or a desktop to open. The app
     MUST show the page itself, formatted, never a live site in its place; a link inside it opens in the
-    herder's browser while the card stays open to be answered.
+    person's browser while the card stays open to be answered.
 16. The page travels with its card, the way the card's other parts do: through the platform's cloud, a
     relay (AH-13) or the host itself, with the pictures it shows, within rule 6's sizes. A screen that
     has the card but not its page yet MUST say the page is on its way, not show the card as if it had

@@ -9,91 +9,96 @@ app that follows it, adopt part of it in an app they already have, or propose a 
 
 ## What the app shows is the agents' picture
 
-The goals, the roadmap and the status an app following these specs shows are not the herder's plan as
-the herder holds it. They are what the agents understood: the context its sessions have, written by them
-and mirrored back. A large part of the herder's work is keeping that picture true: saying *no, you misunderstood
+The goals, the roadmap and the status an app following these specs shows are not the person's plan as
+the person holds it. They are what the agents understood: the context its sessions have, written by them
+and mirrored back. A large part of the person's work is keeping that picture true: saying *no, you misunderstood
 this, the goals this week are these*, and telling the agents when things change, until the picture
 matches what is real and the sessions can do their work accurately. So a goal's page and the roadmap
-say whose picture they are, who wrote them and when they were last checked. The herder corrects them
-the way they say everything else: by talking, with the goal or chapter open, and the agents rewrite it
+say whose picture they are, who wrote them and when they were last checked. The person corrects them
+the way they say everything else: by talking, with the goal or phase open, and the agents rewrite it
 and say what changed. Nobody confirms goals one by one; the agents ask only when it is unsure (AH-2
 rules 63 to 67).
 
-## The period starts with its demo
+## The cycle starts with its demo
 
-A period's goals are drafted as the demo that will end it: a status slide with every goal, and one
+A cycle's goals are drafted as the demo that will end it: a status slide with every goal, and one
 slide per goal saying what will be shown in production. The deck is how the goals' state is shown, so
-the agents' loop runs through the goals and the deck together. All through the period the agents work to fill
-those slides with real proof, and the empty ones are the gaps. At the end the herder presents the deck
-from the app, and the next period's deck is drafted, carrying what didn't land. The same loop
-prepares any meeting, slides or material the herder asks for: what will be shown is drafted first,
-filled with proof up to the deadline, then presented or sent once the herder says yes (AH-15).
+the agents' loop runs through the goals and the deck together. All through the cycle the agents work to fill
+those slides with real proof, and the empty ones are the gaps. At the end the person presents the deck
+from the app, and the next cycle's deck is drafted, carrying what didn't land. The same loop
+prepares any meeting, slides or material the person asks for: what will be shown is drafted first,
+filled with proof up to the deadline, then presented or sent once the person says yes (AH-15).
 
 ## The screens
 
-An app that adopts these specs is a handful of screens around one loop: the period's goals, shown as the
-deck that will be demoed (AH-15), what waits on the herder, and what came of what they said. Their order
+An app that adopts these specs is a handful of screens around one loop: the cycle's goals, shown as the
+deck that will be demoed (AH-15), what waits on the person, and what came of what they said. Their order
 says what to do first, and AH-19 sets it:
 
 - **Your week:** *This week* (AH-2, AH-15), the main screen: the week's overview, then a slide per
   goal; *Today*, today's meetings and what is due; *Your turn* (AH-2, AH-3), every card waiting on the
-  herder; *Follow-up* (AH-5), what came of everything the herder said.
+  person; *Follow-up* (AH-5, AH-11), what came of everything the person said and
+  everything that came in for them, in one list.
 - **Why we do it:** *Why* (AH-16), what each goal, card and session serves.
-- **Behind the scenes:** *Activity* (AH-1, AH-11), your agents at work, and what came in.
+- **Behind the scenes:** *Activity* (AH-1), your agents at work.
 - Settings at the bottom, and anything still being tried (a Roadmap, say) under *Experimental*.
 
-A herder who wears several hats picks one at the top of the menu, and a meeting followed live shows
+A person who wears several hats picks one at the top of the menu, and a meeting followed live shows
 there too.
 
 The talk control is on every one of them (AH-8).
 
 ## Words
 
-- **Herder:** the person keeping track of their goals and running AI coding agents towards them. Every spec is written from their side.
+- **Person:** the person keeping track of their goals and running AI coding agents towards them. Every spec is written from their side.
 - **Session:** one AI coding agent at work, with its own copy of the files.
 - **Work stream:** one line of work towards a goal, carried by one session at a time.
 - **Coordinator:** the session that drives the others in one assignment (AH-1, AH-2).
-- **Assignment:** a party that expects things of the herder: a job, a client, a company of their own,
+- **Assignment:** a party that expects things of the person: a job, a client, a company of their own,
   or their own life and family, with its own goals and coordinator (AH-2).
-- **Personal session:** the one session above every assignment, which holds the herder's personal
+- **Personal session:** the one session above every assignment, which holds the person's personal
   context and splits what they say across assignments (AH-2).
-- **Chapter:** several periods of one assignment, with ending lines in pencil until they are true
+- **Cycle:** the stretch an assignment plans in, again and again, each ending with its demo; for many
+  teams a week (AH-2, AH-15).
+- **Phase:** several cycles of one assignment, with ending lines in pencil until they are true
   (AH-2).
-- **Card:** one question from a session to the herder (AH-3).
+- **Card:** one question from a session to the person (AH-3).
 - **Review page:** what a session writes when a card's note is not enough to decide well: the
   recommendation, the evidence, the alternatives and what each answer leads to, opened from the card
   (AH-4).
+- **Standing loop:** work a session does again and again to hold a standing goal, on the app's clock
+  and woken by forwarded events (AH-9).
 - **Check:** one pass by the coordinator over the sessions and their goals, run on a clock (AH-10).
-- **Commitment:** a goal the herder promised others, as part of a plan their team agreed (AH-2).
-- **Source:** a place outside the sessions where work for the herder arrives, such as meetings or the team
+- **Commitment:** a goal the person promised others, as part of a plan their team agreed (AH-2).
+- **Source:** a place outside the sessions where work for the person arrives, such as meetings or the team
   chat (AH-11).
-- **Host:** the machine the sessions run on, the herder's own desktop or one in the cloud. The herder's
+- **Host:** the machine the sessions run on, the person's own desktop or one in the cloud. The person's
   phone and other screens reach the sessions through it.
 - **Session host:** where on the host a session runs: in the app itself, or a tab or session host the
-  herder already uses (AH-12).
+  person already uses (AH-12).
 - **Account:** the account with the AI provider a session runs under (AH-12).
-- **Your turn:** the one place the herder answers: everything that waits on them, by assignment and
+- **Your turn:** the one place the person answers: everything that waits on them, by assignment and
   goal (AH-2).
 - **Talk control:** the one control on every screen for speaking to the agents (AH-8).
-- **Something's off:** the link on every card that sends it back to the agents with the herder's reasons
+- **Something's off:** the link on every card that sends it back to the agents with the person's reasons
   (AH-14).
-- **Maker:** whoever builds and ships the app the herder uses. *Tell us* on every screen reaches them
+- **Maker:** whoever builds and ships the app the person uses. *Tell us* on every screen reaches them
   with a problem report (AH-14).
-- **Deliverable:** something to be shown or sent to an audience by a deadline: the period's demo, a
+- **Deliverable:** something to be shown or sent to an audience by a deadline: the cycle's demo, a
   meeting, slides or material sent. It is prepared as a deck (AH-15).
-- **Demo deck:** the state of the period's goals, shown as slides: a status slide, then one slide per goal with what will
+- **Demo deck:** the state of the cycle's goals, shown as slides: a status slide, then one slide per goal with what will
   be shown and its proof (AH-15).
-- **Hat:** a role the herder plays within one assignment, with its own goals and sources, sharing the
-  assignment's coordinator, period and levels (AH-2).
-- **Follow-up:** everything the herder said to the agents, with each step taken on it and whether it is
-  done (AH-5).
+- **Hat:** a role the person plays within one assignment, with its own goals and sources, sharing the
+  assignment's coordinator, cycle and levels (AH-2).
+- **Follow-up:** everything the person said to the agents and everything that came in for them from
+  other people, in time order, with each step taken on it and whether it is done (AH-5, AH-19).
 - **Why:** the view of what every goal, card and session serves, up to the levels the team's own
   documents name (AH-16).
 - **Activity:** every session at a glance, and the agents' work as it happens (AH-1).
-- **Ruling:** something the herder said about how the agents work from now on, kept in their own
+- **Ruling:** something the person said about how the agents work from now on, kept in their own
   words where every session reads it (AH-18).
 - **Picture:** what the app shows of the goals, the roadmap and their state: the agents' understanding,
-  which the herder corrects by talking with it open (AH-2).
+  which the person corrects by talking with it open (AH-2).
 
 The words MUST, MUST NOT, SHOULD and MAY are used as in RFC 2119: a MUST is what adopting a spec
 promises, a SHOULD is strong advice, a MAY is left to you.
@@ -122,6 +127,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-17 | [Quota](AH-17-quota.md) | draft |
 | AH-18 | [Rulings](AH-18-rulings.md) | draft |
 | AH-19 | [The screens](AH-19-the-screens.md) | draft |
+| AH-20 | [What every session can do](AH-20-what-every-session-can-do.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
 a screen and where, not how it should look.
@@ -159,12 +165,20 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   should specs be split smaller?
 - Is a self-check per spec worth having (a list a builder can test their app against), and should apps
   that adopt the spec be listed somewhere?
-- Can several herders share one set of agents, and what changes when they do (whose card is it, who may set
+- Can several people share one set of agents, and what changes when they do (whose card is it, who may set
   goals)?
 
 ## Changes
 
-- v0.27: an assignment can be the herder's own life and family (AH-2 rule 84).
+- v0.44: an assignment can be the person's own life and family (AH-2 rule 84).
+- v0.42: Follow-up holds what came in as well as what the person said; Activity is the agents at work.
+- v0.41: templates for the abilities every session needs (AH-20 rule 5).
+- v0.40: plainer words: *the person* (was *the herder*) and *the agents* (was *the herd*), across every
+  spec; *the person running the agents* where another person is named beside them. The name Agent
+  Herder stays.
+- v0.35: the words *cycle*, for the repeating stretch (was *period*), and *phase*, for a step of the
+  roadmap (was *chapter*), across every spec and mock-up.
+- v0.34: AH-20 in the table; the word *standing loop*.
 - v0.25: the screens are the intended design, set by AH-19, no longer a suggested menu; AH-19 in the
   table.
 - v0.23: adds AH-18 *Rulings* and the word *ruling*; an app's instructions to its sessions name
