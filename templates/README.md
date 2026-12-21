@@ -11,14 +11,14 @@ the template is fixed.
 
 | Ability (AH-20 rule 1) | Template |
 |---|---|
-| Ask the herder, and act on the answer | [ask-the-herder.md](ask-the-herder.md) |
+| Ask the person, and act on the answer | [ask-the-person.md](ask-the-person.md) |
 | Go over to the next cycle | [go-over-to-the-next-cycle.md](go-over-to-the-next-cycle.md) |
 | Keep the work moving, never approving for a person | [keep-the-work-moving.md](keep-the-work-moving.md) |
 | Move to the roadmap's next phase | [move-to-the-next-phase.md](move-to-the-next-phase.md) |
 | Pace itself on quota | [pace-on-quota.md](pace-on-quota.md) |
 | Follow a meeting and act on it | [follow-a-meeting.md](follow-a-meeting.md) |
 | Show the cycle's work | [show-the-cycles-work.md](show-the-cycles-work.md) |
-| Keep the herder's rulings | [keep-the-rulings.md](keep-the-rulings.md) |
+| Keep the person's rulings | [keep-the-rulings.md](keep-the-rulings.md) |
 | Keep what it learned | [keep-what-it-learned.md](keep-what-it-learned.md) |
 
 ## Using a template
@@ -31,7 +31,7 @@ the template is fixed.
 - **Leave the team's part to the team.** What is true only for one team (its people, its files, its
   tools, how often it meets) goes in that team's own file, not in the app's instructions (AH-20 rule
   3).
-- **What the app does is not a template.** Some things the herder relies on are the app's to do, not
+- **What the app does is not a template.** Some things the person relies on are the app's to do, not
   a session's: the answer box and turning speech into text (AH-3 rules 19 to 26, AH-8 rule 7), the clock and the
   watchers for standing loops (AH-9 rules 10 to 16). A session's instructions use them; they do not
   rebuild them.

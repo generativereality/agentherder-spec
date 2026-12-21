@@ -2,26 +2,26 @@
 
 **Status:** draft · **Since:** v0.7
 
-**Why.** The agents run on the host (AH-0), and the herder decides from wherever they are, usually a
+**Why.** The agents run on the host (AH-0), and the person decides from wherever they are, usually a
 phone (AH-8). The two are often on different networks, and often cannot share an account: a work
-laptop may not be allowed the herder's personal cloud account, and a company may forbid a VPN. Something
+laptop may not be allowed the person's personal cloud account, and a company may forbid a VPN. Something
 has to carry the cards, the answers and the talk between them, without being able to read them, and
 without asking either side to open a door it is not allowed to open. That something is a relay.
 
 ## Words
 
-- **Relay:** whatever carries messages between a host and the herder's other screens when they cannot
+- **Relay:** whatever carries messages between a host and the person's other screens when they cannot
   reach each other directly. A relay may be the platform's own cloud, a service run by the app's maker,
-  or one the herder or their company runs.
-- **Pairing:** one host and one screen that have agreed, through the herder, to talk through a relay.
-- **Screen:** a phone, a tablet or another computer the herder decides from (AH-8 rule 10).
+  or one the person or their company runs.
+- **Pairing:** one host and one screen that have agreed, through the person, to talk through a relay.
+- **Screen:** a phone, a tablet or another computer the person decides from (AH-8 rule 10).
 
 ## Rules
 
 ### Pairing
 
-1. A screen MUST join a host only through something the herder shows or scans on the host, such as a
-   code or a link, and the herder confirms it on the host. Nothing else pairs them.
+1. A screen MUST join a host only through something the person shows or scans on the host, such as a
+   code or a link, and the person confirms it on the host. Nothing else pairs them.
 2. Pairing MUST NOT need the host and the screen to share a cloud account. Who may use a relay is
    the relay's own choice: it may be open, or ask for a sign-in, such as a company's for its own
    people, or for a device the company manages. Whatever it asks for, the pairing's security never
@@ -33,21 +33,21 @@ without asking either side to open a door it is not allowed to open. That someth
 
 ### What travels
 
-4. From the host: the cards waiting for the herder (AH-3), the goals view (AH-2), whether the host is
+4. From the host: the cards waiting for the person (AH-3), the goals view (AH-2), whether the host is
    reachable and at work, and replies to talk. From the screen: answers (AH-5), talk, typed or spoken,
    with the screens seen (AH-8 rules 12 to 17), and that a reply was seen or undone.
-5. The same things MUST travel whatever the relay, so the herder sees the same agents on every screen
+5. The same things MUST travel whatever the relay, so the person sees the same agents on every screen
    (AH-8 rules 10 and 18), whichever relay a pairing uses.
 
 ### The relay cannot read it
 
 6. What travels MUST be sealed between the paired devices. The relay MUST NOT be able to read it, change
    it, or replay or reorder it without the devices noticing.
-7. The relay MUST NOT be able to put itself in the middle of a pairing: what the herder shows or scans
+7. The relay MUST NOT be able to put itself in the middle of a pairing: what the person shows or scans
    carries a secret the relay never sees.
 8. This holds for every kind of relay, the platform's cloud included: where a cloud offers fields its
-   operator cannot read, with keys that stay on the herder's own devices, the app SHOULD use them.
-9. What a relay can see MUST be stated to the herder: which opaque pairing ids exist, the sizes and
+   operator cannot read, with keys that stay on the person's own devices, the app SHOULD use them.
+9. What a relay can see MUST be stated to the person: which opaque pairing ids exist, the sizes and
    times of messages, and the addresses they come from, and, where the relay asks for a sign-in,
    who signed in. Anything more, such as what a wake needs (rule 20), MUST be stated where it is
    used.
@@ -67,14 +67,14 @@ without asking either side to open a door it is not allowed to open. That someth
 ### Keeping and forgetting
 
 15. A relay MUST keep a message only until it is received, up to a stated limit, and MUST forget a
-    pairing nobody has used for a stated time. Both limits MUST be stated to the herder.
+    pairing nobody has used for a stated time. Both limits MUST be stated to the person.
 16. A relay MUST state its size limits per message and per voice recording, and SHOULD limit how fast
     new pairings can be opened.
 
 ### Choosing the relay
 
-17. The herder MUST be able to choose which relay a pairing uses: the platform's cloud, the app maker's
-    relay, or one run by the herder or their company. What the herder shows or scans names the relay,
+17. The person MUST be able to choose which relay a pairing uses: the platform's cloud, the app maker's
+    relay, or one run by the person or their company. What the person shows or scans names the relay,
     and the screen MUST use the relay it names.
 18. Every screen MUST show which relay each pairing goes through.
 19. A relay MUST work over ordinary outgoing HTTPS from both sides: no open port on the host, and no VPN
@@ -86,7 +86,7 @@ without asking either side to open a door it is not allowed to open. That someth
     MUST carry no content: only that there is something new, and at most how many cards.
 21. On platforms where only the app's own maker can wake its app, a relay run by anyone else cannot wake
     it. The app MUST say so when such a pairing is made: the screen updates only while it is open. A
-    herder who builds their own app from this spec, under their own developer account, can have their
+    person who builds their own app from this spec, under their own developer account, can have their
     own relay wake it.
 
 ## A format that works
@@ -95,7 +95,7 @@ Rules 1 to 21 say what any relay does. This section describes one way to do it, 
 and relays from different makers can work together. An app MAY use another format between its own
 devices; to talk to other implementations it SHOULD use this one.
 
-### What the herder shows or scans
+### What the person shows or scans
 
 A version byte (`1`), a pairing id (16 random bytes), the host's public key for X25519 (32 bytes), a
 pairing secret (32 random bytes) and the relay's address, joined in that order and written in base64url.
@@ -119,7 +119,7 @@ web server the link points to never receives it.
   (rule 12).
 - **Voice recordings and other files** are sealed the same way, with their id bound, and travel beside
   the messages, which refer to them by id.
-- **On the device,** keys are kept where only the herder's own account on that device can read them, and
+- **On the device,** keys are kept where only the person's own account on that device can read them, and
   are not synced to other devices.
 
 ### The bytes
@@ -128,9 +128,9 @@ One worked version of the seal, which a second implementation has checked agains
 [`vectors/AH-13-relay-v1.json`](../vectors/AH-13-relay-v1.json):
 
 - **Claim code:** HKDF-SHA256 with the pairing id as salt, the pairing secret as input and the label
-  `agent-herder relay v1 claim` as info, 32 bytes.
+  `agent-person relay v1 claim` as info, 32 bytes.
 - **Direction keys:** HKDF-SHA256 with the pairing secret as salt, the X25519 shared secret as input, and
-  as info the label `agent-herder relay v1 keys` followed by the pairing id, the host's public key and
+  as info the label `agent-person relay v1 keys` followed by the pairing id, the host's public key and
   the screen's public key: 64 bytes, the first 32 for host to screen, the next 32 for screen to host.
 - **Envelope:** a header, then the 12-byte nonce, then the ciphertext with its 16-byte tag. The
   associated data is the pairing id followed by the header. Every header starts with the version (`1`),
@@ -170,7 +170,7 @@ with its own device secret; the relay keeps only a hash of it.
 - **Listen:** hold one connection open, over which the relay passes each new message as it arrives
   (rule 13).
 - **Limits:** what the relay allows (sizes, how long it keeps a message and a pairing, how long a claim
-  code lasts) and the address to listen on, so the code the herder scans carries a single address.
+  code lasts) and the address to listen on, so the code the person scans carries a single address.
 - **Acknowledge** up to a number; the relay then deletes those messages.
 - **Put, get and delete** a sealed file.
 - **Register for wakes** (the screen), where its platform has them (rules 20 and 21).
@@ -178,8 +178,8 @@ with its own device secret; the relay keeps only a hash of it.
 
 ## Adopting AH-13
 
-means a herder can reach their agents from any screen, through a relay they choose, on networks and
-devices that do not share an account, and nobody but the herder's own devices can read what passes.
+means a person can reach their agents from any screen, through a relay they choose, on networks and
+devices that do not share an account, and nobody but the person's own devices can read what passes.
 
 ## Open questions
 

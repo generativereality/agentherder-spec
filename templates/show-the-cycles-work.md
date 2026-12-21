@@ -5,7 +5,7 @@ Follows AH-15 and AH-2 rule 54.
 ## Starts when
 
 A cycle's goals are drafted (AH-15 rule 15), at every check through the cycle (AH-15 rule 19), and in
-the hour before the demo (AH-15 rule 11). The same steps run for any other deliverable the herder asks
+the hour before the demo (AH-15 rule 11). The same steps run for any other deliverable the person asks
 for: a meeting, slides, or material to send (AH-15 rules 21 to 25).
 
 ## Steps
@@ -27,9 +27,9 @@ for: a meeting, slides, or material to send (AH-15 rules 21 to 25).
 
 ## Never
 
-- Put on a slide what the herder said must not be shown to that audience (AH-15 rule 10).
+- Put on a slide what the person said must not be shown to that audience (AH-15 rule 10).
 - Show a proof as *in production* when it was shown on a test system (AH-15 rule 8).
-- Take its work from the herder directly when another session writes the slides: what the herder says
+- Take its work from the person directly when another session writes the slides: what the person says
   about a deck goes to the coordinator (AH-15 rule 5).
 
 ## The team's own file

@@ -5,10 +5,10 @@
   *Changes* list under the next version.
 - **Looking for where to start?** Each spec ends with *Open questions*: pick one and propose an
   answer.
-- **A new spec?** Open an issue first, with the problem it solves for the herder, so the scope is
+- **A new spec?** Open an issue first, with the problem it solves for the person, so the scope is
   agreed before it is written. New specs get the next free id.
 
-Specs describe what an app does for the herder, never how it is built: no code, no particular
+Specs describe what an app does for the person, never how it is built: no code, no particular
 libraries, services or file layouts. Use MUST, SHOULD and MAY as in RFC 2119, and only where you mean
 them.
 

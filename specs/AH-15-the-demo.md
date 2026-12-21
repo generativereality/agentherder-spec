@@ -10,7 +10,7 @@ be shown find the vague parts on the first day, not the last, and the deadline b
 already there, not a morning of preparing it.
 
 This chapter specifies that loop once (rules 1 to 13). Its main application is the cycle's demo, which
-drives every session through every cycle (rules 14 to 20). The herder can also start it for any meeting
+drives every session through every cycle (rules 14 to 20). The person can also start it for any meeting
 or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still holds.
 
 ## The loop
@@ -19,8 +19,8 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
    slide, and one slide per goal saying what will be shown, with an empty frame for the proof.
 2. **Fill.** Every check fills the frames with proof as goals land. The empty frames are the gaps, and
    the coordinator works them until every goal can be shown.
-3. **Show.** At the deadline the herder presents the deck from the app, or the material made from it
-   is sent once the herder says yes. Its state is minutes old.
+3. **Show.** At the deadline the person presents the deck from the app, or the material made from it
+   is sent once the person says yes. Its state is minutes old.
 4. **Carry.** What didn't land carries its slide on, or is dropped with its reason.
 
 ## Words
@@ -50,17 +50,17 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 3. A goal whose slide cannot say what will be shown is not checkable yet (AH-2 rule 2). The question
    about it MUST be asked on the card that brings the deck, under that goal, never on a card of its own
    and never left vague.
-4. The deck MUST come to the herder on one card: *Use this deck for* the deliverable? A change is said
+4. The deck MUST come to the person on one card: *Use this deck for* the deliverable? A change is said
    on that card (AH-2 rule 43).
 5. A session writes the slides: the coordinator, or a session that writes decks, briefed and coordinated
-   by the coordinator like any other stream (AH-6). That session never takes its work from the herder
-   directly; what the herder says about a deck goes to the coordinator (AH-5 rule 1).
+   by the coordinator like any other stream (AH-6). That session never takes its work from the person
+   directly; what the person says about a deck goes to the coordinator (AH-5 rule 1).
 6. A deck MUST be kept as one Markdown file per slide in a folder of its own: `00-overview.md`, then
    one file per goal named after it, in the deck's order. A proof is an image or a link in the goal's
    file, with where and when it was taken. The app shows these files formatted, as it shows a review
    page (AH-4); nothing on a slide is live.
 7. A goal's slide shows that goal. When the goal changes, the coordinator MUST have its slide changed
-   before the check ends, and the herder corrects a slide the way they correct a goal: by talking with
+   before the check ends, and the person corrects a slide the way they correct a goal: by talking with
    it open (AH-2 rule 64).
 
 ### Filling it
@@ -71,7 +71,7 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 9. Until the deadline, every check (AH-10) MUST compare each slide with what is real and have its frame
    filled or updated. A slide still empty, with no stream on its goal that day and no card waiting, is a
    gap (AH-2 rule 24).
-10. The agents MUST keep off every slide what the herder has said must not be shown to the audience (for
+10. The agents MUST keep off every slide what the person has said must not be shown to the audience (for
     example prices, customer figures or personal data), and SHOULD use made-up data in a screenshot
     where real data would show it.
 
@@ -81,19 +81,19 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     deliverable again and has every light and every frame updated (AH-10 rule 27). A slide MUST NOT
     show a state older than that check.
 12. A deck that is presented: the app MUST be able to present it full screen, in order, from the desktop.
-    Presenting MUST keep the talk control and any recording going (AH-8 rule 12), so the herder can
+    Presenting MUST keep the talk control and any recording going (AH-8 rule 12), so the person can
     talk about a slide while showing it. A slide MUST NOT show cards, sessions, who takes a step or why a stream is stuck (AH-2 rule 57). A
     goal that didn't land shows as carried, or as having no proof yet. A deliverable that is sent: a
     session makes the material from the deck (a document, a PDF, a mail) as ordinary work and asks the
-    herder before it goes to anyone. The app sends nothing to anyone.
+    person before it goes to anyone. The app sends nothing to anyone.
 13. After the deadline the deck MUST be kept as the deliverable's record, as it was shown or sent. The
-    herder's rulings on a deck (its order, its groups, what a slide shows or must not show) MUST be kept
+    person's rulings on a deck (its order, its groups, what a slide shows or must not show) MUST be kept
     as rulings (AH-18), and applied to every later deck of the same kind.
 
 ### The cycle's demo
 
 14. Every cycle ends with its demo, a deliverable whose goals are the cycle's goals and whose audience
-    is the herder and whoever they show it to. Its deadline is the cycle's end, unless the plan card
+    is the person and whoever they show it to. Its deadline is the cycle's end, unless the plan card
     names a time or the team's planning the agents read gives one (AH-2 rules 20 to 22).
 15. When a cycle's goals are drafted (AH-2 rule 42), the coordinator MUST have the cycle's demo deck
     drafted in the same pass (rule 2), and the deck MUST come on the plan card (AH-2 rule 43): *Use this
@@ -102,7 +102,7 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 16. Each assignment has its own demo deck, drafted and filled by its coordinator, kept beside the
     cycle's goals of that assignment. Its status slide MUST show every goal of the cycle with its light
     and one line, in This week's order (AH-2 rule 54), grouped: the goals of the cycle's plan, the standing
-    goals (AH-2 rule 40), the goals that are blocked, then the work handed to the herder during the
+    goals (AH-2 rule 40), the goals that are blocked, then the work handed to the person during the
     cycle (AH-2 rule 14). A goal held up outside stays in the plan's or the handed group, marked on its
     own row (AH-2 rule 45), and never in *blocked* while someone chases it: nearly every goal waits on
     someone, so waiting outside is not a group.
@@ -122,12 +122,12 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 
 ### A meeting, slides, or anything else to show
 
-21. The herder MAY start the loop for any deliverable by saying so, wherever they talk to the agents:
+21. The person MAY start the loop for any deliverable by saying so, wherever they talk to the agents:
     *prepare the client meeting on Thursday*, *slides for the board*, *the summary we send the client on
     Friday*. The agents MUST NOT start one on their own; they MAY suggest one on a card they are already asking,
     never on a card of their own.
 22. The deliverable MUST come back on one card with its deck drafted (rules 2 to 4), asking only what
-    the herder's words leave open: who it is for, the deadline, and what the audience should see, decide
+    the person's words leave open: who it is for, the deadline, and what the audience should see, decide
     or take away.
 23. Once used, the deliverable shows in the goals view of its assignment as one goal, due at its
     deadline (AH-2 rule 2), whose page opens with its overview slide. Its own goals are on its slides;
@@ -135,7 +135,7 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 24. A deliverable's deck MAY take slides and proof from the cycle's demo deck: a client meeting that
     shows what landed this week points to those slides and does not copy them. What a slide must not show
     to this audience (rule 10) is decided for this deck.
-25. For a meeting, the deck is what the herder brings: what to show, what to say and the answer wanted,
+25. For a meeting, the deck is what the person brings: what to show, what to say and the answer wanted,
     one slide per goal of the meeting. What the meeting decided comes back in through its transcript
     (AH-11 rule 7) and moves the goals like any other source.
 
@@ -151,7 +151,7 @@ or material you ask it to prepare.
 Not decided yet. Proposals welcome, as an issue or a pull request.
 
 - How should a slide show work that is a video, a sound or a running app?
-- When a team holds one shared demo, how do several herders' decks become one?
+- When a team holds one shared demo, how do several people's decks become one?
 - Should a goal's slide be able to show a before and an after, for work that changes something already
   in production?
 - Should the app present a deck for a meeting held on a call by sharing one window, or only full screen?

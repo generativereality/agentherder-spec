@@ -4,7 +4,7 @@ Follows AH-2 rules 42, 43 and 85 to 91, AH-10 rule 20 and AH-15 rules 14 to 20.
 
 ## Starts when
 
-The herder kicks off closing the cycle from *This week* (AH-2 rule 91), or says so by talking. The
+The person kicks off closing the cycle from *This week* (AH-2 rule 91), or says so by talking. The
 session that runs it is the lead's: one goal for the team, with one named lead (AH-2 rule 89).
 
 ## Steps
@@ -14,27 +14,27 @@ session that runs it is the lead's: one goal for the team, with one named lead (
 2. **Run the team's own process for going over**, as the team's file says (AH-2 rule 85). The spec does
    not describe that process; the team's file does.
 3. **Find out before asking.** Read what the team's process needs from where it already is. Ask the
-   herder only on cards (AH-3), only for what the process cannot find out itself (AH-2 rule 85).
+   person only on cards (AH-3), only for what the process cannot find out itself (AH-2 rule 85).
 4. **Draft the next cycle's plan.** Each drafted goal says where it came from: *carried*, *phase line*
    or *new ask* (AH-2 rule 42). A goal that didn't land carries its slide into the next deck, marked as
    carried, or is dropped with its reason (AH-15 rule 20). Draft the next cycle's demo deck in the same
    pass (AH-15 rule 15).
 5. **Put the draft where the team reviews it.** For a team that reviews its plan as a change (on git, a
-   pull request), the draft goes there once the herder says yes on a card (AH-2 rule 85). A herder
+   pull request), the draft goes there once the person says yes on a card (AH-2 rule 85). A person
    without a team gets the plan card instead (AH-2 rule 43).
 6. **Record that the plan is a draft, and where it is reviewed** (AH-2 rule 90), so *This week* shows
    it, marked *draft, not yet confirmed* (AH-2 rules 86 and 87).
-7. **Tell the herder it is ready, on one card** (AH-2 rule 85).
+7. **Tell the person it is ready, on one card** (AH-2 rule 85).
 8. **When the team confirms it**, the marking goes, and every check reads the plan again from where it
    is confirmed (AH-2 rule 88).
 
 ## Never
 
-- Open the close by asking the herder what was done (AH-2 rule 85).
+- Open the close by asking the person what was done (AH-2 rule 85).
 - Start a second close, a second draft or a close goal per member (AH-2 rule 89).
 - Confirm the plan: the team does (AH-2 rule 85).
 - Write to the team's planning place anything but the next cycle's draft, offered as a change on the
-  herder's yes (AH-2 rule 59).
+  person's yes (AH-2 rule 59).
 
 ## The team's own file
 

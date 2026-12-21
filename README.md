@@ -1,6 +1,6 @@
 # Agent Herder open spec
 
-The specs behind the Agent Herder app, an app for keeping track of your goals and running AI coding agents towards them: what the herder sees, what they decide and how the agents come to them. It's open spec rather than open source, so there's no source code here and nothing about how it's implemented. Build your own app from it with your own agent, adopt the parts you want in one you already have, and contribute to the specs the way you would to code: open an issue, or send a pull request to the text. Read it on the web at https://agentherder.com/spec, and start with AH-0.
+The specs behind the Agent Herder app, an app for keeping track of your goals and running AI coding agents towards them: what the person sees, what they decide and how the agents come to them. It's open spec rather than open source, so there's no source code here and nothing about how it's implemented. Build your own app from it with your own agent, adopt the parts you want in one you already have, and contribute to the specs the way you would to code: open an issue, or send a pull request to the text. Read it on the web at https://agentherder.com/spec, and start with AH-0.
 
 | Id | Spec |
 |---|---|
@@ -35,4 +35,4 @@ instructions for that ability have to do, in no tool's terms.
 Plain wireframes of the screens the specs describe are in [mockups](mockups/), each linked from the
 rules it illustrates.
 
-Version v0.43, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
+Version v0.41, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).

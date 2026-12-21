@@ -9,16 +9,16 @@ Before a session compacts or ends, whoever starts the compaction (AH-20 rule 2, 
 ## Steps
 
 1. **List what the next session would otherwise lose**: a trap that cost time, with its symptom and what
-   it was; a ruling the herder made; a correction to the session's own instructions; state that cannot
+   it was; a ruling the person made; a correction to the session's own instructions; state that cannot
    be found again cheaply (AH-20 rule 2).
 2. **Leave out what is already written down**, and what will not matter tomorrow.
 3. **Put each part where it applies** (AH-18 rule 11):
-   - true only for this herder: their rulings (*keep the herder's rulings*);
+   - true only for this person: their rulings (*keep the person's rulings*);
    - true for the team: the team's own file for that ability (AH-20 rule 3);
    - true for anyone using the same app: proposed to the app's makers;
-   - true for any herder and any app: proposed to this spec.
+   - true for any person and any app: proposed to this spec.
 
-   The herder decides each proposal.
+   The person running the agents decides each proposal.
 4. **Write it to files the next session reads**, dated, saying what was wrong when it corrects
    something (AH-20 rule 2).
 5. **Only then compact.**
@@ -27,7 +27,7 @@ Before a session compacts or ends, whoever starts the compaction (AH-20 rule 2, 
 
 - Leave a learning only in the session's own history (AH-20 rule 2).
 - Write a narrative of the session in place of what was learned.
-- Change the app's instructions or this spec without the herder's yes (AH-18 rule 11).
+- Change the app's instructions or this spec without the person's yes (AH-18 rule 11).
 
 ## The team's own file
 
