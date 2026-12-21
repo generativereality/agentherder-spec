@@ -29,7 +29,10 @@ The specs behind the Agent Herder app, an app for keeping track of your goals an
 One set of skills that follows these specs, for Claude Code, is the `agentherder` plugin in
 [generativereality/plugins](https://github.com/generativereality/plugins).
 
+A template for each ability every session needs (AH-20) is in [templates](templates/): what an app's
+instructions for that ability have to do, in no tool's terms.
+
 Plain wireframes of the screens the specs describe are in [mockups](mockups/), each linked from the
 rules it illustrates.
 
-Version v0.38, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
+Version v0.43, all specs draft. Licence: [CC BY 4.0](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).

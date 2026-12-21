@@ -44,6 +44,13 @@ gives them (AH-18 rule 12), and a team adds what is its own.
    installed, and put one card to the herder (AH-3) when the app's instructions changed under a team
    file.
 
+### Templates
+
+5. Each ability in rule 1 has a template in [templates](../templates/): when it starts, the steps its
+   rules require, what it must never do, and where a team's own file plugs in (rule 3). An app's
+   instructions for an ability SHOULD be built from its template and keep every step and every *Never*
+   in it. Where a template and a chapter disagree, the chapter holds.
+
 ## Adopting AH-20
 
 means every session in your herd can do what the other chapters ask of it, keeps what it learned in
@@ -59,6 +66,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.43: a template for each ability, in `templates/` (rule 5).
 - v0.34: first draft: the abilities every session needs, each pointing to its rules (rule 1); keeping
   what it learned in files before compacting (2); a team's own context in files of its own, checked
   against the app's instructions once a period, and its own loops added there (3, 4).

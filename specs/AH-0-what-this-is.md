@@ -168,6 +168,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.43: templates for the abilities every session needs (AH-20 rule 5).
 - v0.35: the words *cycle*, for the repeating stretch (was *period*), and *phase*, for a step of the
   roadmap (was *chapter*), across every spec and mock-up.
 - v0.34: AH-20 in the table; the word *standing loop*.
