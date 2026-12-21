@@ -198,7 +198,45 @@ is one person across all of them.
     20). Until the herder uses it, a drafted goal is not a goal of the period: it has no light, raises
     no gap and no card names it. Using it MUST NOT replace or change a goal the herder already set for
     that period. A new draft replaces the open card; there is never more than one per assignment and
-    period.
+    period. A plan the team reviews as a change of its own follows rules 85 to 91 instead.
+
+### Going over to the next period, with a team
+
+Every team goes over to its next period in its own way. For example, one talks through what was done at
+its demo, drafts the next plan from what was said, and reviews the draft as a change until it is
+confirmed. The app does not prescribe that process: it starts it, shows the plan while it is a draft,
+and lets the agents work from it until it is confirmed.
+
+85. Closing a period MUST start the team's own way of going over to the next one, in a session run by
+    the coordinator or briefed by it, which follows the team's own instructions for it.
+    The spec does not describe that process. The herder is asked only on cards (AH-3), only for what the
+    process cannot find out itself, and at the end on one card when the next plan's draft is ready. Where
+    the team reviews its plan as a change (for a team on git, a pull request), the draft goes there once
+    the herder says yes on a card. The agents never confirm it themselves; the team does.
+86. *This week* MUST let the herder go back and forward through every period: past periods as they
+    were confirmed, with how each goal ended; the current period; and the next period while its plan is
+    a draft, marked *draft, not yet confirmed*, with a link to where the draft lives. There is no second
+    view beside This week for it. Unlike a draft on the plan card (rule 43), a draft period's goals can
+    be worked on: a session MAY take a draft goal's next step. ([this week](../mockups/this-week-navigation-desktop.svg),
+    [a draft week](../mockups/this-week-draft-desktop.svg), [a past week](../mockups/this-week-past-desktop.svg))
+87. *This week* MUST open on the current period. Once the new period has begun, it opens on that period,
+    even while its plan is still a draft, still marked, with one step back to the period before.
+88. When the team confirms the plan (the change merges), the marking goes, and every check reads the
+    plan again from where it is confirmed (rule 60). A correction after that is another reviewed change.
+89. Going over to the next period MUST be one goal for the team, not one per member, with one named
+    lead. It is a standing goal every period carries (rule 40), held by the lead's coordinator's check.
+    The lead's session runs the close and makes the one draft (one pull request, or whatever the team's
+    process makes). Every other member only reviews that draft: their agents create no close goal,
+    session or draft of their own, and agents that find the close already kicked off or its draft
+    already open where the team plans (rule 60) review it instead of starting another. The goal is met
+    when the draft is ready where the team reviews it (rule 85) and This week shows the next period
+    from that draft (rules 86 and 87).
+90. Where the agents keep a period, they MUST record whether its plan is a draft or confirmed, and
+    where the draft is reviewed. Rules 86 to 88 read it from there.
+91. *This week* MUST offer one action that kicks off closing the period (rule 85). The action says who
+    leads it (rule 89): the herder who presses it, unless they name someone else first. The app then
+    says it is kicked off, who leads it and when, and that a card comes when it is ready, and shows
+    nothing more about it.
 
 ### People
 
@@ -308,7 +346,8 @@ read from. No invite is needed, and the first on a team does the same as everyon
     repository, which the app copies to the computer. Any folder MUST be accepted; none is refused for
     lacking a layout of the app's.
 59. The team's place MUST be read only. The app and every session MUST NOT create, change, move or
-    link anything there, and MUST NOT require a folder or a file of the app's own in it. A copied
+    link anything there, and MUST NOT require a folder or a file of the app's own in it. The one
+    exception is the next period's plan, offered as a change for the team to review (rule 85). A copied
     repository is brought up to date by the app regularly, only where that needs no merge; the app MUST
     NOT commit, push or merge there. The agents' goals, assignments, chapters, proof and the herder's
     own records stay in the herder's own place (rule 1).
@@ -496,6 +535,13 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.32: going over to the next period (rules 85 to 91): one action in This week kicks off the team's
+  own process for it, and a card comes when the next plan's draft is ready (85, 91); the draft offered as
+  a change for the team to review on the herder's yes, shown in This week as one more period to step to,
+  marked *draft, not yet confirmed*, and worked on, read again once confirmed (86 to 88); going over is
+  itself one standing goal for the team, with one lead who makes the one draft while the others review
+  it (89, 91), and each period records whether its plan is a draft (90);
+  the exception in rule 59, and rule 43 points to it.
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
   can't be worked out (rule 81); each stream runs its own loop (82).
