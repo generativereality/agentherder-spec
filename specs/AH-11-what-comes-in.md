@@ -19,7 +19,9 @@ the sources the coordinator reads.
 
 1. The herder MUST be able to list the sources the coordinator reads, add or remove one, and see when
    each was last read.
-2. The coordinator MUST read each source at its checks (AH-10 rule 5), from where it last read up to,
+2. The coordinator MUST read each source at its checks (AH-10 rule 5), or brief a session to read it
+   for it, which hands each item on as rule 5 says, and act on what the app's watchers forward from a
+   source (AH-9 rule 12). It reads from where it last read up to,
    and keep that mark so nothing is read twice or skipped.
 3. Anything that asks the herder something MUST become a card (AH-3) whose note quotes it word for
    word, with who asked, where (a full link) and when, and, where a reply is expected, a drafted reply
@@ -54,7 +56,7 @@ the sources the coordinator reads.
 
 12. Replies on tickets the herder raised with other teams MUST be read like messages, since a
     ticket's own notifications often say only that something changed.
-13. Issues handed to the herder are work handed over in the period (AH-2 rules 14 and 25).
+13. Issues handed to the herder are work handed over in the cycle (AH-2 rules 14 and 25).
 
 ### Sources the app watches
 
@@ -148,6 +150,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.34: a source may be read by a session the coordinator briefs, and what the app's watchers forward
+  arrives the same way (rule 2).
 - v0.30: a meeting can be followed from any source that gives a live transcript or sound, such as the
   meeting tool's own live transcript, a bot that joins, or a recording on the herder's device (rule
   30), and the app says which; rules 21 to 25 and 28 no longer assume a bot: the meeting is told
