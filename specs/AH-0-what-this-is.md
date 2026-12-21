@@ -168,6 +168,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.41: templates for the abilities every session needs (AH-20 rule 5).
 - v0.40: plainer words: *the person* (was *the herder*) and *the agents* (was *the herd*), across every
   spec; *the person running the agents* where another person is named beside them. The name Agent
   Herder stays.

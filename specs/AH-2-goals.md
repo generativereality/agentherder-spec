@@ -237,6 +237,11 @@ and lets the agents work from it until it is confirmed.
     leads it (rule 89): the person who presses it, unless they name someone else first. The app then
     says it is kicked off, who leads it and when, and that a card comes when it is ready, and shows
     nothing more about it.
+92. At each cycle's turn, every person's coordinator MUST put each running session of theirs to them
+    once: it is named by a goal of the next cycle (its why, AH-16), or gets a goal of its own (for
+    work that comes back, a standing goal or one with a rhythm, rules 40 and 73), or it is closed. All
+    of them go on one card (AH-3), never one card per session. A session that is only an empty terminal
+    needs nothing. This is where the unlinked sessions of AH-16 rule 10 are talked about.
 
 ### People
 
@@ -535,6 +540,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.41: at each cycle's turn, every running session is put to the person once, on one card: named by
+  a goal of the next cycle, given a goal of its own, or closed (rule 92).
 - v0.35: *cycle* for the repeating stretch (was *period*), *phase* for a step of the roadmap (was
   *chapter*), in every rule.
 - v0.34: a stream's loop is a standing loop on the app's clock (rule 82, AH-9).
