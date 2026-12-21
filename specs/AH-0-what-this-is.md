@@ -170,6 +170,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.47: several apps on one computer: each app's Quota and paused work are its own, a host app sees
+  every app's grouped by app, a shared plan's fullness names the app whose work fills it (AH-17 rules 16 to 19).
 - v0.46: the agents write to the team's place as a teammate does, as changes for the team to review
   (AH-2 rule 59); life and family stays one example of an assignment, with no rule of its own (AH-2);
   the microphone's level may be shown as a meter (AH-3 rule 29).

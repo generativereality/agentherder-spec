@@ -469,7 +469,8 @@ come back.
     like a standing goal (rules 40, 41). An `until` goal past its day MUST NOT be shown or checked.
 78. A goal MAY name an **app** (`app`): another app on the same computer whose work it covers, such as a
     bookkeeping app for the books. That app's cards that name no goal MUST count under the goal, in This
-    week and in Your turn. The app that asked a card still acts on it (AH-5); naming it only places it.
+    week and in Your turn. The app that asked a card still acts on it (AH-5); naming it only places it. Its use of the
+    person's plans is its own too (AH-17 rules 16 to 19).
 79. A goal MAY say where it came from (`from`): `ticked` on a list of what the person wants help with,
     `said` by the person, or `carried` from a cycle before (rule 42).
 80. The goals view SHOULD group goals by rhythm where it lists more than the cycle's own: *This week*,

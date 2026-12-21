@@ -77,6 +77,25 @@ when the window resets.
 15. The person MUST hear that a plan will run short while there is still a choice (rule 3), never only
     once it has: a limit reached without a warning first is a fault the app reports.
 
+### Several apps on one computer
+
+16. Where several apps run sessions for the same person in the same place (a shared folder, say), each
+    app's Quota and its notice of paused work MUST show that app's own work only: the sessions it
+    started, the assignments and coordinators it keeps, and the tabs it herds. Another app's work MUST
+    NOT be listed, counted as running, or offered to be moved there. A move or *continue on another
+    plan* pressed in an app MUST move that app's work only.
+17. A host app (AH-19 rule 12) MAY see every app's work there. It MUST group it by app, under each
+    app's name, and its moves MUST be able to act on one app's work, on any part of it, or on all of it.
+    Each move MUST be carried out by the app whose work it is, so a session is never moved by an app that
+    did not start it.
+18. A plan is shared by every app whose work runs on it, so its use and reset time (rule 1) are the
+    plan's whole use, never one app's part of it. When a plan is near or at its limit mostly from another
+    app's work, the app MUST say so once, beside that plan, and name the app: *sam: 100% this week (most of
+    it Revenue Magnet's work)*. It MUST NOT be said where no one app's work is most of the use.
+19. The phone MUST show the same split: each app's phone shows its own work and its own pause, the
+    host app's every app's. Where one app writes these for the phone on behalf of the others, it MUST
+    write each app's apart, so no app's phone shows another app's work.
+
 ## Adopting AH-17
 
 means the person sees each plan's use and reset time, is warned while there is still time to choose,
@@ -91,6 +110,10 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.47: several apps on one computer (rules 16 to 19): each app's Quota and paused notice show its own
+  work and its moves move only its own; a host app sees every app's, grouped by app, and each move is
+  made by the app whose work it is; a shared plan's fullness is said once, naming the app whose work
+  fills it; the phone splits the same way.
 - v0.34: pacing the loops (rules 12 to 15): each loop as often as what it watches changes, on events
   where it can; the app thins its loops on a card when a plan will run short, none at night or at
   weekends, and restores them; a moved session keeps its loops; a limit reached without a warning first is a fault.
