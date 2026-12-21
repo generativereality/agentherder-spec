@@ -1,6 +1,6 @@
 # Template: go over to the next cycle
 
-Follows AH-2 rules 42, 43 and 85 to 91, AH-10 rule 20 and AH-15 rules 14 to 20.
+Follows AH-2 rules 42, 43 and 85 to 92, AH-10 rule 20 and AH-15 rules 14 to 20.
 
 ## Starts when
 
@@ -10,7 +10,8 @@ session that runs it is the lead's: one goal for the team, with one named lead (
 ## Steps
 
 1. **Check who leads.** If the close is already kicked off, or its draft is already open where the team
-   plans (AH-2 rule 60), this session reviews that draft and starts nothing of its own (AH-2 rule 89).
+   plans (AH-2 rule 60), this session reviews that draft and starts no close of its own (AH-2 rule
+   89). It still reviews its own person's running sessions (step 7).
 2. **Run the team's own process for going over**, as the team's file says (AH-2 rule 85). The spec does
    not describe that process; the team's file does.
 3. **Find out before asking.** Read what the team's process needs from where it already is. Ask the
@@ -24,8 +25,12 @@ session that runs it is the lead's: one goal for the team, with one named lead (
    without a team gets the plan card instead (AH-2 rule 43).
 6. **Record that the plan is a draft, and where it is reviewed** (AH-2 rule 90), so *This week* shows
    it, marked *draft, not yet confirmed* (AH-2 rules 86 and 87).
-7. **Tell the person it is ready, on one card** (AH-2 rule 85).
-8. **When the team confirms it**, the marking goes, and every check reads the plan again from where it
+7. **Review the running sessions.** List every running session that no goal of the next cycle names.
+   For each, propose a goal it serves (a standing goal, or one with a rhythm, for work that comes back)
+   or closing it, and put them all to the person on one card (AH-2 rule 92). An empty terminal needs
+   nothing.
+8. **Tell the person it is ready, on one card** (AH-2 rule 85).
+9. **When the team confirms it**, the marking goes, and every check reads the plan again from where it
    is confirmed (AH-2 rule 88).
 
 ## Never
