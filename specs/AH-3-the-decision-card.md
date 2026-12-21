@@ -213,7 +213,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.37: the box shows what the microphone hears as a waveform moving sideways while recording, and
+- v0.42: the box shows what the microphone hears as a waveform moving sideways while recording, and
   says when the microphone has given nothing at all for a few seconds after it starts (rule 29); silence, or a transcriber's phrase for it, is never sent as the herder's words (30); a take being recorded survives a quit, a crash or a restart,
   and the app never restarts itself mid-recording (31). From three
   spoken answers that were silence all through, one written down as *Thank you.* and delivered.
