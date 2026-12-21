@@ -17,8 +17,8 @@ gives them (AH-18 rule 12), and a team adds what is its own.
    can:
    - **Ask the herder, and act on the answer:** a card (AH-3), carried back to the session that asked
      (AH-5).
-   - **Go over to the next period:** done or not from what was said at the demo, the next plan drafted
-     and shown until it is confirmed (AH-2 rules 42, 43 and 85 to 88; AH-10 rule 20).
+   - **Go over to the next period:** one kick-off of the team's own process, led by one member, and
+     the next plan shown until it is confirmed (AH-2 rules 42, 43 and 85 to 91; AH-10 rule 20).
    - **Keep the work moving, never approving for a person:** a stream on every goal that has a next
      step (AH-2 rules 81 and 82), within the standing approvals (AH-7; AH-10 rule 9).
    - **Move to the roadmap's next chapter** (AH-2 rules 37 to 39).

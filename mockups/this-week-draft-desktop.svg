@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>This week showing the upcoming week while its plan is a draft (AH-2 rules 86 and 87), desktop</title>
+  <rect x="0" y="0" width="1440" height="900" rx="10" fill="#fff" stroke="#444" stroke-width="2"/>
+  <rect x="0" y="0" width="1440" height="36" rx="10" fill="#f2f2f2" stroke="#444" stroke-width="2"/>
+  <rect x="1" y="20" width="1438" height="16" rx="0" fill="#f2f2f2" stroke="#f2f2f2" stroke-width="1"/>
+  <circle cx="20" cy="18" r="6" fill="#fff" stroke="#bbb"/>
+  <circle cx="38" cy="18" r="6" fill="#fff" stroke="#bbb"/>
+  <circle cx="56" cy="18" r="6" fill="#fff" stroke="#bbb"/>
+  <line x1="220" y1="36" x2="220" y2="900" stroke="#ddd" stroke-width="1"/>
+  <text x="24" y="76" font-size="11" font-weight="bold" fill="#777" text-anchor="start">YOUR WEEK</text>
+  <rect x="14" y="83" width="192" height="28" rx="6" fill="#444" stroke="#444" stroke-width="1"/>
+  <text x="26" y="102" font-size="14" font-weight="600" fill="#fff" text-anchor="start">This week</text>
+  <text x="26" y="134" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Today</text>
+  <text x="26" y="166" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Your turn  3</text>
+  <text x="26" y="198" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Follow-up</text>
+  <text x="24" y="244" font-size="11" font-weight="bold" fill="#777" text-anchor="start">WHY WE DO IT</text>
+  <text x="26" y="270" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Why</text>
+  <text x="24" y="316" font-size="11" font-weight="bold" fill="#777" text-anchor="start">BEHIND THE SCENES</text>
+  <text x="26" y="342" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Activity</text>
+  <text x="24" y="830" font-size="11" font-weight="bold" fill="#777" text-anchor="start">EXPERIMENTAL</text>
+  <text x="26" y="856" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Roadmap</text>
+  <text x="26" y="884" font-size="13" font-weight="normal" fill="#777" text-anchor="start">⚙ Settings</text>
+  <rect x="260" y="54" width="36" height="32" rx="16" fill="#fff" stroke="#bbb" stroke-width="1"/>
+  <text x="278" y="75" font-size="18" font-weight="600" fill="#222" text-anchor="middle">‹</text>
+  <text x="312" y="76" font-size="20" font-weight="bold" fill="#222" text-anchor="start">Week 52 · 21 to 25 Dec</text>
+  <rect x="559" y="54" width="36" height="32" rx="16" fill="#fff" stroke="#eee" stroke-width="1"/>
+  <text x="577" y="75" font-size="18" font-weight="600" fill="#ccc" text-anchor="middle">›</text>
+  <rect x="609" y="54" width="150" height="32" rx="16" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="684" y="75" font-size="13" font-weight="600" fill="#222" text-anchor="middle">Back to this week</text>
+  <text x="260" y="112" font-size="13" font-weight="normal" fill="#777" text-anchor="start">Website · upcoming week</text>
+  <rect x="1310" y="54" width="96" height="32" rx="16" fill="#fff" stroke="#444" stroke-width="1"/>
+  <text x="1358" y="75" font-size="13" font-weight="600" fill="#222" text-anchor="middle">Present ›</text>
+  <rect x="280" y="126" width="1100" height="44" rx="8" fill="#f2f2f2" stroke="#444" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="300" y="154" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Draft, not yet confirmed</text>
+  <text x="502" y="154" font-size="14" font-weight="normal" fill="#444" text-anchor="start">· drafted from Friday's plan-and-demo talk · the team reviews it in</text>
+  <text x="1350" y="154" font-size="14" font-weight="600" fill="#222" text-anchor="end">Plan for week 52 ›</text>
+  <rect x="280" y="186" width="1100" height="560" rx="12" fill="#fff" stroke="#444" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="330" y="246" font-size="28" font-weight="bold" fill="#222" text-anchor="start">Website · week 52 (draft)</text>
+  <text x="330" y="278" font-size="15" font-weight="normal" fill="#777" text-anchor="start">4 goals drafted · 1 carried from week 51 · 1 dropped, with why</text>
+  <text x="330" y="326" font-size="12" font-weight="bold" fill="#777" text-anchor="start">THE PLAN</text>
+  <circle cx="342" cy="347" r="9" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="366" y="352" font-size="17" font-weight="600" fill="#222" text-anchor="start">Course chapter 4 has its quiz</text>
+  <text x="840" y="352" font-size="14" font-weight="normal" fill="#777" text-anchor="start">carried from week 51 · next: publish it</text>
+  <circle cx="342" cy="381" r="9" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="366" y="386" font-size="17" font-weight="600" fill="#222" text-anchor="start">Year-end offer on the pricing page</text>
+  <text x="840" y="386" font-size="14" font-weight="normal" fill="#777" text-anchor="start">new ask · next: draft the copy</text>
+  <circle cx="342" cy="415" r="9" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="366" y="420" font-size="17" font-weight="600" fill="#222" text-anchor="start">Phone app on the store</text>
+  <text x="840" y="420" font-size="14" font-weight="normal" fill="#777" text-anchor="start">chapter line · next: answer the review notes</text>
+  <text x="330" y="472" font-size="12" font-weight="bold" fill="#777" text-anchor="start">STANDING GOALS</text>
+  <circle cx="342" cy="493" r="9" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="366" y="498" font-size="17" font-weight="600" fill="#222" text-anchor="start">Support mails answered within a day</text>
+  <text x="840" y="498" font-size="14" font-weight="normal" fill="#777" text-anchor="start">kept</text>
+  <text x="330" y="550" font-size="12" font-weight="bold" fill="#777" text-anchor="start">DROPPED</text>
+  <circle cx="342" cy="571" r="9" fill="#fff" stroke="#444" stroke-width="1.5"/>
+  <text x="366" y="576" font-size="17" font-weight="600" fill="#222" text-anchor="start">Partner page with the partner's logo</text>
+  <text x="840" y="576" font-size="14" font-weight="normal" fill="#777" text-anchor="start">dropped: the partner pulled out</text>
+  <text x="280" y="790" font-size="13" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Its next steps can be worked on now; a session may take one. Merging the change confirms it, and the marking goes.</text>
+</svg>
