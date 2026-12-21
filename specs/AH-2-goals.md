@@ -321,7 +321,8 @@ question is the only loud thing on it.
 55. The phases (rule 37) MAY show as a *Roadmap*, under *Experimental* until it is useful (AH-19 rule 1): one lane per assignment, months across the top,
     today as a line, the current phase as a solid bar and a drafted next phase as a dashed one. A
     phase whose end is not said fades out instead of stopping, and offers *Say when it ends*, which
-    goes to the assignment's coordinator. ([mock-up](../mockups/roadmap-desktop.svg))
+    goes to the assignment's coordinator. Goals that come back mark their rounds on it (rule 83).
+    ([mock-up](../mockups/roadmap-desktop.svg))
 56. File names, paths and citations the sessions write for each other MUST NOT show on a screen meant
     for the person. They are for the agents. A card is named by its number, which opens it, never by
     its file name.
@@ -513,6 +514,14 @@ and the round it writes into the week's file in the week of 10 January:
 82. A stream on a goal SHOULD have its own standing loop, on the app's clock (AH-9 rules 10 and 11): take the goal's next step, record it (AH-5
     rule 8), and put a card to the person when it is blocked or its next step is unclear.
 
+### Rounds on the Roadmap
+
+83. Where an app shows the Roadmap (rule 55), it SHOULD mark, on each assignment's lane, the due day of every upcoming round
+    of that assignment's goals that come back; a `week` goal shows as one repeating mark, not one per
+    week. Each mark is named as its round is named (rule 74), and a tap opens the goal's page (rule 67).
+    Between rounds, a goal that comes back shows nowhere else: no list of its own on This week or Your
+    turn, until its round is written into a cycle (rule 76) and shows there as an ordinary goal.
+
 ## Adopting AH-2
 
 means your app keeps goals as checkable yes-or-no lines that only the person changes, judges progress
@@ -540,6 +549,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.43: the Roadmap marks the due day of each upcoming round of a goal that comes back, named as the
+  round is, a weekly goal as one repeating mark; a tap opens the goal's page, and between rounds the
+  goal shows nowhere else (rule 83, pointed to from 55); the Roadmap itself stays optional (55).
 - v0.41: at each cycle's turn, every running session is put to the person once, on one card: named by
   a goal of the next cycle, given a goal of its own, or closed (rule 92).
 - v0.35: *cycle* for the repeating stretch (was *period*), *phase* for a step of the roadmap (was
