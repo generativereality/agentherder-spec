@@ -223,13 +223,20 @@ and lets the agents work from it until it is confirmed.
     even while its plan is still a draft, still marked, with one step back to the period before.
 88. When the team confirms the plan (the change merges), the marking goes, and every check reads the
     plan again from where it is confirmed (rule 60). A correction after that is another reviewed change.
-89. Going over to the next period MUST be a standing goal every period carries (rule 40), held by the
-    coordinator's check. It is met when the next plan's draft is ready where the team reviews it (rule
-    85) and This week shows the next period from that draft (rules 86 and 87).
+89. Going over to the next period MUST be one goal for the team, not one per member, with one named
+    lead. It is a standing goal every period carries (rule 40), held by the lead's coordinator's check.
+    The lead's session runs the close and makes the one draft (one pull request, or whatever the team's
+    process makes). Every other member only reviews that draft: their agents create no close goal,
+    session or draft of their own, and agents that find the close already kicked off or its draft
+    already open where the team plans (rule 60) review it instead of starting another. The goal is met
+    when the draft is ready where the team reviews it (rule 85) and This week shows the next period
+    from that draft (rules 86 and 87).
 90. Where the agents keep a period, they MUST record whether its plan is a draft or confirmed, and
     where the draft is reviewed. Rules 86 to 88 read it from there.
-91. *This week* MUST offer one action that kicks off closing the period (rule 85). The app then says it
-    is kicked off, and when, and that a card comes when it is ready, and shows nothing more about it.
+91. *This week* MUST offer one action that kicks off closing the period (rule 85). The action says who
+    leads it (rule 89): the herder who presses it, unless they name someone else first. The app then
+    says it is kicked off, who leads it and when, and that a card comes when it is ready, and shows
+    nothing more about it.
 
 ### People
 
@@ -532,7 +539,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   own process for it, and a card comes when the next plan's draft is ready (85, 91); the draft offered as
   a change for the team to review on the herder's yes, shown in This week as one more period to step to,
   marked *draft, not yet confirmed*, and worked on, read again once confirmed (86 to 88); going over is
-  itself a standing goal of every period (89), and each period records whether its plan is a draft (90);
+  itself one standing goal for the team, with one lead who makes the one draft while the others review
+  it (89, 91), and each period records whether its plan is a draft (90);
   the exception in rule 59, and rule 43 points to it.
 - v0.25: the Roadmap is offered under *Experimental*, not as a main screen (rule 55, AH-19).
 - v0.23: a goal nobody moves gets a stream briefed at once, and a card only when its next step
