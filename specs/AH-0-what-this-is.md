@@ -54,7 +54,8 @@ The talk control is on every one of them (AH-8).
 - **Session:** one AI coding agent at work, with its own copy of the files.
 - **Work stream:** one line of work towards a goal, carried by one session at a time.
 - **Coordinator:** the session that drives the others in one assignment (AH-1, AH-2).
-- **Assignment:** a job or a client the person works for, with its own goals and coordinator (AH-2).
+- **Assignment:** a party that expects things of the person: a job, a client, a company of their own,
+  or their own life and family, with its own goals and coordinator (AH-2).
 - **Personal session:** the one session above every assignment, which holds the person's personal
   context and splits what they say across assignments (AH-2).
 - **Cycle:** the stretch an assignment plans in, again and again, each ending with its demo; for many
@@ -169,6 +170,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.44: an assignment can be the person's own life and family (AH-2 rule 84).
 - v0.42: Follow-up holds what came in as well as what the person said; Activity is the agents at work.
 - v0.41: templates for the abilities every session needs (AH-20 rule 5).
 - v0.40: plainer words: *the person* (was *the herder*) and *the agents* (was *the herd*), across every
