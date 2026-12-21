@@ -170,6 +170,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.46: the agents write to the team's place as a teammate does, as changes for the team to review
+  (AH-2 rule 59); life and family stays one example of an assignment, with no rule of its own (AH-2);
+  the microphone's level may be shown as a meter (AH-3 rule 29).
 - v0.44: an assignment can be the person's own life and family (AH-2 rule 84).
 - v0.42: Follow-up holds what came in as well as what the person said; Activity is the agents at work.
 - v0.41: templates for the abilities every session needs (AH-20 rule 5).
