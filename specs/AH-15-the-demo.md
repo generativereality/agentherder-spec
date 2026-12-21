@@ -4,13 +4,13 @@
 
 **Why.** Whenever something has to be shown by a deadline, it goes best the same way: first say what
 will be shown at the end, then work until each part of it can be shown for real, check it just before,
-and show it. The period's demo works like this, and so do a sales meeting, a client meeting, a meeting
+and show it. The cycle's demo works like this, and so do a sales meeting, a client meeting, a meeting
 with colleagues, a set of slides or material sent to someone. Agents that first ask how the result will
 be shown find the vague parts on the first day, not the last, and the deadline becomes showing what is
 already there, not a morning of preparing it.
 
-This chapter specifies that loop once (rules 1 to 13). Its main application is the period's demo, which
-drives every session through every period (rules 14 to 20). The herder can also start it for any meeting
+This chapter specifies that loop once (rules 1 to 13). Its main application is the cycle's demo, which
+drives every session through every cycle (rules 14 to 20). The herder can also start it for any meeting
 or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still holds.
 
 ## The loop
@@ -25,16 +25,16 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 
 ## Words
 
-- **Deliverable:** something to be shown or sent to an audience by a deadline: the period's demo, a
+- **Deliverable:** something to be shown or sent to an audience by a deadline: the cycle's demo, a
   meeting, slides, a document or other material sent.
 - **Deck:** a deliverable's state, as slides: one overview slide, then one slide per goal of the
   deliverable. For material that is sent, the deck is its outline; for a meeting without slides, its
   agenda.
 - **Overview slide:** every goal of the deliverable with its light and one line, on one slide. For the
-  period's demo it is the **status slide**: This week (AH-2 rule 54) shown as a slide.
+  cycle's demo it is the **status slide**: This week (AH-2 rule 54) shown as a slide.
 - **Proof frame:** the part of a goal's slide that holds its proof: empty, shown on a test system, or
   shown in production.
-- **Demo deck:** the deck of the period's demo, the main application of this loop.
+- **Demo deck:** the deck of the cycle's demo, the main application of this loop.
 
 ## Rules
 
@@ -90,20 +90,20 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     herder's rulings on a deck (its order, its groups, what a slide shows or must not show) MUST be kept
     as rulings (AH-18), and applied to every later deck of the same kind.
 
-### The period's demo
+### The cycle's demo
 
-14. Every period ends with its demo, a deliverable whose goals are the period's goals and whose audience
-    is the herder and whoever they show it to. Its deadline is the period's end, unless the plan card
+14. Every cycle ends with its demo, a deliverable whose goals are the cycle's goals and whose audience
+    is the herder and whoever they show it to. Its deadline is the cycle's end, unless the plan card
     names a time or the team's planning the agents read gives one (AH-2 rules 20 to 22).
-15. When a period's goals are drafted (AH-2 rule 42), the coordinator MUST have the period's demo deck
+15. When a cycle's goals are drafted (AH-2 rule 42), the coordinator MUST have the cycle's demo deck
     drafted in the same pass (rule 2), and the deck MUST come on the plan card (AH-2 rule 43): *Use this
-    plan and this demo for the next period?* A goal whose slide is vague is asked there, under the goal
+    plan and this demo for the next cycle?* A goal whose slide is vague is asked there, under the goal
     (rule 3).
 16. Each assignment has its own demo deck, drafted and filled by its coordinator, kept beside the
-    period's goals of that assignment. Its status slide MUST show every goal of the period with its light
-    and one line, in This week's order (AH-2 rule 54), grouped: the goals of the period's plan, the standing
+    cycle's goals of that assignment. Its status slide MUST show every goal of the cycle with its light
+    and one line, in This week's order (AH-2 rule 54), grouped: the goals of the cycle's plan, the standing
     goals (AH-2 rule 40), the goals that are blocked, then the work handed to the herder during the
-    period (AH-2 rule 14). A goal held up outside stays in the plan's or the handed group, marked on its
+    cycle (AH-2 rule 14). A goal held up outside stays in the plan's or the handed group, marked on its
     own row (AH-2 rule 45), and never in *blocked* while someone chases it: nearly every goal waits on
     someone, so waiting outside is not a group.
 17. The goals view (*This week*) MUST be the demo deck: the status slide is the screen, and below it each
@@ -116,8 +116,8 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     [goal's page, phone](../mockups/goal-page-phone.svg))
 18. The phone MUST show the same deck (AH-8 rule 18): the status slide as This week's overview and each
     goal's slide small at the top of its page. Presenting full screen (rule 12) is on the desktop.
-19. Every check through the period fills the demo deck (rule 9; AH-10 rule 27).
-20. A goal that didn't land MUST carry its slide into the next period's deck, marked as carried, or be
+19. Every check through the cycle fills the demo deck (rule 9; AH-10 rule 27).
+20. A goal that didn't land MUST carry its slide into the next cycle's deck, marked as carried, or be
     dropped with its reason (AH-2 rule 22).
 
 ### A meeting, slides, or anything else to show
@@ -131,8 +131,8 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     or take away.
 23. Once used, the deliverable shows in the goals view of its assignment as one goal, due at its
     deadline (AH-2 rule 2), whose page opens with its overview slide. Its own goals are on its slides;
-    they get streams, cards and gaps like any goal, and are not added to the period's demo.
-24. A deliverable's deck MAY take slides and proof from the period's demo deck: a client meeting that
+    they get streams, cards and gaps like any goal, and are not added to the cycle's demo.
+24. A deliverable's deck MAY take slides and proof from the cycle's demo deck: a client meeting that
     shows what landed this week points to those slides and does not copy them. What a slide must not show
     to this audience (rule 10) is decided for this deck.
 25. For a meeting, the deck is what the herder brings: what to show, what to say and the answer wanted,
@@ -143,7 +143,7 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 
 means your agents prepare anything you show the same way: before the work starts it drafts what will be
 shown, through its coordinator; every check fills it with proof as goals land; your app shows it and
-presents it; what didn't land carries on. It runs every period as the demo, and on any meeting, slides
+presents it; what didn't land carries on. It runs every cycle as the demo, and on any meeting, slides
 or material you ask it to prepare.
 
 ## Open questions

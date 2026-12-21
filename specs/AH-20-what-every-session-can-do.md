@@ -3,7 +3,7 @@
 **Status:** draft · **Since:** v0.34
 
 **Why.** The agents work the way these specs describe only if their sessions can do certain things:
-ask the herder, go over to the next period, keep the work moving, pace themselves, and keep what they
+ask the herder, go over to the next cycle, keep the work moving, pace themselves, and keep what they
 learned. Most of these already have rules in other chapters. This chapter lists them in one place,
 each pointing to the rules that hold it, so a team can check its own setup against one list. It says
 what a session can do, never how. An app gives its sessions these abilities in the instructions it
@@ -17,14 +17,14 @@ gives them (AH-18 rule 12), and a team adds what is its own.
    can:
    - **Ask the herder, and act on the answer:** a card (AH-3), carried back to the session that asked
      (AH-5).
-   - **Go over to the next period:** one kick-off of the team's own process, led by one member, and
+   - **Go over to the next cycle:** one kick-off of the team's own process, led by one member, and
      the next plan shown until it is confirmed (AH-2 rules 42, 43 and 85 to 91; AH-10 rule 20).
    - **Keep the work moving, never approving for a person:** a stream on every goal that has a next
      step (AH-2 rules 81 and 82), within the standing approvals (AH-7; AH-10 rule 9).
-   - **Move to the roadmap's next chapter** (AH-2 rules 37 to 39).
+   - **Move to the roadmap's next phase** (AH-2 rules 37 to 39).
    - **Pace itself on quota** (AH-17).
    - **Follow a meeting and act on it** (AH-11 rules 20 to 30).
-   - **Show the period's work** as its demo deck (AH-15).
+   - **Show the cycle's work** as its demo deck (AH-15).
    - **Keep the herder's rulings** (AH-18).
    - **Keep what it learned** (rule 2).
 
@@ -40,7 +40,7 @@ gives them (AH-18 rule 12), and a team adds what is its own.
    instructions: one file per ability, in the team's own repository, that every session reads beside
    the app's instructions for that ability. Each file MUST name the version of the app's instructions
    it was written for. A team adds its own standing loops the same way (AH-9 rule 13).
-4. Once a period, the coordinator MUST compare each team file's version with the app's instructions
+4. Once a cycle, the coordinator MUST compare each team file's version with the app's instructions
    installed, and put one card to the herder (AH-3) when the app's instructions changed under a team
    file.
 

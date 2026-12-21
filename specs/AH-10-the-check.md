@@ -9,7 +9,7 @@ the agents keep moving or only look busy.
 
 ## What a check is
 
-One pass by the coordinator (AH-1) over everything the period's goals depend on: the herder's answers,
+One pass by the coordinator (AH-1) over everything the cycle's goals depend on: the herder's answers,
 the streams, what came in from outside (AH-11), and each goal. It ends with the goals view (AH-2) true
 again and every gap closed or turned into a card.
 
@@ -28,7 +28,7 @@ again and every gap closed or turned into a card.
 4. **Questions asked outside cards.** It MUST look in each stream's latest output for questions put to
    the herder there, and raise each as a card (AH-3 rule 9).
 5. **What came in.** It MUST read the sources the herder named (AH-11) since the last check.
-6. **Every goal, measured again.** It MUST re-check every goal of the period against its source (the
+6. **Every goal, measured again.** It MUST re-check every goal of the cycle against its source (the
    stream's record, the pull request or issue, production, the thread), not only the goals the news
    came in on, and only then move the view's *last checked* time (AH-2 rule 11).
 7. **Gaps closed.** For every gap (AH-2 rules 13, 17, 23 to 25) it MUST, before the check ends, send
@@ -76,8 +76,8 @@ again and every gap closed or turned into a card.
     streams.
 19. The personal session is not on the clock. It acts when the herder talks to it, or when a
     coordinator hands it something.
-20. The last check that falls near a period's end MUST produce the plan for the next period (AH-2
-    rules 42 and 43), with its demo deck (AH-15 rule 15), as one card, once per period.
+20. The last check that falls near a cycle's end MUST produce the plan for the next cycle (AH-2
+    rules 42 and 43), with its demo deck (AH-15 rule 15), as one card, once per cycle.
 
 ### Watches
 
@@ -108,7 +108,7 @@ looking, put to the herder instead, turns the check back into the herder's job.
 
 ### The demo
 
-27. Every check MUST compare each goal's slide in the period's demo deck with what is real and have
+27. Every check MUST compare each goal's slide in the cycle's demo deck with what is real and have
     its proof frame filled or updated (AH-15 rules 8 and 9), and so for the deck of every other
     deliverable the herder has started (AH-15 rule 21) until its deadline. In the hour before a
     deliverable's deadline, one check MUST measure its goals again and update every light and frame,

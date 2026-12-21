@@ -15,23 +15,23 @@ and mirrored back. A large part of the herder's work is keeping that picture tru
 this, the goals this week are these*, and telling the agents when things change, until the picture
 matches what is real and the sessions can do their work accurately. So a goal's page and the roadmap
 say whose picture they are, who wrote them and when they were last checked. The herder corrects them
-the way they say everything else: by talking, with the goal or chapter open, and the agents rewrite it
+the way they say everything else: by talking, with the goal or phase open, and the agents rewrite it
 and say what changed. Nobody confirms goals one by one; the agents ask only when it is unsure (AH-2
 rules 63 to 67).
 
-## The period starts with its demo
+## The cycle starts with its demo
 
-A period's goals are drafted as the demo that will end it: a status slide with every goal, and one
+A cycle's goals are drafted as the demo that will end it: a status slide with every goal, and one
 slide per goal saying what will be shown in production. The deck is how the goals' state is shown, so
-the agents' loop runs through the goals and the deck together. All through the period the agents work to fill
+the agents' loop runs through the goals and the deck together. All through the cycle the agents work to fill
 those slides with real proof, and the empty ones are the gaps. At the end the herder presents the deck
-from the app, and the next period's deck is drafted, carrying what didn't land. The same loop
+from the app, and the next cycle's deck is drafted, carrying what didn't land. The same loop
 prepares any meeting, slides or material the herder asks for: what will be shown is drafted first,
 filled with proof up to the deadline, then presented or sent once the herder says yes (AH-15).
 
 ## The screens
 
-An app that adopts these specs is a handful of screens around one loop: the period's goals, shown as the
+An app that adopts these specs is a handful of screens around one loop: the cycle's goals, shown as the
 deck that will be demoed (AH-15), what waits on the herder, and what came of what they said. Their order
 says what to do first, and AH-19 sets it:
 
@@ -56,7 +56,9 @@ The talk control is on every one of them (AH-8).
 - **Assignment:** a job or a client the herder works for, with its own goals and coordinator (AH-2).
 - **Personal session:** the one session above every assignment, which holds the herder's personal
   context and splits what they say across assignments (AH-2).
-- **Chapter:** several periods of one assignment, with ending lines in pencil until they are true
+- **Cycle:** the stretch an assignment plans in, again and again, each ending with its demo; for many
+  teams a week (AH-2, AH-15).
+- **Phase:** several cycles of one assignment, with ending lines in pencil until they are true
   (AH-2).
 - **Card:** one question from a session to the herder (AH-3).
 - **Review page:** what a session writes when a card's note is not enough to decide well: the
@@ -80,12 +82,12 @@ The talk control is on every one of them (AH-8).
   (AH-14).
 - **Maker:** whoever builds and ships the app the herder uses. *Tell us* on every screen reaches them
   with a problem report (AH-14).
-- **Deliverable:** something to be shown or sent to an audience by a deadline: the period's demo, a
+- **Deliverable:** something to be shown or sent to an audience by a deadline: the cycle's demo, a
   meeting, slides or material sent. It is prepared as a deck (AH-15).
-- **Demo deck:** the state of the period's goals, shown as slides: a status slide, then one slide per goal with what will
+- **Demo deck:** the state of the cycle's goals, shown as slides: a status slide, then one slide per goal with what will
   be shown and its proof (AH-15).
 - **Hat:** a role the herder plays within one assignment, with its own goals and sources, sharing the
-  assignment's coordinator, period and levels (AH-2).
+  assignment's coordinator, cycle and levels (AH-2).
 - **Follow-up:** everything the herder said to the agents, with each step taken on it and whether it is
   done (AH-5).
 - **Why:** the view of what every goal, card and session serves, up to the levels the team's own
@@ -166,6 +168,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.35: the words *cycle*, for the repeating stretch (was *period*), and *phase*, for a step of the
+  roadmap (was *chapter*), across every spec and mock-up.
 - v0.34: AH-20 in the table; the word *standing loop*.
 - v0.25: the screens are the intended design, set by AH-19, no longer a suggested menu; AH-19 in the
   table.

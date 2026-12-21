@@ -42,7 +42,7 @@ way every day, where they worked.
 
 6. *This week* is the main screen: the week's overview (the plan, the standing goals, what is blocked,
    and what was handed over, each goal a dot in its light), then one slide per goal with its notes
-   (what is true now, and the next step). *Present* runs it full screen. It is the period's demo deck
+   (what is true now, and the next step). *Present* runs it full screen. It is the cycle's demo deck
    (AH-2 rule 54, AH-15 rules 12, 16 and 17).
 7. *Today* shows today's meetings and what is due today.
 8. *Your turn* shows the cards waiting on the herder, in *This week*'s order (AH-2 rules 46 to 53).
@@ -51,7 +51,7 @@ way every day, where they worked.
 
 ### Why we do it
 
-10. *Why* is the tree from the company's goals down to the period's goals, their cards and the sessions
+10. *Why* is the tree from the company's goals down to the cycle's goals, their cards and the sessions
     on them (AH-16).
 
 ### Behind the scenes

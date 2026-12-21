@@ -60,7 +60,7 @@ looking for things that have not happened, and stop without a word when a sessio
     answers, or sends anything beyond the agents.
 13. These loops MUST be held by every app that adopts this spec, each for the goals and assignments it
     serves: the coordinator's check (AH-10), each goal's stream (AH-2 rule 82), going over to the next
-    period (AH-2 rule 89), pacing on quota (AH-17), and following meetings (AH-11 rules 20 to 30). A
+    cycle (AH-2 rule 89), pacing on quota (AH-17), and following meetings (AH-11 rules 20 to 30). A
     team MAY add loops of its own for its own work, in its team files (AH-20 rule 3), with the same
     structure, clock and view; the spec does not name them.
 14. The coordinator MUST make sure every loop is set up and running: each check reads every loop's last

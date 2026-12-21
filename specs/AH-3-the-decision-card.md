@@ -27,7 +27,7 @@ A card is one question from one session to the herder. It has:
   or a tool's own page is not a review page; it goes in the note, or in the review page, as a link.
 - **who asked:** which session or work stream raised it, so the answer can go back (AH-5).
 - **the goal it serves** (AH-2), or that it serves none, so the herder sees what the answer moves.
-- **a number:** unique among the open cards and never used again in the same period, so several can
+- **a number:** unique among the open cards and never used again in the same cycle, so several can
   be answered in one line, and an answer that quotes an old number cannot land on a new card.
 
 ## Rules
@@ -49,10 +49,10 @@ A card is one question from one session to the herder. It has:
    is said or typed starts with the number of an open card, it answers those cards, a letter picking
    that offered answer, and anything else goes as talk.
 7. A card MUST name its goal or say `none`. An app MAY refuse a card that does neither, or one that
-   names a goal the current period does not have.
-8. Numbers SHOULD stay short. An app MAY start each period at 1, above any card still open from the
+   names a goal the current cycle does not have.
+8. Numbers SHOULD stay short. An app MAY start each cycle at 1, above any card still open from the
    last one, or keep one counter that never resets: both keep a number unique among the open cards and
-   never reused in a period.
+   never reused in a cycle.
 9. A session that asks the herder something in its own output instead of on a card ("OK to send?")
    has still asked. The coordinator MUST find such questions at its next check (AH-10) and raise each
    one as a card, with the session as the asker, so no question waits where the herder is not looking.
@@ -86,7 +86,7 @@ A card is one question from one session to the herder. It has:
     same Your turn, and they serve no goal unless they say one.
 15. The app MAY ask the herder a favour, such as feedback, a problem report or telling someone who
     runs agents too. It MUST ask at most once a month, only about a month that has ended and in which
-    the period's goals were checked, never before the herder has used the app for 30 days, never while
+    the cycle's goals were checked, never before the herder has used the app for 30 days, never while
     the first run's card is open, and never for the same month twice. The card MUST say first that it
     comes from the app's makers and is not about the herder's goals: among the sessions' own cards, a
     favour that reads like one of them is taken for a question about the work. The favour card serves
