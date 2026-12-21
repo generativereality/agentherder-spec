@@ -62,6 +62,8 @@ The talk control is on every one of them (AH-8).
 - **Review page:** what a session writes when a card's note is not enough to decide well: the
   recommendation, the evidence, the alternatives and what each answer leads to, opened from the card
   (AH-4).
+- **Standing loop:** work a session does again and again to hold a standing goal, on the app's clock
+  and woken by forwarded events (AH-9).
 - **Check:** one pass by the coordinator over the sessions and their goals, run on a clock (AH-10).
 - **Commitment:** a goal the herder promised others, as part of a plan their team agreed (AH-2).
 - **Source:** a place outside the sessions where work for the herder arrives, such as meetings or the team
@@ -121,6 +123,7 @@ promises, a SHOULD is strong advice, a MAY is left to you.
 | AH-17 | [Quota](AH-17-quota.md) | draft |
 | AH-18 | [Rulings](AH-18-rulings.md) | draft |
 | AH-19 | [The screens](AH-19-the-screens.md) | draft |
+| AH-20 | [What every session can do](AH-20-what-every-session-can-do.md) | draft |
 
 Plain wireframes of the screens the specs describe are in [mockups](../mockups/). They show what is on
 a screen and where, not how it should look.
@@ -163,6 +166,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.34: AH-20 in the table; the word *standing loop*.
 - v0.25: the screens are the intended design, set by AH-19, no longer a suggested menu; AH-19 in the
   table.
 - v0.23: adds AH-18 *Rulings* and the word *ruling*; an app's instructions to its sessions name

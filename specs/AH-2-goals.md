@@ -505,7 +505,7 @@ and the round it writes into the week's file in the week of 10 January:
     check, without waiting for the herder to name it. Only when the next step cannot be worked out from
     the goal, its why (AH-16) and the herder's rulings (AH-18) does it ask the herder, on a card asking
     what the next step is.
-82. A stream on a goal SHOULD run its own loop on a clock: take the goal's next step, record it (AH-5
+82. A stream on a goal SHOULD have its own standing loop, on the app's clock (AH-9 rules 10 and 11): take the goal's next step, record it (AH-5
     rule 8), and put a card to the herder when it is blocked or its next step is unclear.
 
 ## Adopting AH-2
@@ -535,6 +535,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.34: a stream's loop is a standing loop on the app's clock (rule 82, AH-9).
 - v0.32: going over to the next period (rules 85 to 91): one action in This week kicks off the team's
   own process for it, and a card comes when the next plan's draft is ready (85, 91); the draft offered as
   a change for the team to review on the herder's yes, shown in This week as one more period to step to,

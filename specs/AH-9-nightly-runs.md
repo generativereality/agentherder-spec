@@ -32,6 +32,47 @@ A session started at a set time with a written instruction and a scope, without 
 9. The instruction a scheduled run follows SHOULD be kept apart from its time, so the herder or a
    session can change what the run does without setting the schedule again.
 
+### Standing loops
+
+A **standing loop** is work a session does again and again to hold a standing goal (AH-2 rule 40): the
+coordinator's check, a stream taking its goal's next step, pacing on quota. The app holds the loops and
+their clock, and the sessions do the work. Sessions that each keep a clock of their own spend quota
+looking for things that have not happened, and stop without a word when a session moves.
+
+10. The app MUST hold every standing loop, written down where it survives any session: its name, the
+    session that does its work, the standing goal it holds, when it runs, which events wake it (rule
+    12), its instruction or where that is (rule 9), and its last and next run. A standing loop keeps
+    rules 1 to 9 like any scheduled run.
+11. The clock MUST be the app's. At a loop's time the app sends its session one short line, the loop's
+    name and where its instruction is, and the session does the work. A session at work still gets the
+    line: it waits, queued, until the turn ends, so it never interrupts the work (AH-10 rule 10). At most
+    one line waits per loop; a loop that is behind adds nothing more. Only text typed in the session's
+    box, by the herder or anyone, holds a line back, and it is tried again at the loop's next time. A
+    session MUST NOT keep a clock of its own for a standing loop; a short watch inside one task stays
+    its own (rule 7). A loop that reaches people keeps the herder's quiet hours (AH-10 rule 15).
+12. Events MUST be forwarded, not polled. The app watches, with no model in the watching, for the events
+    a loop waits on, and when one happens sends one line to that loop's session, the coordinator's
+    unless the loop names another. It MUST watch what it sees itself: the herder's answers and talk
+    (AH-5, AH-8), a session stopping, starting or moving, a file arriving in a folder the herder named
+    (AH-11 rule 14), and a plan's use crossing the herder's warning share (AH-17 rule 3). It MAY watch
+    what it is given access to, such as a pull request or issue changing, new mail or chat addressed to
+    the herder, or a meeting starting (AH-11). A watcher only notices and forwards: it never decides,
+    answers, or sends anything beyond the agents.
+13. These loops MUST be held by every app that adopts this spec, each for the goals and assignments it
+    serves: the coordinator's check (AH-10), each goal's stream (AH-2 rule 82), going over to the next
+    period (AH-2 rule 89), pacing on quota (AH-17), and following meetings (AH-11 rules 20 to 30). A
+    team MAY add loops of its own for its own work, in its team files (AH-20 rule 3), with the same
+    structure, clock and view; the spec does not name them.
+14. The coordinator MUST make sure every loop is set up and running: each check reads every loop's last
+    run (AH-10 rule 28), and a loop that missed its run, or has no session, is put right or comes to the
+    herder as a card (AH-3).
+15. A loop MUST show as gone the moment its session stops, restarts or moves, until it has a session
+    again (rule 8).
+16. A loop whose line is not taken up within three of its times, or within an hour, whichever comes
+    first, is **stuck**. The app MUST show it as stuck, with its session and since when (AH-1 rule 18),
+    and send the coordinator an event (rule 12), which wakes the session, briefs another, or puts a card
+    to the herder (rule 14).
+
 ## Adopting AH-9
 
 means your app's unattended runs stay within their instruction and the standing approvals, turn
@@ -46,6 +87,11 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.34: standing loops (rules 10 to 16): the app holds every loop and its clock and sends the
+  session one line at its time, queued while it is at work, one waiting per loop; a loop not taken up
+  within three of its times or an hour is stuck, shown and handed to the coordinator (16); events are forwarded by watchers with no model in them, not polled; the
+  loops every app holds, and a team's own; the coordinator makes sure each ran; a loop without a
+  session shows as gone.
 - v0.5: a schedule outlives its session or shows as gone (rule 8); a run's instruction is kept apart
   from its time (rule 9).
 - v0.2: runs a session sets for itself at a set time (rule 7); open questions.

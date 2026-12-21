@@ -114,6 +114,12 @@ looking, put to the herder instead, turns the check back into the herder's job.
     deliverable's deadline, one check MUST measure its goals again and update every light and frame,
     so no slide shows a state older than that check (AH-15 rule 11).
 
+### The loops
+
+28. Every check MUST read each standing loop's last run against its time (AH-9 rule 14), and put right,
+    or raise as a card, a loop that missed its run or has no session. The check is itself a standing
+    loop on the app's clock (AH-9 rule 11).
+
 ## Adopting AH-10
 
 means your coordinator checks on a clock, and each check reads the herder's answers, the streams and
@@ -132,6 +138,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.34: every check reads each standing loop's last run, and the check is itself a loop on the
+  app's clock (rule 28).
 - v0.23: a ruling on how the coordinator works is kept as a ruling (rule 16, AH-18).
 - v0.16: the check fills the proof frames of the demo deck and of every deliverable's deck, and a check
   runs in the hour before each deadline (rule 27, AH-15); the plan for the next period comes with its deck (rule 20).
