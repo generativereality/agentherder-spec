@@ -174,6 +174,30 @@ job, after the answer has gone.
     with why (AH-5 rule 6). The card records when and why it was withdrawn, and by which session. An
     answered card cannot be withdrawn.
 
+### Hearing nothing
+
+29. While recording, the answer box MUST show what the microphone hears as a waveform that moves
+    sideways, in one direction, as it records, so the herder sees that it is working. The phone shows
+    the same. When the microphone has given nothing at all for a few seconds after recording starts,
+    the box MUST say so while it is still recording (*The microphone hears nothing*), not only after it
+    stops. The note MUST wait out the moment a microphone takes to start giving sound, and a pause in
+    speech never brings it.
+30. A recording, or a part added to one (rule 21), that was silent all through MUST NOT be sent as the
+    herder's words: the box keeps nothing of it and says why. When the host's text for a recording is
+    only what a transcriber writes for silence or noise (one short phrase, such as *Thank you.*, alone or
+    said over and over), it MUST NOT go to the coordinator as the herder's words either: the card opens
+    again with the recording still there to play, and says why (rule 26).
+
+### A recording that survives
+
+31. While recording, the device recording it MUST write the audio to disk as it goes, so a quit, a
+    crash or a restart loses at most the last few seconds. On the next start, a take that was being
+    recorded MUST come back in its box as a recording kept (rule 21: its length, play, *Add more*,
+    *Send* and *Discard*), marked that it was cut off when the app stopped. A take that cannot be read
+    back MUST NOT stop the box from sending: the box says it could not be read, keeps the file, and
+    still sends what was typed and attached. The app MUST NOT restart itself, for an update or anything
+    else, while a recording is being made.
+
 ## Adopting AH-3
 
 means your app shows cards with these parts and keeps these rules. How you store, sync or notify is
@@ -189,6 +213,10 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.39: the box shows what the microphone hears as a waveform moving sideways while recording, and
+  says when the microphone has given nothing at all for a few seconds after it starts (rule 29); silence, or a transcriber's phrase for it, is never sent as the herder's words (30); a take being recorded survives a quit, a crash or a restart,
+  and the app never restarts itself mid-recording (31). From three
+  spoken answers that were silence all through, one written down as *Thank you.* and delivered.
 - v0.18: a card's review page is about its question (rule 1); a card never asks the herder to take a
   step the herd can take (27); withdrawing a card nobody needs answered (28).
 - v0.15: the note is Markdown, shown formatted, its links opening in the browser; a pull request, a
