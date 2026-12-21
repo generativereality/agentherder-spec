@@ -2,10 +2,10 @@
 
 **Status:** draft · **Since:** v0.25
 
-**Why.** The herder works backwards from the demo. The main screen is the week's demo overview: the
+**Why.** The person works backwards from the demo. The main screen is the week's demo overview: the
 plan, the standing goals, what is blocked, and whether each goal is demoable in production, with the
 agents drafting the slides the week will fill. Everything else on the menu is in the order of the loop
-around it: what waits on the herder, what came of what they said, then why the work is done, then the
+around it: what waits on the person, what came of what they said, then why the work is done, then the
 agents at work. These screens are the intended design, not a suggestion: they come from an app run that
 way every day, where they worked.
 
@@ -25,13 +25,13 @@ way every day, where they worked.
 
 ### Wearing
 
-3. When the herder wears more than one hat (AH-2 rule 68), a picker headed **Wearing** MUST sit at the
+3. When the person wears more than one hat (AH-2 rule 68), a picker headed **Wearing** MUST sit at the
    top of the menu, offering all hats or one. Picking a hat narrows *This week*, *Your turn* and *Why*
    to that hat's goals (AH-2 rule 69), and *This week* shows that hat's own deck (AH-15 rule 16). With
    one hat, no picker shows.
 4. A private hat (AH-2 rule 72) MUST be marked *(private)* in the picker, and its goals and deck appear
-   only on the herder's own screen. Its deck reaches anyone else only by being pushed to the hat's own
-   private place (AH-2 rule 71), and only after the herder says yes on a card (AH-3), each time.
+   only on the person's own screen. Its deck reaches anyone else only by being pushed to the hat's own
+   private place (AH-2 rule 71), and only after the person says yes on a card (AH-3), each time.
 
 ### Live
 
@@ -45,8 +45,8 @@ way every day, where they worked.
    (what is true now, and the next step). *Present* runs it full screen. It is the cycle's demo deck
    (AH-2 rule 54, AH-15 rules 12, 16 and 17).
 7. *Today* shows today's meetings and what is due today.
-8. *Your turn* shows the cards waiting on the herder, in *This week*'s order (AH-2 rules 46 to 53).
-9. *Follow-up* is one list, in the order things happened, of everything the herder said or answered
+8. *Your turn* shows the cards waiting on the person, in *This week*'s order (AH-2 rules 46 to 53).
+9. *Follow-up* is one list, in the order things happened, of everything the person said or answered
    (AH-5 rules 6 and 8) and everything that came in for them from other people: a message, a mail, a
    mention the agents read (AH-11 rule 19). Each shows what came of it, until every one has an action.
    The phone's Follow-up is the same list (rule 2).
@@ -64,7 +64,7 @@ way every day, where they worked.
 ## Adopting AH-19
 
 means your app is laid out around the week's demo: the deck first, then today, what waits on the
-herder and what came of what they said; why the work is done and the agents at work after that; anything
+person and what came of what they said; why the work is done and the agents at work after that; anything
 still being tried kept apart until it is useful.
 
 ## Open questions
@@ -75,6 +75,6 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.36: Follow-up is one list in time order of what the herder said and what came in for them from
+- v0.42: Follow-up is one list in time order of what the person said and what came in for them from
   other people (rule 9); Activity is sessions only (11).
 - v0.25: first draft, the screens of an app run this way every day, written in as the intended design.
