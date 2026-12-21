@@ -135,7 +135,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.42: the talk control shows the input level and never sends silence, on the phone too (rule 17,
+- v0.39: the talk control shows the input level and never sends silence, on the phone too (rule 17,
   AH-3 rules 29 and 30).
 - v0.38: the talk control never opens a sheet or a modal: the herder talks while moving through the
   whole app; on a phone it is a mic in the tab bar or a box directly above it (rule 12).
