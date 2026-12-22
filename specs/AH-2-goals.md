@@ -135,8 +135,7 @@ Roles within one assignment are hats (rules 68 to 72), not assignments.
     while it has no goals. It is never set by hand.
 30. The app MUST let the person narrow its views to one assignment, and show all of them together
     (*All*). A switch at the top SHOULD show each assignment's light, its cycle length and how many
-    cards wait on the person for it. An app that carries the person's work among other things MAY put
-    its own navigation in the switch's place (AH-19 rule 12).
+    cards wait on the person for it.
 31. What the person says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
     15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
@@ -467,9 +466,7 @@ come back.
     like any goal of the cycle (rules 4, 5, 10). Rounds are the app's to write, never a session's.
 77. An `always` or `as it comes` goal, and an `until` goal before its day, MUST be measured at every full check in place,
     like a standing goal (rules 40, 41). An `until` goal past its day MUST NOT be shown or checked.
-78. A goal MAY name an **app** (`app`): another app on the same computer whose work it covers, such as a
-    bookkeeping app for the books. That app's cards that name no goal MUST count under the goal, in This
-    week and in Your turn. The app that asked a card still acts on it (AH-5); naming it only places it.
+78. Removed in v0.47. The number is not used again.
 79. A goal MAY say where it came from (`from`): `ticked` on a list of what the person wants help with,
     `said` by the person, or `carried` from a cycle before (rule 42).
 80. The goals view SHOULD group goals by rhythm where it lists more than the cycle's own: *This week*,
@@ -484,8 +481,7 @@ The file, as the reference app writes it (`Notes/goals/standing.md`):
 - rhythm: month
 - due: 10th
 - round: {last month}'s books are ready
-- app: clerkai
-- assignment: Augmented Mind
+- assignment: Own company
 - from: ticked
 - last_round: 2026-12
 
@@ -507,8 +503,7 @@ and the round it writes into the week's file in the week of 10 January:
 - rhythm: month
 - due: 2027-01-10
 - standing: books-ready
-- app: clerkai
-- assignment: Augmented Mind
+- assignment: Own company
 - from: standing
 ```
 
@@ -556,14 +551,14 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.47: a goal no longer names an app (rule 78 is gone), and the assignment switch is the app's own
+  (rule 30): this spec covers this app only.
 - v0.46: the agents write to the team's place the way a teammate does: changes for the team to review
   (a pull request, or the edited file in a synced folder), on the person's yes or a standing yes for
   that kind of change; never a layout of the app's own, never a push to the team's main line, never
   merging their own change (intro, rule 59); a correction is offered as such a change (62), and the next
   cycle's draft is one case of it (85), no longer the exception. Life and family stays one example of
   an assignment; rule 84 and the no-cycle exception in rule 26 are gone.
-- v0.45: an app that carries the person's work among other things may put its own navigation in the
-  assignment switch's place (rule 30, AH-19 rule 12).
 - v0.44: an assignment is any party that expects things of the person, their own life and family
   included (rules 26, 84); life may have no cycle: its goals come back or are kept, its rounds land in
   the week of their due date, and what is read for it stays out of work places like a private hat's.
@@ -587,8 +582,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   can't be worked out (rule 81); each stream runs its own loop (82).
 - v0.21: one goals model (rules 73 to 80): every goal has a rhythm (week, month, quarter, year,
   always, until a date); a goal that comes back says when each round is due, and the app writes each
-  round into the period's goals once, which the coordinator then checks like any goal; a goal may name
-  the app whose cards it brings in, and where it came from. Standing goals point to it (rule 41).
+  round into the period's goals once, which the coordinator then checks like any goal; a goal may say
+  where it came from. Standing goals point to it (rule 41).
 - v0.18: hats within one assignment (rules 68 to 72); demoable means this period's scope in production,
   and only demoable is green (9, 10); an overdue check is shown, with who was to run it (11); a session on
   every goal (24); This week is the deck (54, AH-15); the view by person is optional, across hats (44).

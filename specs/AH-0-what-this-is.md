@@ -170,6 +170,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.47: rules about other apps are gone (AH-2 rules 30 and 78, AH-19 rules 12 and 13).
 - v0.46: the agents write to the team's place as a teammate does, as changes for the team to review
   (AH-2 rule 59); life and family stays one example of an assignment, with no rule of its own (AH-2);
   the microphone's level may be shown as a meter (AH-3 rule 29).
