@@ -40,9 +40,9 @@ way every day, where they worked.
 
 ### Your week
 
-6. *This week* is the main screen: the week's overview (the plan, the standing goals, what is blocked,
-   and what was handed over, each goal a dot in its light), then one slide per goal with its notes
-   (what is true now, and the next step). *Present* runs it full screen. It is the cycle's demo deck
+6. *This week* is the main screen: the deck's slides first, one per goal with its notes (what is true
+   now, and the next step), then the week's overview (the plan, the standing goals, what is blocked, and
+   what was handed over, each goal a dot in its light). *Present* runs it full screen. It is the cycle's demo deck
    (AH-2 rule 54, AH-15 rules 12, 16 and 17).
 7. *Today* shows today's meetings and what is due today.
 8. *Your turn* shows the cards waiting on the person, in *This week*'s order (AH-2 rules 46 to 53).
@@ -87,6 +87,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.48: This week shows the slides first, the overview after them (rule 6, AH-15 rule 17).
 - v0.45: inside another app (rules 12 and 13): a host app may replace the assignment switch with its
   own navigation, and show the screens as tabs inside an assignment.
 - v0.42: Follow-up is one list in time order of what the person said and what came in for them from
