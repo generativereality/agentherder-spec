@@ -106,26 +106,27 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     cycle (AH-2 rule 14). A goal held up outside stays in the plan's or the handed group, marked on its
     own row (AH-2 rule 45), and never in *blocked* while someone chases it: nearly every goal waits on
     someone, so waiting outside is not a group.
-17. The goals view (*This week*) MUST be the demo deck, and MUST open on its slides: the deck's title and
-    overview, then each goal's slide in the deck's order, to scroll through. The status slide comes after
-    the slides, then the goals that have no slide yet. Without a deck, the status slide comes first, with
-    a line saying the deck is being drafted and by whom (rule 26). Selecting a goal on the status slide
-    goes to its slide.
+17. The goals view (*This week*) MUST be the demo deck: the status slide is the screen, and below it each
+    goal's slide in order, to scroll through. Selecting a goal on the status slide goes to its slide.
     Under each slide, as a presenter's notes, are what to say about it (the slide's own notes) and the
     working parts: the fact now, the next step and who
     takes it, what it waits on, the sessions on it, its open cards (answerable there, as in Your turn),
     and when it was last checked and by whom. They are never on the slide. The talk control talks about
     the slide on screen. A goal's page (AH-2 rule 67) opens with the same slide. ([desktop](../mockups/demo-status-slide-desktop.svg),
     [goal's page, phone](../mockups/goal-page-phone.svg))
-18. The phone MUST show the same deck in the same order (AH-8 rule 18): the slides first, then the
-    status slide, and each goal's slide small at the top of its page. Presenting full screen (rule 12) is on the desktop.
+18. The phone MUST show the same deck (AH-8 rule 18): the status slide as This week's overview and each
+    goal's slide small at the top of its page. Presenting full screen (rule 12) is on the desktop.
 19. Every check through the cycle fills the demo deck (rule 9; AH-10 rule 27).
 20. A goal that didn't land MUST carry its slide into the next cycle's deck, marked as carried, or be
     dropped with its reason (AH-2 rule 22).
 26. The app MUST name, at every check (AH-10) and on its own clock between checks, each cycle of an
     assignment, the current one and the next, whose goals have no drafted deck, and each goal of a
     cycle's plan that has no slide, and tell the session that drafted those goals, once, so the deck is
-    drafted in the same pass as the goals (rule 15). A standing goal (AH-2 rule 40) needs no slide of its own: it shows on the status slide (rule 16).
+    drafted in the same pass as the goals (rule 15). A standing goal (AH-2 rule 40) needs no slide of its
+    own: it shows on the status slide (rule 16).
+27. When the person asks for the cycle's slides, or to update them, without naming other slides, they
+    mean the cycle's demo deck: it never starts a separate deliverable (rule 21). That deck's first
+    version exists from the day the goals do, and it is what the work aims at all through the cycle.
 
 ### A meeting, slides, or anything else to show
 
@@ -165,8 +166,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.48: This week opens on the slides, the status slide after them (rules 17 and 18); the app names a
-  cycle whose goals have no deck, or a plan goal with no slide, and tells whoever drafted them (26).
+- v0.48: the app names a cycle whose goals have no deck, or a plan goal with no slide, and tells
+  whoever drafted them (26); asking for the cycle's slides means its demo deck, never a separate one (27).
 - v0.23: the herder's rulings on a deck are kept as rulings (rule 13, AH-18).
 - v0.18: This week is the deck, its slides scrolled with presenter's notes under each (rule 17);
   the status slide's groups are the plan, standing, blocked and handed, with no group for waiting
