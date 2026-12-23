@@ -59,7 +59,7 @@ looking for things that have not happened, and stop without a word when a sessio
     the person, or a meeting starting (AH-11). A watcher only notices and forwards: it never decides,
     answers, or sends anything beyond the agents.
 13. These loops MUST be held by every app that adopts this spec, each for the goals and assignments it
-    serves: the coordinator's check (AH-10), each goal's stream (AH-2 rule 82), going over to the next
+    serves: the coordinator's check, started by the app itself (AH-10 rule 13), each goal's stream (AH-2 rule 82), going over to the next
     cycle (AH-2 rule 89), pacing on quota (AH-17), and following meetings (AH-11 rules 20 to 30). A
     team MAY add loops of its own for its own work, in its team files (AH-20 rule 3), with the same
     structure, clock and view; the spec does not name them.
@@ -87,6 +87,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.49: the coordinator's check is started by the app itself (rule 13, AH-10 rule 13).
 - v0.34: standing loops (rules 10 to 16): the app holds every loop and its clock and sends the
   session one line at its time, queued while it is at work, one waiting per loop; a loop not taken up
   within three of its times or an hour is stuck, shown and handed to the coordinator (16); events are forwarded by watchers with no model in them, not polled; the

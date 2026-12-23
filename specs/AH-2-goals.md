@@ -301,6 +301,9 @@ question is the only loud thing on it.
     (*I've prepared Friday's session. Go through it now?*). A step and a card are written in plain
     words for the person: no cycle keys (*W51*), no notes the session wrote to itself (*carry into*,
     *per the invite*), and days as days.
+84. A goal's next step MUST NOT ask the person to type, click or run something: such a step belongs to
+    a session. A decision only the person can take goes on a card (AH-3), with the step among its
+    answers, and the session takes the step on the answer.
 53. The count on Your turn MUST count everything waiting, whatever the screen is narrowed to.
 
 ### This week and the Roadmap
@@ -551,6 +554,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.49: a next step never asks the person to type, click or run something; a decision only they can
+  take goes on a card with the step among its answers (rule 84).
 - v0.47: a goal no longer names an app (rule 78 is gone), and the assignment switch is the app's own
   (rule 30): this spec covers this app only.
 - v0.46: the agents write to the team's place the way a teammate does: changes for the team to review
