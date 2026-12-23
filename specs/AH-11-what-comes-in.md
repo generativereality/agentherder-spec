@@ -104,13 +104,14 @@ the sources the coordinator reads.
     says so as a step on the meeting, and the person is not asked to join it for the agents.
 22. A following stream MUST only listen, whatever the source: it MUST NOT speak, write in the meeting's
     chat, or act in the meeting tool (rule 14).
-23. Everyone in the meeting MUST be able to see that the person's agent is following it. Where the
-    source joins the meeting, such as a bot, it MUST show as present under a name that says whose agent
-    it is. Where the source adds no one to the meeting, such as the meeting tool's own live transcript
-    or a recording on the person's device, the meeting MUST still be told: by the meeting tool's own
-    notice that recording or transcription is on, together with the person saying whose agent is
-    listening, and the app MUST remind the person to say so when the follow starts. An agent MUST NOT
-    listen hidden.
+23. The person chooses how their agent is present in a meeting: **as themselves**, through their own
+    signed-in account, which is the default, since an invited person is let in without anyone approving
+    it and the meeting is not disturbed; or **as a participant of its own**, under a name that says whose
+    agent it is. Joined as the person, or from a source that adds no one to the meeting (the meeting
+    tool's own live transcript, a recording on the person's device), the others cannot see that an agent
+    is listening. The app MUST tell the person so before the first meeting followed that way, and that
+    telling the others, where their workplace or the law asks for it, is theirs to do. An agent MUST NOT
+    turn on a recording or a transcript for the whole meeting without the person's yes.
 24. It MUST follow only meetings the person is invited to, only where the meeting allows recording or
     transcription, and MUST stop when the meeting ends, when the person stops it, or when anyone in the
     meeting asks it to. Stopping ends the source too: a bot leaves the meeting, a recording on the
@@ -151,6 +152,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.56: the person chooses whether their agent joins a meeting as themselves, the default, or as a
+  participant of its own; the app says once when the others cannot see it (rule 23, which asked for the
+  agent to be seen always).
 - v0.42: what came in is shown in Follow-up, beside what the person said (rule 19, AH-19 rule 9).
 - v0.34: a source may be read by a session the coordinator briefs, and what the app's watchers forward
   arrives the same way (rule 2).
