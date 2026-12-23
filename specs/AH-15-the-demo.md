@@ -123,6 +123,14 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 19. Every check through the cycle fills the demo deck (rule 9; AH-10 rule 27).
 20. A goal that didn't land MUST carry its slide into the next cycle's deck, marked as carried, or be
     dropped with its reason (AH-2 rule 22).
+26. The app MUST name, at every check (AH-10) and on its own clock between checks, each cycle of an
+    assignment, the current one and the next, whose goals have no drafted deck, and each goal of a
+    cycle's plan that has no slide, and tell the session that drafted those goals, once, so the deck is
+    drafted in the same pass as the goals (rule 15). A standing goal (AH-2 rule 40) needs no slide of its
+    own: it shows on the status slide (rule 16).
+27. When the person asks for the cycle's slides, or to update them, without naming other slides, they
+    mean the cycle's demo deck: it never starts a separate deliverable (rule 21). That deck's first
+    version exists from the day the goals do, and it is what the work aims at all through the cycle.
 
 ### A meeting, slides, or anything else to show
 
@@ -162,6 +170,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.53: the app names a cycle whose goals have no deck, or a plan goal with no slide, and tells
+  whoever drafted them (26); asking for the cycle's slides means its demo deck, never a separate one (27).
 - v0.50: a slide is drawn once, as a picture, and is the same picture on every device (rule 6).
 - v0.23: the herder's rulings on a deck are kept as rulings (rule 13, AH-18).
 - v0.18: This week is the deck, its slides scrolled with presenter's notes under each (rule 17);
