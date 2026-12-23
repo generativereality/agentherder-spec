@@ -168,6 +168,19 @@ Both take the person's words the way every answer does: typed, spoken or with fi
     The check writes waiting recordings down, reads every new report, and turns each into work or a
     reply. A report line nobody reads is worse than none: the person believes they were heard.
 
+### A report as an issue
+
+34. A report the person sends MAY also go to the makers as an issue in their issue tracker. When it does,
+    the app MUST NOT open the issue itself with a fixed command: it hands the report to the person's own
+    coordinator (AH-1), which opens the issue as an agent. The coordinator:
+    - looks first for an open issue about the same problem, and adds to that one instead of opening
+      another;
+    - adds what it knows of the person's setup and of what they were doing when it went wrong;
+    - leaves out anything private to the person's work (rules 22 and 23);
+    - asks the person on a card (AH-3) only when what went wrong is unclear.
+
+    The report is kept on the person's device either way, with what was sent and where (rule 26).
+
 ## Infrastructure
 
 What a maker needs to run this. None of it is a rule on how to build it; any parts that keep rules 28
@@ -213,6 +226,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.51: a report that goes to the makers as an issue is opened by the person's coordinator as an
+  agent, never by the app with a fixed command (rule 34).
 - v0.13: first draft: *Something's off?* on every card (rules 1 to 8), what the herd gets back through
   the coordinator (9 to 14), *Also send to the makers* (15, 16), *Tell us* from every screen (17 to 27),
   the report endpoint (28 to 33), and what a maker needs to run it.
