@@ -36,7 +36,7 @@ again and every gap closed or turned into a card.
    or send it to the stream that owns it, starting a stream if none does (AH-2 rule 81); every gap
    (AH-2 rules 13, 17, 23 to 25) the same. It raises a card only when the next step cannot be worked
    out from the goal, its why (AH-16) and the person's rulings (AH-18), and never a next step that asks
-   the person to type, click or run something (AH-2 rule 84). It keeps the demo deck's slides current
+   the person to type, click or run something (AH-2 rule 93). It keeps the demo deck's slides current
    as it goes (AH-15 rule 19).
 8. **One report, or none.** It SHOULD tell the person only what changed since the last check, in one
    message, and nothing at all when nothing did. A check that found nothing new is still logged, so a
@@ -145,7 +145,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.49: the app starts each coordinator's check itself, as a standing loop, about every thirty
+- v0.54: the app starts each coordinator's check itself, as a standing loop, about every thirty
   minutes in office hours (rule 13); the check goes through every goal one by one and takes or sends
   every next step (rules 6 and 7).
 - v0.34: every check reads each standing loop's last run, and the check is itself a loop on the

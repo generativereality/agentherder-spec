@@ -87,7 +87,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.49: the coordinator's check is started by the app itself (rule 13, AH-10 rule 13).
+- v0.54: the coordinator's check is started by the app itself (rule 13, AH-10 rule 13).
 - v0.34: standing loops (rules 10 to 16): the app holds every loop and its clock and sends the
   session one line at its time, queued while it is at work, one waiting per loop; a loop not taken up
   within three of its times or an hour is stuck, shown and handed to the coordinator (16); events are forwarded by watchers with no model in them, not polled; the
