@@ -22,9 +22,10 @@ again and every gap closed or turned into a card.
 2. **The person's answers.** It MUST read every answer the person gave since the last check, from
    every place the person answers (AH-8), act on each one or hand it to the stream that owns it
    (AH-5), and mark where it read up to, so no answer is read twice or missed.
-3. **The streams.** It MUST read each stream's latest record (AH-1 rule 7). A stream that is idle with
-   a next step that needs no decision from the person SHOULD be sent that step. A stream that is at
-   work MUST NOT be sent anything (rule 10).
+3. **The streams.** It MUST read each stream's latest record (AH-1 rule 7). A stream that is idle with a
+   next step that needs no decision from the person SHOULD be sent that step. A stream that is at work
+   MUST NOT be interrupted (rule 10): its next step goes in its queue (AH-6), and it takes it when it is
+   done.
 4. **Questions asked outside cards.** It MUST look in each stream's latest output for questions put to
    the person there, and raise each as a card (AH-3 rule 9).
 5. **What came in.** It MUST read the sources the person named (AH-11) since the last check.
@@ -33,11 +34,12 @@ again and every gap closed or turned into a card.
    not from the streams' reports alone and not only the goals the news came in on, and only then move
    the view's *last checked* time (AH-2 rule 11).
 7. **Every next step taken.** For every goal, before the check ends, it MUST take the next step itself
-   or send it to the stream that owns it, starting a stream if none does (AH-2 rule 81); every gap
-   (AH-2 rules 13, 17, 23 to 25) the same. It raises a card only when the next step cannot be worked
-   out from the goal, its why (AH-16) and the person's rulings (AH-18), and never a next step that asks
-   the person to type, click or run something (AH-2 rule 93). It keeps the demo deck's slides current
-   as it goes (AH-15 rule 19).
+   or send it to the stream that owns it, starting a stream if none does (AH-2 rule 81), or put it in
+   that stream's queue while the stream is at work (rule 3), which counts as taken; every gap (AH-2
+   rules 13, 17, 23 to 25) the same. It raises a card only when the next step cannot be worked out from
+   the goal, its why (AH-16) and the person's rulings (AH-18), and never a next step that asks the
+   person to type, click or run something (AH-2 rule 93). It keeps the demo deck's slides current as it
+   goes (AH-15 rule 19).
 8. **One report, or none.** It SHOULD tell the person only what changed since the last check, in one
    message, and nothing at all when nothing did. A check that found nothing new is still logged, so a
    quiet check can be told from a check that never ran.
@@ -145,6 +147,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: a stream at work gets its next step in its queue, never in the middle of its work (rules 3 and
+  7).
 - v0.54: the app starts each coordinator's check itself, as a standing loop, about every thirty
   minutes in office hours (rule 13); the check goes through every goal one by one and takes or sends
   every next step (rules 6 and 7).

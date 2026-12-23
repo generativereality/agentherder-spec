@@ -36,10 +36,10 @@ Both take the person's words the way every answer does: typed, spoken or with fi
    - **The writing sounds like AI**: it asks what the person would say, then rebuilds the piece from
      their words. Offered only on a card that carries writing meant for other people (a draft, a post,
      a message), because on any other card it means nothing.
-   - **You misunderstood me**: it says what it understood and checks with the person before acting.
    - **It's not good enough**: it explains its reasoning honestly and where it falls short, then does
      better, or says it can't and what would make it possible.
    - **Wrong question**: it asks something better, or withdraws the card.
+   - **Already asked**: it finds the card that already asks this, and withdraws this one.
    - **Bring it up to date**: it redoes the card with what it knows now, the person's later answers and
      the latest instructions, or drops it if it is no longer needed.
    - **Not relevant to me**: the card is dropped and the reason remembered.
@@ -54,9 +54,9 @@ Both take the person's words the way every answer does: typed, spoken or with fi
 6. *Send back* MUST work with one reason and no words, and MUST NOT be offered with no reason picked:
    words alone are an answer, and the card's own box takes them.
 7. Sending closes the card. With any reason but *Not relevant to me* it is answered, and its answer
-   reads as what the person did (*Something's off: You misunderstood me. I sell to firms, not
-   founders.*). *Not relevant to me* alone dismisses it, which is a no (AH-3 rule 5). The reasons MUST
-   be kept with the card, by name, so how often each comes up can be counted.
+   reads as what the person did (*Something's off: Wrong question. I sell to firms, not founders.*).
+   *Not relevant to me* alone dismisses it, which is a no (AH-3 rule 5). The reasons MUST be kept with
+   the card, by name, so how often each comes up can be counted.
 8. The card MUST then show a receipt in place of the answers: *Sent back.*, what will happen for each
    reason picked, and whether it went to the makers. If it did not reach them, the receipt MUST say so
    and why. The send-back itself MUST NOT wait on the report, or fail because the report failed.
@@ -77,9 +77,9 @@ Both take the person's words the way every answer does: typed, spoken or with fi
     same thing again. Its next card on it MUST show that it heard: *Here's what I understood: … Is that
     right?*, the person's own lines marked in a rebuilt draft, or why it withdrew the card. It MUST NOT
     be the same card again in other words (AH-3 rule 5).
-12. For *Something's broken in the app*, the stream MUST NOT try to fix the app, and MUST NOT repeat
-    the step that failed the same way. If the card only existed because of the failure, it drops it;
-    otherwise it asks again on a new card once the step can work, or finds another way.
+12. For *Something's broken in the app*, the stream MUST NOT try to fix the app, and MUST NOT repeat the
+    step that failed the same way. The card stays closed: the stream MUST NOT redraft it or ask it
+    again, and carries on with what does not depend on it.
 13. What was off and what the stream will do differently SHOULD be written where the agents read it
     before similar work (AH-5 rule 7), in the person's words, so the same send-back is never needed
     twice.
@@ -103,9 +103,10 @@ Both take the person's words the way every answer does: typed, spoken or with fi
     *Something wrong here? Tell us*, a bug or an idea. It MUST NOT be hidden in a menu, and MUST NOT
     cover the cards or the talk control. Where the line cannot fit, one short *Report a problem* MAY
     stand for it.
-18. The line opens the report box: what happened, in the answer box (typed, spoken, files and
-    pictures); an optional address for a reply; and a picture of the screen it was opened from, taken
-    before the box covered it, which the person can remove. Which screen it was opened on goes with it.
+18. The line opens the report box: what happened, in the answer box (typed, spoken, files and pictures);
+    an optional address for a reply; and a picture of the screen it was opened from, taken before the
+    box covered it, which goes only when the person ticks it, off every time the box opens, and is shown
+    before *Send*. Which screen it was opened on goes with it.
 19. A spoken report goes as its recording, as any answer does (AH-3 rule 24): the box MUST NOT make the
     person wait for text before *Send* works. The makers turn it into text at their end (rule 30), so a
     report can still be spoken when the host is what is broken. The box MUST say that the recording goes
@@ -226,6 +227,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: *Already asked* replaces *You misunderstood me* as a reason (rule 3); a card sent back as
+  broken is not asked again (12); the picture of the screen goes only when the person ticks it (18).
 - v0.51: a report that goes to the makers as an issue is opened by the person's coordinator as an
   agent, never by the app with a fixed command (rule 34).
 - v0.13: first draft: *Something's off?* on every card (rules 1 to 8), what the herd gets back through

@@ -7,6 +7,9 @@
   answer.
 - **A new spec?** Open an issue first, with the problem it solves for the person, so the scope is
   agreed before it is written. New specs get the next free id.
+- **Describing a change?** Say what changed and why, in the pull request, the commits and the *Changes*
+  list. No names, no quotes, no dates, and nothing from anyone's own use of an app: this repository is
+  public.
 
 Specs describe what an app does for the person, never how it is built: no code, no particular
 libraries, services or file layouts. Use MUST, SHOULD and MAY as in RFC 2119, and only where you mean

@@ -21,7 +21,8 @@ without asking either side to open a door it is not allowed to open. That someth
 ### Pairing
 
 1. A screen MUST join a host only through something the person shows or scans on the host, such as a
-   code or a link, and the person confirms it on the host. Nothing else pairs them.
+   code or a link. A code that works once and expires within minutes is itself the confirmation;
+   anything that lasts longer MUST also be confirmed on the host. Nothing else pairs them.
 2. Pairing MUST NOT need the host and the screen to share a cloud account. Who may use a relay is
    the relay's own choice: it may be open, or ask for a sign-in, such as a company's for its own
    people, or for a device the company manages. Whatever it asks for, the pairing's security never
@@ -82,8 +83,9 @@ without asking either side to open a door it is not allowed to open. That someth
 
 ### Waking a closed screen
 
-20. A relay MAY wake a closed screen when something new waits, where the platform allows it. A wake
-    MUST carry no content: only that there is something new, and at most how many cards.
+20. A relay MAY wake a closed screen when something new waits, where the platform allows it. A wake MUST
+    carry no content: only that there is something new, at most how many cards, and, for a single card,
+    a random id that says nothing about it, so that a tap opens that card.
 21. On platforms where only the app's own maker can wake its app, a relay run by anyone else cannot wake
     it. The app MUST say so when such a pairing is made: the screen updates only while it is open. A
     person who builds their own app from this spec, under their own developer account, can have their
@@ -194,6 +196,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: scanning a one-time code is the confirmation (rule 1); a wake may carry one card's random id,
+  so a tap opens the right card (20).
 - v0.22: the bytes of the seal, with test vectors, its labels named for the spec; two numbers, two
   jobs (the relay's orders delivery, the sealed one guards rule 10); a relay that asks for a sign-in
   lets only the person who opened a pairing claim it (rule 2); the relay names its listening address

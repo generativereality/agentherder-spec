@@ -14,8 +14,9 @@ if the person can review and steer from wherever they are, which is usually a ph
    even when the host cannot be reached (AH-14 rules 14 and 24).
 2. The person MUST be able to answer any card by voice (AH-3 rule 3), on the phone as on the desktop,
    and MUST be able to give a new instruction by voice (rules 7 to 9).
-3. Notifications MUST be for cards only: something that needs a decision. Progress, finished work and
-   routine reports MUST NOT notify; they are there when the person looks.
+3. Notifications MUST be for what needs the person: a card, or work that has paused because a plan
+   reached its limit (AH-17). Progress, finished work and routine reports MUST NOT notify; they are
+   there when the person looks.
 4. The agents keep running on the host (AH-0) while the person is away. When the host cannot be
    reached, the app MUST say so plainly, and MUST NOT show stale states as current. When the phone and
    the host are on different networks or accounts, a relay carries what passes between them
@@ -83,13 +84,14 @@ control on every screen, always there, that sends what they say with what they w
     press to the send, each once, named in one line (*Your turn · Website · cards 17, 15 → Roadmap ·
     Website · Phase 2*), so that "this one" and "that phase" mean something to whoever reads it.
 15. Where it goes MUST be decided on the host, from the screens seen: when they show exactly one
-    assignment, its coordinator; when they show several, or none (the overview, settings), the
-    personal session (AH-2 rule 32). With a goal's page or a phase open, that goal or phase is
-    what was on screen, so the words go to its assignment's coordinator (AH-2 rule 64); no button
-    addresses the control. When every screen seen from the first press to the send was one card or that
-    card's review page (AH-4), and the card is still open, what was said MUST be that card's answer: a
-    spoken answer, kept with its recording (AH-3 rules 24 to 26), and the receipt says so (*Answered card
-    17*). Talk that passed through any other screen stays talk, and goes as this rule says.
+    assignment, its coordinator; when they show several, or none (the overview, settings), the personal
+    session (AH-2 rule 32). When the talk starts with a goal's page or a phase open, it is about that
+    goal or phase, and goes to its assignment's coordinator (AH-2 rule 64) even when the person moves on
+    to other screens while talking; the screens seen go along (rule 14). No button addresses the
+    control. When every screen seen from the first press to the send was one card or that card's review
+    page (AH-4), and the card is still open, what was said MUST be that card's answer: a spoken answer,
+    kept with its recording (AH-3 rules 24 to 26), and the receipt says so (*Answered card 17*). Talk
+    that passed through any other screen stays talk, and goes as this rule says.
 16. What the person said MUST go as it was said: the app does not split it, rewrite it or show it back
     for a check before or after it goes. What goes is the recording; it is turned into text on the host
     (rule 7) before the words reach anyone, and kept beside its text (AH-5 rule 2).
@@ -117,9 +119,22 @@ control on every screen, always there, that sends what they say with what they w
 ## A phone in someone else's hand
 
 20. On a phone or tablet the app MUST ask for the device's own biometrics (or its passcode) every time
-    it opens, and again whenever it comes back after leaving the screen. Someone holding an unlocked
-    device MUST NOT be able to read a card, answer one, or speak to the agents.
+    it opens, and again when it comes back after being away longer than the person chose: right away, or
+    after some minutes (five until they choose). The person MAY turn the lock off. Locking later, or not
+    at all, MUST itself ask for the biometrics or passcode first, so someone holding an unlocked device
+    cannot loosen the lock.
 21. The app MUST show none of its content in the device's app switcher or recent-apps view.
+
+## One filter
+
+22. Every screen MUST show everything by default, and the person MUST be able to narrow it with one
+    filter: a button at the top right of every screen, the screen's title staying at its left. The
+    filter has a section per kind: Computers when there are several, Assignments (AH-2 rule 30), Hats
+    when the person wears more than one (AH-19 rule 3), and *Show every card* (AH-2 rule 50). While
+    computers, assignments or hats are narrowed, the button MUST name what the screen shows (*Work
+    laptop*, *1 of 2 computers · 2 of 3 assignments*). With every computer shown, a card or goal from a
+    computer other than this one MUST carry that computer's name, and the person names each computer
+    once. The same filter holds on every screen; no screen has a narrowing control of its own.
 
 ## Adopting AH-8
 
@@ -139,6 +154,10 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: one filter at the top right of every screen: computers, assignments, hats and *Show every card*
+  (rule 22); the app also notifies when work is paused by a limit (3); the phone locks again after a
+  time the person chooses (20); talk that starts on a goal or phase goes to that goal's coordinator
+  (15).
 - v0.52: talk with only a card or its review page open answers that card, and the control says so
   (rules 12 and 15).
 - v0.39: the talk control shows the input level and never sends silence, on the phone too (rule 17,

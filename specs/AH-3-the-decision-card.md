@@ -69,11 +69,11 @@ A card is one question from one session to the person. It has:
 
 12. Wherever a card is shown it MUST be whole, and the same on every screen: its number and how long it
     has waited, the ask, the note, its attachments, the way to its review page when it carries one, the
-    answers, the person's own words (rule 3) and *Something's off* (rule 16), as AH-2 rule 51 lays
-    out. The assignment and goal it serves are said by the headings above it. Where what it asks came
-    from (AH-11 rule 15) and the session that asked are kept with the card, not shown as lines over or
-    under it. When the session that asked has stopped, the note MUST say so, and that the answer will
-    start it again (AH-5 rule 1).
+    answers, the person's own words (rule 3) and *Something's off* (rule 16), as AH-2 rule 51 lays out.
+    The assignment and goal it serves are said by the headings above it. Where what it asks came from
+    (AH-11 rule 15) is kept with the card, not shown as a line over or under it; one quiet line MAY say
+    which session gets the answer. When the session that asked has stopped, the note MUST say so, and
+    that the answer will start it again (AH-5 rule 1).
 13. The box for the person's own words MUST be the same on every card: type, attach a file or a picture,
     or speak, with what was spoken kept as a recording until it is sent. It is the answer box, and works
     as rules 19 to 26 say. The card and its review page share one box: what was started in one is there
@@ -84,15 +84,15 @@ A card is one question from one session to the person. It has:
 14. The app MAY ask cards of its own: the first run's (AH-2 rule 36), where an assignment's agents run
     (AH-12 rule 5), a favour (rule 15). They are ordinary cards, with the same parts and answers, in the
     same Your turn, and they serve no goal unless they say one.
-15. The app MAY ask the person a favour, such as feedback, a problem report or telling someone who
-    runs agents too. It MUST ask at most once a month, only about a month that has ended and in which
-    the cycle's goals were checked, never before the person has used the app for 30 days, never while
-    the first run's card is open, and never for the same month twice. The card MUST say first that it
-    comes from the app's makers and is not about the person's goals: among the sessions' own cards, a
-    favour that reads like one of them is taken for a question about the work. The favour card serves
-    no goal, blocks nothing, and sits after every card of the work. The app MUST keep
-    what it asked, so the same favour is not asked again, and MUST let the person switch the asking off;
-    once off, it is never asked again until the person switches it back on.
+15. The app MAY ask the person a favour, such as feedback, a problem report or telling someone who runs
+    agents too. It MUST NOT ask before the person has used the app for a week, MUST leave at least 30
+    days between two asks, and MUST NOT ask while the first run's card is open. The card MUST say first
+    that it comes from the app's makers and is not about the person's goals: among the sessions' own
+    cards, a favour that reads like one of them is taken for a question about the work. The favour card
+    serves no goal, blocks nothing, and sits after every card of the work. The app MUST keep what it
+    asked, so the same favour is not asked again, and MUST have a switch that turns the asking off; once
+    off, it is never asked again until the person switches it back on. An app MAY offer the switch only
+    to people who pay for it, and then MUST say so where the switch is.
 
 ### Something's off, and telling the makers
 
@@ -213,6 +213,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: the favour is asked after a week of use and then at least 30 days apart, and an app may offer
+  the switch that turns it off to people who pay (rule 15); a card may say which session gets the answer
+  (12).
 - v0.46: the microphone's level may be shown as a meter that rises and falls with the sound, not only
   as a waveform moving sideways (rule 29).
 - v0.39: the box shows what the microphone hears as a waveform moving sideways while recording, and
