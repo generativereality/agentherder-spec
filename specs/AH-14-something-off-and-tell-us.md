@@ -226,7 +226,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.46: a report that goes to the makers as an issue is opened by the person's coordinator as an
+- v0.51: a report that goes to the makers as an issue is opened by the person's coordinator as an
   agent, never by the app with a fixed command (rule 34).
 - v0.13: first draft: *Something's off?* on every card (rules 1 to 8), what the herd gets back through
   the coordinator (9 to 14), *Also send to the makers* (15, 16), *Tell us* from every screen (17 to 27),

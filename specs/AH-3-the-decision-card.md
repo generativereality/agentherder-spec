@@ -176,8 +176,8 @@ job, after the answer has gone.
 
 ### Hearing nothing
 
-29. While recording, the answer box MUST show what the microphone hears as a waveform that moves
-    sideways, in one direction, as it records, so the person sees that it is working. The phone shows
+29. While recording, the answer box MUST show what the microphone hears, as a level that rises and falls
+    with the sound (a meter, or a waveform), so the person sees that it is working. The phone shows
     the same. When the microphone has given nothing at all for a few seconds after recording starts,
     the box MUST say so while it is still recording (*The microphone hears nothing*), not only after it
     stops. The note MUST wait out the moment a microphone takes to start giving sound, and a pause in
@@ -213,6 +213,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.46: the microphone's level may be shown as a meter that rises and falls with the sound, not only
+  as a waveform moving sideways (rule 29).
 - v0.39: the box shows what the microphone hears as a waveform moving sideways while recording, and
   says when the microphone has given nothing at all for a few seconds after it starts (rule 29); silence, or a transcriber's phrase for it, is never sent as the herder's words (30); a take being recorded survives a quit, a crash or a restart,
   and the app never restarts itself mid-recording (31). From three
