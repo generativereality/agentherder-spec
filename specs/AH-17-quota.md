@@ -44,9 +44,10 @@ when the window resets.
    starts to climb, each after a handoff. It MUST NOT compact a session that is mid-step, has text typed
    and not sent, or is suspended (AH-1 rule 13), and MUST leave the coordinator to compact on the
    person's word. A session that fails to compact twice MUST be reported, not tried a third time.
-6. Where the person has more than one plan, the app SHOULD move idle sessions off a plan near its long
-   window's limit, one at a time: keeping text typed and not sent, keeping the sessions' order, and
-   checking that the session really runs on the new plan once moved.
+6. Where the person has more than one plan, the app SHOULD offer to move work off a plan near its long
+   window's limit, and MUST move it only when the person presses for it. It then moves sessions one at a
+   time: keeping text typed and not sent, keeping the sessions' order, and checking that the session
+   really runs on the new plan once moved.
 7. The app MAY run the handoff by itself every time a session compacts, whoever started it.
 
 ### What it asks
@@ -91,6 +92,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: work moves to another plan only when the person presses for it (rule 6).
 - v0.34: pacing the loops (rules 12 to 15): each loop as often as what it watches changes, on events
   where it can; the app thins its loops on a card when a plan will run short, none at night or at
   weekends, and restores them; a moved session keeps its loops; a limit reached without a warning first is a fault.

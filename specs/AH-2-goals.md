@@ -134,8 +134,8 @@ Roles within one assignment are hats (rules 68 to 72), not assignments.
 29. An assignment's light MUST be taken from its goals: the reddest light among them, and no light
     while it has no goals. It is never set by hand.
 30. The app MUST let the person narrow its views to one assignment, and show all of them together
-    (*All*). A switch at the top SHOULD show each assignment's light, its cycle length and how many
-    cards wait on the person for it.
+    (*All*). The switch is the Assignments section of the screen's one filter (AH-8 rule 22): it SHOULD
+    show each assignment's light, its cycle length and how many cards wait on the person for it.
 31. What the person says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
     15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
@@ -195,11 +195,11 @@ Roles within one assignment are hats (rules 68 to 72), not assignments.
     be done this cycle, the phase's open lines, and new asks. Each drafted goal MUST say where it
     came from: *carried*, *phase line* or *new ask*. The cycle's demo deck is drafted in the same
     pass (AH-15 rule 15).
-43. The draft MUST come to the person as one card, with its demo deck (AH-15 rule 15): use this plan
-    and this demo for the next cycle? A change is said
-    on that card, not edited in a form. A commitment still changes where the team changes it (rule
-    20). Until the person uses it, a drafted goal is not a goal of the cycle: it has no light, raises
-    no gap and no card names it. Using it MUST NOT replace or change a goal the person already set for
+43. The draft MUST come to the person as one card, with its demo deck (AH-15 rule 15): use this plan and
+    this demo for the next cycle? A change is said on that card, not edited in a form. A commitment
+    still changes where the team changes it (rule 20). Until the person uses it, a drafted goal is not a
+    goal of the cycle: it has no light, raises no gap and no card names it. A plan the team reviews is
+    the one exception (rule 86). Using it MUST NOT replace or change a goal the person already set for
     that cycle. A new draft replaces the open card; there is never more than one per assignment and
     cycle. A plan the team reviews as a change of its own follows rules 85 to 91 instead.
 
@@ -216,24 +216,27 @@ and lets the agents work from it until it is confirmed.
     process cannot find out itself, and at the end on one card when the next plan's draft is ready. Where
     the team reviews its plan as a change (for a team on git, a pull request), the draft goes there once
     the person says yes on a card. The agents never confirm it themselves; the team does.
-86. *This week* MUST let the person go back and forward through every cycle: past cycles as they
-    were confirmed, with how each goal ended; the current cycle; and the next cycle while its plan is
-    a draft, marked *draft, not yet confirmed*, with a link to where the draft lives. There is no second
+86. *This week* MUST let the person go back and forward through every cycle: past cycles as they were
+    confirmed, with how each goal ended; the current cycle; and the next cycle while its plan is a
+    draft, marked *draft, not yet confirmed*, with a link to where the draft lives. There is no second
     view beside This week for it. Unlike a draft on the plan card (rule 43), a draft cycle's goals can
-    be worked on: a session MAY take a draft goal's next step. ([this week](../mockups/this-week-navigation-desktop.svg),
-    [a draft week](../mockups/this-week-draft-desktop.svg), [a past week](../mockups/this-week-past-desktop.svg))
+    be worked on: a session MAY take a draft goal's next step. Until that cycle begins, its goals raise
+    no gap and are not counted with the current cycle's; from the day it begins they are its goals,
+    still marked as a draft (rule 87). A phone MAY hold only the latest past cycles, when the rest are
+    on the computer. ([this week](../mockups/this-week-navigation-desktop.svg), [a draft
+    week](../mockups/this-week-draft-desktop.svg), [a past week](../mockups/this-week-past-desktop.svg))
 87. *This week* MUST open on the current cycle. Once the new cycle has begun, it opens on that cycle,
     even while its plan is still a draft, still marked, with one step back to the cycle before.
 88. When the team confirms the plan (the change merges), the marking goes, and every check reads the
     plan again from where it is confirmed (rule 60). A correction after that is another reviewed change.
-89. Going over to the next cycle MUST be one goal for the team, not one per member, with one named
-    lead. It is a standing goal every cycle carries (rule 40), held by the lead's coordinator's check.
-    The lead's session runs the close and makes the one draft (one pull request, or whatever the team's
+89. Going over to the next cycle MUST be one job for the team, not one per member, with one named lead.
+    It starts when the close is kicked off (rule 91), and needs no goal of its own on This week. The
+    lead's session runs the close and makes the one draft (one pull request, or whatever the team's
     process makes). Every other member only reviews that draft: their agents create no close goal,
     session or draft of their own, and agents that find the close already kicked off or its draft
-    already open where the team plans (rule 60) review it instead of starting another. The goal is met
-    when the draft is ready where the team reviews it (rule 85) and This week shows the next cycle
-    from that draft (rules 86 and 87).
+    already open where the team plans (rule 60) review it instead of starting another. The job is done
+    when the draft is ready where the team reviews it (rule 85) and This week shows the next cycle from
+    that draft (rules 86 and 87).
 90. Where the agents keep a cycle, they MUST record whether its plan is a draft or confirmed, and
     where the draft is reviewed. Rules 86 to 88 read it from there.
 91. *This week* MUST offer one action that kicks off closing the cycle (rule 85). The action says who
@@ -263,12 +266,13 @@ question is the only loud thing on it.
 
 46. Your turn MUST hold every open card, and nothing else. The app never makes a card of its own out
     of a goal's next step (rule 52).
-47. It MUST open as an overview, under the screen's title and nothing else (no count or order line
-    under it): for each assignment with something waiting, its name as a small label; under it, one
-    row per goal with something waiting, with its light, its title and how many cards wait on it. The
-    overview MUST NOT add a count per assignment or the coordinator's newest step. A card that names
-    no goal sits under the assignment whose plan or coordinator asked it; a card no assignment claims
-    sits under *Other cards*, last. ([desktop](../mockups/your-turn-overview-desktop.svg),
+47. It MUST open with every card shown whole (rule 50). With *Show every card* off it is an overview,
+    under the screen's title and nothing else (no count or order line under it): for each assignment
+    with something waiting, its name as a small label; under it, one row per goal with something
+    waiting, with its light, its title and how many cards wait on it. The overview MUST NOT add a count
+    per assignment or the coordinator's newest step. A card that names no goal sits under the assignment
+    whose plan or coordinator asked it; a card no assignment claims sits under *Other cards*, last.
+    ([desktop](../mockups/your-turn-overview-desktop.svg),
     [phone](../mockups/your-turn-overview-phone.svg))
 48. Its order MUST be This week's order (rule 54): assignments in the switch's order, goals in the
     order This week shows them, and the cards under each goal by number; then *Other cards*, the
@@ -278,19 +282,19 @@ question is the only loud thing on it.
     12), to read, talk about and answer right there. A goal's row narrows the page to that goal. The
     person moves between cards by scrolling: a card MUST NOT show where it sits among the others
     (*2 of 5*) nor offer a *Next* button. ([mock-up](../mockups/assignment-page-phone.svg))
-50. A *Show every card* switch MUST sit at the bottom of the screen: on a phone fixed just above the
-    tab bar, on a wider screen at the bottom of the Your turn column. On, it shows every card whole, by
-    assignment then goal, in the order of rule 48, in one scroll. There is no other way to narrow Your
-    turn: no assignment picker and no *Only this*.
+50. A *Show every card* switch MUST sit in the screen's one filter (AH-8 rule 22), on until the person
+    turns it off. On, it shows every card whole, by assignment then goal, in the order of rule 48, in
+    one scroll. Your turn is narrowed by that filter and in no other way: no picker of its own and no
+    *Only this*.
 51. A card MUST NOT be shown without its context, as a short row that cannot be answered where it
     stands; the overview's rows are a way to a card, not a list of cards. A card shows, in this order:
     its number and how long it has waited as one quiet line inside its top (*#17 · since Wed*); the
     question; the note (why); its attachments; *Open review* when it carries a review page (AH-4); the
-    answers; its own box for the person's words, spoken or typed (AH-3 rule 13); and *Something's
-    off?* (AH-3 rule 16, AH-14). It MUST NOT show a line over it saying where it came from, a footer naming
-    the session that asked, its position among the cards or a *Next* button; the goal's light is on
-    the goal's row, not beside the number. The type stays quiet: a serif only for the screen's title
-    and a card's question, one size of sans for everything else, nothing bold but the answers, and
+    answers; its own box for the person's words, spoken or typed (AH-3 rule 13); and *Something's off?*
+    (AH-3 rule 16, AH-14). It MUST NOT show a line over it saying where it came from, its position among
+    the cards or a *Next* button; one quiet line MAY say which session gets the answer; the goal's light
+    is on the goal's row, not beside the number. The type stays quiet: a serif only for the screen's
+    title and a card's question, one size of sans for everything else, nothing bold but the answers, and
     grey for all but the question and the answers. An assignment's name is a small grey label in
     capitals, not a heading.
 52. The app MUST NOT make a card out of a goal's next step. A step that needs the person shows on its
@@ -394,15 +398,16 @@ everything else (AH-8 rule 12); no goal carries buttons of its own for it.
     coordinator · checked 10:48 today*), or that it has not been checked yet. The app MUST NOT present
     the agents' picture as the person's own words, and MUST NOT ask the person to confirm goals or
     phases one by one: no *Looks right* or *That's not right* under a goal or a phase.
-64. With a goal's page or a phase open, the talk control MUST say it is about that goal or phase
-    (*Hold or tap to talk about Sign-up mails reach new users*), and what the person says goes to the
-    coordinator of that goal's assignment (rule 31), with that goal or phase as what was on screen,
-    whatever else the person looked at while talking (AH-8 rule 15). The coordinator MUST take the
-    person's words as how it really is: rewrite the goal or phase to match where it lives (rule 1),
-    put right what rested on the old picture (next steps, streams, open cards, ending lines), and say
-    what changed, on the goal. When it cannot tell what the person means, it asks one card. A
-    correction is the person changing their own goal (rule 3), so it needs no further card to be agreed,
-    and nothing asks the person to check the rewrite: if it is still wrong, they talk again.
+64. With a goal's page or a phase open, the talk control MUST say it is about that goal or phase (*Hold
+    or tap to talk about Sign-up mails reach new users*), and what the person says goes to the
+    coordinator of that goal's assignment (rule 31), with that goal or phase as what was on screen, when
+    the talk started there, whatever else the person looked at while talking (AH-8 rule 15). The
+    coordinator MUST take the person's words as how it really is: rewrite the goal or phase to match
+    where it lives (rule 1), put right what rested on the old picture (next steps, streams, open cards,
+    ending lines), and say what changed, on the goal. When it cannot tell what the person means, it asks
+    one card. A correction is the person changing their own goal (rule 3), so it needs no further card
+    to be agreed, and nothing asks the person to check the rewrite: if it is still wrong, they talk
+    again.
 65. The agents ask about a goal only when they are unsure the goal still holds, for example when the
     team's plan and the goals disagree, or a goal has lost its reason. It asks one ordinary card in Your
     turn, under that goal (*Is "Reports page loads in 2 s" still this week's goal?*), with what it saw.
@@ -414,15 +419,15 @@ everything else (AH-8 rule 12); no goal carries buttons of its own for it.
 
 ### A goal's page
 
-67. Every goal MUST open its own page with one tap, on every screen (AH-8 rule 18). The page opens
-    with the goal's slide (AH-15 rule 17), or a deliverable's with its overview slide (AH-15 rule 23),
-    and shows, under it, its state and assignment and the quiet line (rule 63): what done looks
-    like; why it matters this cycle; its state now as measured, and when it was checked (rule 10);
-    the next step and who takes it; the streams on it, each of which opens as AH-12 rule 3 says; its open cards,
-    each of which can be opened to answer it; its proof (rule 57); and where it came from (the cycle's
-    plan, carried over, a phase's line or a new ask). A section the goal's files say nothing about
-    MUST be left out, never filled in by the app. ([phone](../mockups/goal-page-phone.svg),
-    [desktop](../mockups/goals-view-desktop.svg))
+67. Every goal MUST open its own page with one tap, on every screen (AH-8 rule 18). The page opens with
+    the goal's slide (AH-15 rule 17), or a deliverable's with its overview slide (AH-15 rule 23), and
+    shows, under it, its state and assignment and the quiet line (rule 63): what done looks like; why it
+    matters this cycle; its state now as measured, and when it was checked (rule 10); the next step and
+    who takes it; the streams on it, each of which opens as AH-12 rule 3 says; its open cards, each of
+    which can be opened to answer it; its proof (rule 57); and where it came from (the cycle's plan,
+    carried over, a phase's line or a new ask). A section the goal's files say nothing about MUST be
+    left out, never filled in by the app; only a missing proof is said (*No proof yet*).
+    ([phone](../mockups/goal-page-phone.svg), [desktop](../mockups/goals-view-desktop.svg))
 
 ### Hats
 
@@ -521,11 +526,13 @@ and the round it writes into the week's file in the week of 10 January:
 
 ### Rounds on the Roadmap
 
-83. Where an app shows the Roadmap (rule 55), it SHOULD mark, on each assignment's lane, the due day of every upcoming round
-    of that assignment's goals that come back; a `week` goal shows as one repeating mark, not one per
-    week. Each mark is named as its round is named (rule 74), and a tap opens the goal's page (rule 67).
-    Between rounds, a goal that comes back shows nowhere else: no list of its own on This week or Your
-    turn, until its round is written into a cycle (rule 76) and shows there as an ordinary goal.
+83. Where an app shows the Roadmap (rule 55), it SHOULD mark, on each assignment's lane, the due day of
+    every upcoming round of that assignment's goals that come back; a `week` goal shows as one repeating
+    mark, not one per week. Each mark is named as its round is named (rule 74), and a tap opens the
+    goal's page (rule 67) once the round is written into a cycle (rule 76); before that the mark says
+    only what is due and when. Between rounds, a goal that comes back shows nowhere else: no list of its
+    own on This week or Your turn, until its round is written into a cycle (rule 76) and shows there as
+    an ordinary goal.
 
 ## Adopting AH-2
 
@@ -554,6 +561,11 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: Your turn opens with every card whole, and *Show every card* and the assignment switch sit in
+  the screen's one filter (rules 30, 47 and 50, AH-8 rule 22); a card may say which session gets the
+  answer (51); what holds for the goals of a draft cycle (43 and 86); closing a cycle is one job, not a
+  goal (89); a goal's page says when there is no proof yet (67); talk that starts on a goal is about
+  that goal (64); what a round on the Roadmap opens (83).
 - v0.54: a next step never asks the person to type, click or run something; a decision only they can
   take goes on a card with the step among its answers (rule 93).
 - v0.47: a goal no longer names an app (rule 78 is gone), and the assignment switch is the app's own

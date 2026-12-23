@@ -55,14 +55,14 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 5. A session writes the slides: the coordinator, or a session that writes decks, briefed and coordinated
    by the coordinator like any other stream (AH-6). That session never takes its work from the person
    directly; what the person says about a deck goes to the coordinator (AH-5 rule 1).
-6. A deck MUST be kept as one Markdown file per slide in a folder of its own: `00-overview.md`, then
-   one file per goal named after it, in the deck's order. A proof is an image or a link in the goal's
-   file, with where and when it was taken. Nothing on a slide is live. The app MUST draw each slide once,
-   as a picture of one shape (16:9), and show that same picture everywhere the slide appears: on every
-   device, in every size and when presenting. A slide is never laid out again for a screen, so it looks
-   the same on all of them. A goal or a link on a slide still opens when it is clicked on the desktop, and
-   the slide's words are the picture's description for a screen reader. A slide made with movement shows
-   its finished state.
+6. A deck MUST be kept as one Markdown file per slide in a folder of its own: `00-overview.md`, then one
+   file per goal named after it, in the deck's order. A proof is an image or a link in the goal's file,
+   with where and when it was taken. Nothing on a slide is live. A slide MAY be made as a web page of
+   its own first. Either way the app MUST draw each slide once, as a picture of one shape (16:9), and
+   show that same picture everywhere the slide appears: on every device, in every size and when
+   presenting. A slide is never laid out again for a screen, so it looks the same on all of them. A goal
+   or a link on a slide still opens when it is clicked on the desktop, and the slide's words are the
+   picture's description for a screen reader. A slide made with movement shows its finished state.
 7. A goal's slide shows that goal. When the goal changes, the coordinator MUST have its slide changed
    before the check ends, and the person corrects a slide the way they correct a goal: by talking with
    it open (AH-2 rule 64).
@@ -84,12 +84,13 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
 11. In the hour before the deadline, the coordinator MUST run one check that measures every goal of the
     deliverable again and has every light and every frame updated (AH-10 rule 27). A slide MUST NOT
     show a state older than that check.
-12. A deck that is presented: the app MUST be able to present it full screen, in order, from the desktop.
-    Presenting MUST keep the talk control and any recording going (AH-8 rule 12), so the person can
-    talk about a slide while showing it. A slide MUST NOT show cards, sessions, who takes a step or why a stream is stuck (AH-2 rule 57). A
-    goal that didn't land shows as carried, or as having no proof yet. A deliverable that is sent: a
-    session makes the material from the deck (a document, a PDF, a mail) as ordinary work and asks the
-    person before it goes to anyone. The app sends nothing to anyone.
+12. A deck that is presented: the app MUST be able to present it full screen, in order, from the
+    desktop, and SHOULD from the phone (rule 18). Presenting MUST keep the talk control and any
+    recording going (AH-8 rule 12), so the person can talk about a slide while showing it. A slide MUST
+    NOT show cards, sessions, who takes a step or why a stream is stuck (AH-2 rule 57). A goal that
+    didn't land shows as carried, or as having no proof yet. A deliverable that is sent: a session makes
+    the material from the deck (a document, a PDF, a mail) as ordinary work and asks the person before
+    it goes to anyone. The app sends nothing to anyone.
 13. After the deadline the deck MUST be kept as the deliverable's record, as it was shown or sent. The
     person's rulings on a deck (its order, its groups, what a slide shows or must not show) MUST be kept
     as rulings (AH-18), and applied to every later deck of the same kind.
@@ -105,11 +106,12 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     (rule 3).
 16. Each assignment has its own demo deck, drafted and filled by its coordinator, kept beside the
     cycle's goals of that assignment. Its status slide MUST show every goal of the cycle with its light
-    and one line, in This week's order (AH-2 rule 54), grouped: the goals of the cycle's plan, the standing
-    goals (AH-2 rule 40), the goals that are blocked, then the work handed to the person during the
-    cycle (AH-2 rule 14). A goal held up outside stays in the plan's or the handed group, marked on its
-    own row (AH-2 rule 45), and never in *blocked* while someone chases it: nearly every goal waits on
-    someone, so waiting outside is not a group.
+    and one line, and MAY show its proof small beside it (a picture, or its one number), in This week's
+    order (AH-2 rule 54), grouped: the goals of the cycle's plan, the standing goals (AH-2 rule 40), the
+    goals that are blocked, then the work handed to the person during the cycle (AH-2 rule 14). A goal
+    held up outside stays in the plan's or the handed group, marked on its own row (AH-2 rule 45), and
+    never in *blocked* while someone chases it: nearly every goal waits on someone, so waiting outside
+    is not a group.
 17. The goals view (*This week*) MUST be the demo deck: the status slide is the screen, and below it each
     goal's slide in order, to scroll through. Selecting a goal on the status slide goes to its slide.
     Under each slide, as a presenter's notes, are what to say about it (the slide's own notes) and the
@@ -119,7 +121,8 @@ or deliverable of their own (rules 21 to 25). Every goal rule in AH-2 still hold
     the slide on screen. A goal's page (AH-2 rule 67) opens with the same slide. ([desktop](../mockups/demo-status-slide-desktop.svg),
     [goal's page, phone](../mockups/goal-page-phone.svg))
 18. The phone MUST show the same deck (AH-8 rule 18): the status slide as This week's overview and each
-    goal's slide small at the top of its page. Presenting full screen (rule 12) is on the desktop.
+    goal's slide small at the top of its page. Turning the phone sideways SHOULD present the slides full
+    screen (rule 12), and turning it back ends it.
 19. Every check through the cycle fills the demo deck (rule 9; AH-10 rule 27).
 20. A goal that didn't land MUST carry its slide into the next cycle's deck, marked as carried, or be
     dropped with its reason (AH-2 rule 22).
@@ -170,6 +173,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: a slide may be made as a web page before it is drawn as a picture (rule 6); the status slide
+  may show each goal's proof small (16); turning the phone sideways presents the slides (12 and 18).
 - v0.53: the app names a cycle whose goals have no deck, or a plan goal with no slide, and tells
   whoever drafted them (26); asking for the cycle's slides means its demo deck, never a separate one (27).
 - v0.50: a slide is drawn once, as a picture, and is the same picture on every device (rule 6).

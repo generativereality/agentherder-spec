@@ -16,22 +16,24 @@ way every day, where they worked.
 1. The app MUST offer these screens, in this order, under these groups:
    - **Your week:** *This week*, *Today*, *Your turn*, *Follow-up*.
    - **Why we do it:** *Why*.
-   - **Behind the scenes:** *Activity*.
+   - **Behind the scenes:** *Activity*, *As you* (what the agents may do in the person's name, AH-7) and
+     *Rulings* (AH-18 rule 8).
 
    Settings sits at the bottom, out of the way. A screen still being tried (a Roadmap, say, AH-2 rule
    55) MAY be offered, under a group of its own named **Experimental**, below the others.
 2. The phone and the desktop MUST show the same menu, in the same order and groups (AH-8 rule 18), and
    the talk control is on every screen (AH-8 rule 12).
 
-### Wearing
+### Hats
 
-3. When the person wears more than one hat (AH-2 rule 68), a picker headed **Wearing** MUST sit at the
-   top of the menu, offering all hats or one. Picking a hat narrows *This week*, *Your turn* and *Why*
-   to that hat's goals (AH-2 rule 69), and *This week* shows that hat's own deck (AH-15 rule 16). With
-   one hat, no picker shows.
-4. A private hat (AH-2 rule 72) MUST be marked *(private)* in the picker, and its goals and deck appear
-   only on the person's own screen. Its deck reaches anyone else only by being pushed to the hat's own
-   private place (AH-2 rule 71), and only after the person says yes on a card (AH-3), each time.
+3. When the person wears more than one hat (AH-2 rule 68), the screen's one filter (AH-8 rule 22) MUST
+   have a section headed **Hats**, offering all hats or one. Picking a hat narrows *This week*, *Your
+   turn* and *Why* to that hat's goals (AH-2 rule 69), and *This week* shows that hat's own deck (AH-15
+   rule 16). With one hat, the section does not show.
+4. A private hat (AH-2 rule 72) MUST be marked *(private)* in the Hats section, and its goals and deck
+   appear only on the person's own screen. Its deck reaches anyone else only by being pushed to the
+   hat's own private place (AH-2 rule 71), and only after the person says yes on a card (AH-3), each
+   time.
 
 ### Live
 
@@ -75,6 +77,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.55: *As you* and *Rulings* are in the menu (rule 1); hats are picked in the screen's one filter (3
+  and 4, AH-8 rule 22).
 - v0.47: rules 12 and 13 of v0.45 are gone: this spec describes this app's own screens only.
 - v0.42: Follow-up is one list in time order of what the person said and what came in for them from
   other people (rule 9); Activity is sessions only (11).
