@@ -28,11 +28,16 @@ again and every gap closed or turned into a card.
 4. **Questions asked outside cards.** It MUST look in each stream's latest output for questions put to
    the person there, and raise each as a card (AH-3 rule 9).
 5. **What came in.** It MUST read the sources the person named (AH-11) since the last check.
-6. **Every goal, measured again.** It MUST re-check every goal of the cycle against its source (the
-   stream's record, the pull request or issue, production, the thread), not only the goals the news
-   came in on, and only then move the view's *last checked* time (AH-2 rule 11).
-7. **Gaps closed.** For every gap (AH-2 rules 13, 17, 23 to 25) it MUST, before the check ends, send
-   the step to a stream, start a stream for it if none owns it, or raise a card.
+6. **Every goal, measured again.** It MUST go through every goal of the cycle's plan, one by one, and
+   read each from the goal itself and its source (the pull request or issue, production, the thread),
+   not from the streams' reports alone and not only the goals the news came in on, and only then move
+   the view's *last checked* time (AH-2 rule 11).
+7. **Every next step taken.** For every goal, before the check ends, it MUST take the next step itself
+   or send it to the stream that owns it, starting a stream if none does (AH-2 rule 81); every gap
+   (AH-2 rules 13, 17, 23 to 25) the same. It raises a card only when the next step cannot be worked
+   out from the goal, its why (AH-16) and the person's rulings (AH-18), and never a next step that asks
+   the person to type, click or run something (AH-2 rule 93). It keeps the demo deck's slides current
+   as it goes (AH-15 rule 19).
 8. **One report, or none.** It SHOULD tell the person only what changed since the last check, in one
    message, and nothing at all when nothing did. A check that found nothing new is still logged, so a
    quiet check can be told from a check that never ran.
@@ -54,9 +59,11 @@ again and every gap closed or turned into a card.
 
 ### How often
 
-13. The person MUST be able to see and change how often checks run (AH-9 rule 6). Checks SHOULD run
-    often enough that an answer or a reply waits no longer than the person would accept, every twenty
-    minutes or so in working hours, and less often at night.
+13. The app MUST start each coordinator's check itself, as a standing loop (AH-9 rules 10 and 13),
+    without the person setting anything: by default about every thirty minutes in the person's office
+    hours. The person MUST see it among the standing loops, with its last and next run (AH-1 rule 18),
+    and be able to change how often it runs or stop it (AH-9 rule 6). A check that is not running is a
+    fault the app shows, never a setting nobody turned on.
 14. Each check MUST be cheap enough to run at that rate: reading records and states, not re-reading
     whole histories, and spending effort only where something changed.
 15. Quiet hours: a check MUST NOT contact people other than the person at hours the person has marked
@@ -138,6 +145,9 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.54: the app starts each coordinator's check itself, as a standing loop, about every thirty
+  minutes in office hours (rule 13); the check goes through every goal one by one and takes or sends
+  every next step (rules 6 and 7).
 - v0.34: every check reads each standing loop's last run, and the check is itself a loop on the
   app's clock (rule 28).
 - v0.23: a ruling on how the coordinator works is kept as a ruling (rule 16, AH-18).
