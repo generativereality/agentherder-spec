@@ -56,7 +56,8 @@ control on every screen, always there, that sends what they say with what they w
 
 12. Every screen MUST have one talk control, always in view and never covering the cards, and it MUST
     say what it is addressed to: *Hold or tap to talk about* the goal or phase open (AH-2 rule 64),
-    else the card, the assignment or the page (*This week · all assignments*). The screens stay usable while the person talks: they can scroll, open an assignment or go to another view, and
+    else the card, the assignment or the page (*This week · all assignments*). With a card or its review
+    page open, it says that what is said answers that card (*Hold or tap to answer card 17*, rule 15). The screens stay usable while the person talks: they can scroll, open an assignment or go to another view, and
     keep talking.
     **This is the point of the talk control:** the person starts talking, moves through the whole app and
     talks about what they see on the way. So the talk control MUST NOT open a sheet, a modal, a pop-up
@@ -85,7 +86,10 @@ control on every screen, always there, that sends what they say with what they w
     assignment, its coordinator; when they show several, or none (the overview, settings), the
     personal session (AH-2 rule 32). With a goal's page or a phase open, that goal or phase is
     what was on screen, so the words go to its assignment's coordinator (AH-2 rule 64); no button
-    addresses the control.
+    addresses the control. When every screen seen from the first press to the send was one card or that
+    card's review page (AH-4), and the card is still open, what was said MUST be that card's answer: a
+    spoken answer, kept with its recording (AH-3 rules 24 to 26), and the receipt says so (*Answered card
+    17*). Talk that passed through any other screen stays talk, and goes as this rule says.
 16. What the person said MUST go as it was said: the app does not split it, rewrite it or show it back
     for a check before or after it goes. What goes is the recording; it is turned into text on the host
     (rule 7) before the words reach anyone, and kept beside its text (AH-5 rule 2).
@@ -135,6 +139,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.52: talk with only a card or its review page open answers that card, and the control says so
+  (rules 12 and 15).
 - v0.39: the talk control shows the input level and never sends silence, on the phone too (rule 17,
   AH-3 rules 29 and 30).
 - v0.38: the talk control never opens a sheet or a modal: the herder talks while moving through the

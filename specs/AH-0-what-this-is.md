@@ -170,6 +170,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
+- v0.47: rules about other apps are gone (AH-2 rules 30 and 78, AH-19 rules 12 and 13).
 - v0.46: the agents write to the team's place as a teammate does, as changes for the team to review
   (AH-2 rule 59); life and family stays one example of an assignment, with no rule of its own (AH-2);
   the microphone's level may be shown as a meter (AH-3 rule 29).
@@ -187,10 +188,10 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 - v0.23: adds AH-18 *Rulings* and the word *ruling*; an app's instructions to its sessions name
   the version they follow.
 - v0.21: AH-2 one goals model: rhythms (week, month, quarter, year, always, until a date), rounds of a goal
-  that comes back written into the period once, `app` and `from` (rules 73 to 80; Fred, 17 Dec 2026).
+  that comes back written into the period once, `app` and `from` (rules 73 to 80).
 - v0.21: "the herd" is gone from the spec's wording: the sessions, the agents or the coordinator
   are named instead, *picture* is the agents' picture, AH-1 is *Your agents* and AH-12 *Where your agents
-  run* (Fred, 17 Dec 2026). No rule changes.
+  run*. No rule changes.
 - v0.20: AH-17 Quota in the table.
 - v0.18: the screens, and the words *hat*, *Follow-up*, *Why* and *Activity*; AH-16 in the table.
 - v0.16: the period starts with its demo, and the same loop prepares any deliverable; the words
