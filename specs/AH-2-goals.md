@@ -126,8 +126,7 @@ person across all of them.
 Roles within one assignment are hats (rules 68 to 72), not assignments.
 
 26. An assignment MUST have a name and say who expects what of the person in it. It MUST have its own
-    cycle length (rule 15): a week by default, two weeks or a month where the work runs slower. Only
-    the person's own life MAY have none (rule 84).
+    cycle length (rule 15): a week by default, two weeks or a month where the work runs slower.
 27. Every goal MUST belong to one assignment, named on the goal itself or by a heading over a group of
     goals. With one assignment, every goal belongs to it.
 28. Each assignment MUST have its own coordinator (AH-1), which acts only on that assignment's goals.
@@ -136,20 +135,10 @@ Roles within one assignment are hats (rules 68 to 72), not assignments.
     while it has no goals. It is never set by hand.
 30. The app MUST let the person narrow its views to one assignment, and show all of them together
     (*All*). A switch at the top SHOULD show each assignment's light, its cycle length and how many
-    cards wait on the person for it. An app that carries the person's work among other things MAY put
-    its own navigation in the switch's place (AH-19 rule 12).
+    cards wait on the person for it.
 31. What the person says to the agents MUST go to the coordinator of the one assignment in view, and to
     the personal session (rule 32) when the screens seen show several assignments or none (AH-8 rule
     15). With *All* picked, that is the personal session; with one assignment picked, its coordinator.
-84. An assignment MAY be the person's own **life**: themselves and their family, with no employer or
-    client. It MAY have no cycle length. Then it has no cycle plan, commitments or demo (rules 20 to
-    22, 42, 43); its goals are goals that come back or are kept (rules 40, 73 to 80), and each round is
-    written into the week that holds its due date (rule 76). It has its own coordinator like any
-    assignment (rule 28), which never plans the person's time (rule 33). What is read from its places
-    MUST be kept like a private hat's (rule 72): none of it goes into an employer's or client's place,
-    brief, card, pull request or deck. The first run (rules 34 to 36) MUST NOT add one unless the
-    person spoke of their life or ticked something of it; then it is one row of the playback card like
-    any other.
 
 ### The personal session
 
@@ -357,7 +346,8 @@ question is the only loud thing on it.
 
 A person who works in a team does not plan alone: the team already plans somewhere, in files of its own
 (a weekly plan with each person's goals, a roadmap, objectives, sprint notes), in a synced folder or a
-repository. The agents read that place; they never write there. What the agents understood from it is their
+repository. The agents read that place, and write to it the way a teammate does: as changes for the
+team to review. What the agents understood from it is their
 picture (rule 63), kept in the person's own place (rule 1), and each part of it says the line it was
 read from. No invite is needed, and the first on a team does the same as everyone after.
 
@@ -365,12 +355,14 @@ read from. No invite is needed, and the first on a team does the same as everyon
     synced drive, or a repository already on the computer) or gives the address of the team's
     repository, which the app copies to the computer. Any folder MUST be accepted; none is refused for
     lacking a layout of the app's.
-59. The team's place MUST be read only. The app and every session MUST NOT create, change, move or
-    link anything there, and MUST NOT require a folder or a file of the app's own in it. The one
-    exception is the next cycle's plan, offered as a change for the team to review (rule 85). A copied
-    repository is brought up to date by the app regularly, only where that needs no merge; the app MUST
-    NOT commit, push or merge there. The agents' goals, assignments, phases, proof and the person's
-    own records stay in the person's own place (rule 1).
+59. The agents MAY write to the team's place as a teammate would: a change for the team to review (in
+    a repository, a pull request; in a synced folder, the edited file), each on the person's yes on a
+    card (AH-3), or under a yes they gave for that kind of change (AH-7). The app MUST NOT require a
+    folder, a file or a layout of its own there: how the team plans is the team's business. It MUST NOT
+    push to the team's main line or merge its own change; the team does. A copied repository is
+    brought up to date by the app regularly, only where that needs no merge. The next cycle's plan
+    (rule 85) and a correction (rule 62) are two such changes. The agents' goals, assignments, phases,
+    proof and the person's own records stay in the person's own place (rule 1).
 60. The app MUST find which files the team plans in by what is in them (weeks or sprints, goals,
     objectives, a roadmap, next steps), not by fixed names, and ask the person once, as one ordinary
     card (AH-3), naming those files: *Your team plans in these files: … Read your week's goals from
@@ -382,8 +374,8 @@ read from. No invite is needed, and the first on a team does the same as everyon
     the agents' picture line SHOULD show it (rule 63).
 62. When the person corrects something read from the team's files (rule 64), the agents MUST put their
     own picture right and SHOULD offer the matching change to the team's file as one card: the file,
-    and the change in the file's own format, for the person to commit with their own tools. The app
-    MUST NOT write it. Assignments read from a team's place run in the app until the person picks a
+    and the change in the file's own format. On the person's yes the agents make it as a change for the
+    team to review (rule 59). Assignments read from a team's place run in the app until the person picks a
     place for each (AH-12 rule 7).
 
 ### Correcting the picture
@@ -474,9 +466,7 @@ come back.
     like any goal of the cycle (rules 4, 5, 10). Rounds are the app's to write, never a session's.
 77. An `always` or `as it comes` goal, and an `until` goal before its day, MUST be measured at every full check in place,
     like a standing goal (rules 40, 41). An `until` goal past its day MUST NOT be shown or checked.
-78. A goal MAY name an **app** (`app`): another app on the same computer whose work it covers, such as a
-    bookkeeping app for the books. That app's cards that name no goal MUST count under the goal, in This
-    week and in Your turn. The app that asked a card still acts on it (AH-5); naming it only places it.
+78. Removed in v0.47. The number is not used again.
 79. A goal MAY say where it came from (`from`): `ticked` on a list of what the person wants help with,
     `said` by the person, or `carried` from a cycle before (rule 42).
 80. The goals view SHOULD group goals by rhythm where it lists more than the cycle's own: *This week*,
@@ -491,8 +481,7 @@ The file, as the reference app writes it (`Notes/goals/standing.md`):
 - rhythm: month
 - due: 10th
 - round: {last month}'s books are ready
-- app: clerkai
-- assignment: Augmented Mind
+- assignment: Own company
 - from: ticked
 - last_round: 2026-12
 
@@ -514,8 +503,7 @@ and the round it writes into the week's file in the week of 10 January:
 - rhythm: month
 - due: 2027-01-10
 - standing: books-ready
-- app: clerkai
-- assignment: Augmented Mind
+- assignment: Own company
 - from: standing
 ```
 
@@ -557,14 +545,20 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   it per source?
 - What would an invite to a team carry that pointing at the team's folder or repository does not
   (rules 58 to 62)? Should teammates share anything beyond the team's own files (who took which
-  stream), and where, without writing into the team's place?
+  stream), and where, beyond the changes they offer the team to review (rule 59)?
 - When the agents are unsure about several goals at once (rule 65), should they still ask one card per goal,
   or one card for the cycle?
 
 ## Changes
 
-- v0.45: an app that carries the person's work among other things may put its own navigation in the
-  assignment switch's place (rule 30, AH-19 rule 12).
+- v0.47: a goal no longer names an app (rule 78 is gone), and the assignment switch is the app's own
+  (rule 30): this spec covers this app only.
+- v0.46: the agents write to the team's place the way a teammate does: changes for the team to review
+  (a pull request, or the edited file in a synced folder), on the person's yes or a standing yes for
+  that kind of change; never a layout of the app's own, never a push to the team's main line, never
+  merging their own change (intro, rule 59); a correction is offered as such a change (62), and the next
+  cycle's draft is one case of it (85), no longer the exception. Life and family stays one example of
+  an assignment; rule 84 and the no-cycle exception in rule 26 are gone.
 - v0.44: an assignment is any party that expects things of the person, their own life and family
   included (rules 26, 84); life may have no cycle: its goals come back or are kept, its rounds land in
   the week of their due date, and what is read for it stays out of work places like a private hat's.
@@ -588,8 +582,8 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
   can't be worked out (rule 81); each stream runs its own loop (82).
 - v0.21: one goals model (rules 73 to 80): every goal has a rhythm (week, month, quarter, year,
   always, until a date); a goal that comes back says when each round is due, and the app writes each
-  round into the period's goals once, which the coordinator then checks like any goal; a goal may name
-  the app whose cards it brings in, and where it came from. Standing goals point to it (rule 41).
+  round into the period's goals once, which the coordinator then checks like any goal; a goal may say
+  where it came from. Standing goals point to it (rule 41).
 - v0.18: hats within one assignment (rules 68 to 72); demoable means this period's scope in production,
   and only demoable is green (9, 10); an overdue check is shown, with who was to run it (11); a session on
   every goal (24); This week is the deck (54, AH-15); the view by person is optional, across hats (44).

@@ -139,7 +139,7 @@ Not decided yet. Proposals welcome, as an issue or a pull request.
 
 ## Changes
 
-- v0.47: talk with only a card or its review page open answers that card, and the control says so
+- v0.52: talk with only a card or its review page open answers that card, and the control says so
   (rules 12 and 15).
 - v0.39: the talk control shows the input level and never sends silence, on the phone too (rule 17,
   AH-3 rules 29 and 30).
