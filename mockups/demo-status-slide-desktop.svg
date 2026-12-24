@@ -24,27 +24,18 @@
   <rect x="120" y="140" width="1200" height="675" rx="12" fill="#fff" stroke="#444" stroke-width="1.5"/>
   <text x="180" y="210" font-size="30" font-weight="bold" fill="#222" text-anchor="start">Website · week 50</text>
   <text x="180" y="242" font-size="16" font-weight="normal" fill="#777" text-anchor="start">3 of 5 goals landed · shown in production</text>
-  <text x="180" y="300" font-size="12" font-weight="bold" fill="#777" text-anchor="start">THE PLAN</text>
-  <circle cx="192" cy="325" r="9" fill="#444"/>
-  <text x="216" y="330" font-size="18" font-weight="600" fill="#222" text-anchor="start">Sign-up mails reach new users</text>
-  <text x="720" y="330" font-size="15" font-weight="normal" fill="#777" text-anchor="start">welcome mail in 40 s on the live site</text>
-  <circle cx="192" cy="361" r="9" fill="#444"/>
-  <text x="216" y="366" font-size="18" font-weight="600" fill="#222" text-anchor="start">Pricing page shows the yearly plan</text>
-  <text x="720" y="366" font-size="15" font-weight="normal" fill="#777" text-anchor="start">live, checkout tested with a test card</text>
-  <circle cx="192" cy="397" r="9" fill="#444"/>
-  <text x="216" y="402" font-size="18" font-weight="600" fill="#222" text-anchor="start">Course phase 3 has its quiz</text>
-  <text x="720" y="402" font-size="15" font-weight="normal" fill="#777" text-anchor="start">live, 12 people took it</text>
-  <circle cx="192" cy="433" r="9" fill="#fff" stroke="#444" stroke-width="1.5"/><path d="M183 433 A9 9 0 0 0 201 433 Z" fill="#444"/>
-  <text x="216" y="438" font-size="18" font-weight="600" fill="#222" text-anchor="start">Phone app on the store</text>
-  <text x="720" y="438" font-size="15" font-weight="normal" fill="#777" text-anchor="start">waiting for review · shown on TestFlight</text>
-  <text x="180" y="488" font-size="12" font-weight="bold" fill="#777" text-anchor="start">WAITS ON SOMETHING OUTSIDE</text>
-  <circle cx="192" cy="513" r="9" fill="#fff" stroke="#444" stroke-width="1.5"/>
-  <text x="216" y="518" font-size="18" font-weight="600" fill="#222" text-anchor="start">Partner page with the partner's logo</text>
-  <text x="720" y="518" font-size="15" font-weight="normal" fill="#777" text-anchor="start">no proof yet · waits on their logo</text>
-  <text x="180" y="568" font-size="12" font-weight="bold" fill="#777" text-anchor="start">HANDED TO YOU THIS WEEK</text>
-  <circle cx="192" cy="593" r="9" fill="#444"/>
-  <text x="216" y="598" font-size="18" font-weight="600" fill="#222" text-anchor="start">Answer the two support mails</text>
-  <text x="720" y="598" font-size="15" font-weight="normal" fill="#777" text-anchor="start">both answered Tue</text>
-  <text x="180" y="785" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Slide 1 of 7 · no cards, sessions or reasons on a slide</text>
+  <circle cx="192" cy="335" r="12" fill="#2f9e5b"/>
+  <text x="220" y="344" font-size="26" font-weight="600" fill="#222" text-anchor="start">Sign-up mails reach new users</text>
+  <circle cx="192" cy="413" r="12" fill="#2f9e5b"/>
+  <text x="220" y="422" font-size="26" font-weight="600" fill="#222" text-anchor="start">Pricing page shows the yearly plan</text>
+  <circle cx="192" cy="491" r="12" fill="#2f9e5b"/>
+  <text x="220" y="500" font-size="26" font-weight="600" fill="#222" text-anchor="start">Course phase 3 has its quiz</text>
+  <circle cx="752" cy="335" r="12" fill="#3f7fe0"/>
+  <text x="780" y="344" font-size="26" font-weight="600" fill="#222" text-anchor="start">Phone app on the store</text>
+  <circle cx="752" cy="413" r="12" fill="#efb421"/>
+  <text x="780" y="422" font-size="26" font-weight="600" fill="#222" text-anchor="start">Partner page with the partner's logo</text>
+  <circle cx="752" cy="491" r="12" fill="#d6453b"/>
+  <text x="780" y="500" font-size="26" font-weight="600" fill="#222" text-anchor="start">Answer the two support mails</text>
+  <text x="180" y="785" font-size="12" font-weight="normal" fill="#777" text-anchor="start" font-style="italic">Slide 1 of 7 · only each goal's light and name</text>
   <text x="720.0" y="870" font-size="14" font-weight="600" fill="#444" text-anchor="middle">‹  1 / 7  ›</text>
 </svg>
